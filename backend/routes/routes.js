@@ -5,6 +5,7 @@ import {
   findNearbyWbtcRoutes,
   scrapeWbtcCityBusRoutes
 } from '../services/wbtcScraper.js';
+import { readTripLogs } from './tripLogs.js';
 
 const router = express.Router();
 
@@ -40,11 +41,89 @@ router.get('/quick-destinations', (req, res) => {
 router.get('/search', (req, res) => {
   try {
     const { destination = '', priority = 'fastest' } = req.query;
+    const query = destination.trim().toLowerCase();
     const tripKey = matchDestinationKey(destination);
-    const tripSet = db.getRouteSets(tripKey);
+    const wbtcRoutes = getCachedWbtcRoutes();
+    const logs = readTripLogs();
+
+    // Build dynamic route options from real WBTC routes when destination matches
+    const matchedWbtc = query
+      ? wbtcRoutes.filter(
+          (r) =>
+            r.destination?.toLowerCase().includes(query) ||
+            r.origin?.toLowerCase().includes(query) ||
+            r.routeNo?.toLowerCase() === query ||
+            (Array.isArray(r.stops) && r.stops.some((s) => s.toLowerCase().includes(query)))
+        )
+      : [];
+
+    let options;
+    let title;
+    let source = 'mock';
+
+    if (matchedWbtc.length > 0) {
+      source = 'wbtc_routes';
+      title = destination.trim();
+
+      // Compute average segment time & crowd from real field logs if available
+      const getRouteLogStats = (routeNo) => {
+        const routeLogs = logs.filter((l) => l.route_no.toLowerCase() === routeNo.toLowerCase());
+        if (routeLogs.length === 0) return null;
+        const avgSegmentMin =
+          routeLogs.reduce((acc, l) => acc + Number(l.travel_time || 0), 0) / routeLogs.length;
+        const latestCrowd = routeLogs[routeLogs.length - 1].crowd || 'Medium';
+        return { count: routeLogs.length, avgSegmentMin, latestCrowd };
+      };
+
+      const buildOption = (route, tag, key) => {
+        const stops = Array.isArray(route.stops) && route.stops.length > 0 ? route.stops : [route.origin, route.destination];
+        const stats = getRouteLogStats(route.routeNo);
+        const perStopMin = stats ? stats.avgSegmentMin : route.isAC ? 2.6 : 3.0;
+        const estMinutes = Math.max(10, Math.round((stops.length - 1) * perStopMin));
+        const fare = route.fareMax ? `₹${Math.round((route.fareMin + route.fareMax) / 2)}` : `₹${route.fareMin || 15}`;
+        const crowd = stats ? stats.latestCrowd : route.isAC ? 'Low' : 'Medium';
+
+        return {
+          key,
+          tag,
+          mode: `Bus · Route ${route.routeNo}${route.isAC ? ' (AC)' : ''}`,
+          time: `${estMinutes} min`,
+          fare,
+          crowd,
+          detail: `${route.origin} → ${route.destination} · ${stops.length} stops${stats ? ` · Calibrated from ${stats.count} field logs` : ''}`,
+          vehicleType: 'bus',
+          tripKey: route.id || tripKey,
+          routeNo: route.routeNo,
+          stops,
+          approach: {
+            stopsAway: 2,
+            currentlyAt: `Approaching ${stops[1] || stops[0]}`,
+            etaToBoardMin: 5,
+          },
+        };
+      };
+
+      // Pick up to 3 distinct routes: fastest (fewest stops), cheapest (lowest min fare), calm (AC or fewest stops)
+      const byStops = [...matchedWbtc].sort((a, b) => (a.stops?.length || 99) - (b.stops?.length || 99));
+      const byFare = [...matchedWbtc].sort((a, b) => (a.fareMin || 99) - (b.fareMin || 99));
+      const byCalm = [...matchedWbtc].sort((a, b) => Number(b.isAC) - Number(a.isAC));
+
+      const picks = [
+        buildOption(byStops[0], 'Fastest', 'fastest'),
+        buildOption(byFare[0], 'Cheapest', 'cheapest'),
+        buildOption(byCalm[0], 'Least crowded', 'calm'),
+      ];
+
+      // Deduplicate if the same route won multiple categories while keeping distinct keys
+      options = picks;
+    } else {
+      const tripSet = db.getRouteSets(tripKey);
+      options = tripSet.options;
+      title = destination.trim() || tripSet.title;
+    }
 
     // Sort options according to user preference priority
-    const sortedOptions = [...tripSet.options].sort((a, b) => {
+    const sortedOptions = [...options].sort((a, b) => {
       if (a.key === priority) return -1;
       if (b.key === priority) return 1;
       return 0;
@@ -53,7 +132,8 @@ router.get('/search', (req, res) => {
     res.json({
       success: true,
       tripKey,
-      title: destination.trim() || tripSet.title,
+      source,
+      title,
       options: sortedOptions,
     });
   } catch (err) {

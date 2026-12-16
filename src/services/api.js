@@ -309,6 +309,29 @@ class ApiService {
       });
     },
   };
+
+  // --- On-Field Trip Timing Logger (ML Training Dataset) ---
+  tripLogs = {
+    list: async (routeNo = '') => {
+      const qs = routeNo ? `?route_no=${encodeURIComponent(routeNo)}` : '';
+      return this.request(`/trip-logs${qs}`);
+    },
+
+    create: async (payload) => {
+      return this.request('/trip-logs', {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      });
+    },
+
+    remove: async (id) => {
+      return this.request(`/trip-logs/${encodeURIComponent(id)}`, {
+        method: 'DELETE',
+      });
+    },
+
+    exportCsvUrl: () => `${API_BASE_URL}/trip-logs/export.csv`,
+  };
 }
 
 export const api = new ApiService();

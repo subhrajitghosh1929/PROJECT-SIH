@@ -15,6 +15,7 @@ import habitsRoutes from './routes/habits.js';
 import communityRoutes from './routes/community.js';
 import adminRoutes from './routes/admin.js';
 import walletRoutes from './routes/wallet.js';
+import tripLogsRoutes from './routes/tripLogs.js';
 
 // Import real-time simulation engine
 import { simulation } from './simulation.js';
@@ -74,6 +75,7 @@ app.use('/api/habits', habitsRoutes);
 app.use('/api/community', communityRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/wallet', walletRoutes);
+app.use('/api/trip-logs', tripLogsRoutes);
 
 // Admin Portal Web Interface Routes
 app.get(['/', '/admin', '/dashboard'], (req, res) => {

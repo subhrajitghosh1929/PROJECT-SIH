@@ -1,0 +1,1936 @@
+route_no,start,end,stop_name,latitude,longitude,is_estimated
+3,Dahighat,Sealdah,Dahighat,22.54,88.32,false
+3,Dahighat,Sealdah,Khidderpur,22.535,88.326,false
+3,Dahighat,Sealdah,Mominpur,22.527,88.328,false
+3,Dahighat,Sealdah,Hazra,22.523,88.345,false
+3,Dahighat,Sealdah,Elgin Road,22.5395,88.352,false
+3,Dahighat,Sealdah,Park Street,22.551,88.3524,false
+3,Dahighat,Sealdah,Esplanade,22.5645,88.3518,false
+3,Dahighat,Sealdah,Subodh Mallick Square,22.561,88.3599,true
+3,Dahighat,Sealdah,Moulali,22.558,88.365,false
+3,Dahighat,Sealdah,Sealdah,22.567,88.3713,false
+15,Ultadanga,Howrah,Ultadanga,22.5973,88.3888,false
+15,Ultadanga,Howrah,Khanna,22.592,88.375,false
+15,Ultadanga,Howrah,Hatibagan,22.5942,88.3773,true
+15,Ultadanga,Howrah,Grey St,22.5927,88.3715,true
+15,Ultadanga,Howrah,Nimtala Ghat St,22.5911,88.3657,true
+15,Ultadanga,Howrah,B.K.Paul Ave,22.5896,88.3599,true
+15,Ultadanga,Howrah,Howrah Bridge East,22.585,88.3426,false
+15,Ultadanga,Howrah,Howrah Stn,22.585,88.3426,false
+15,Ultadanga,Howrah,Howrah,22.585,88.3426,false
+33,Chetla,Paikpara,Chetla,22.5167,88.3361,false
+33,Chetla,Paikpara,Paikpara,22.608,88.381,false
+33,Chetla,Paikpara,Shyambazar,22.6026,88.3712,false
+33,Chetla,Paikpara,Khanna,22.592,88.375,false
+33,Chetla,Paikpara,Manicktala,22.588,88.373,false
+33,Chetla,Paikpara,Sealdah,22.567,88.3713,false
+33,Chetla,Paikpara,Moulali,22.558,88.365,false
+33,Chetla,Paikpara,Padmapukur,22.5624,88.3586,true
+33,Chetla,Paikpara,Darga Rd,22.5689,88.3618,true
+33,Chetla,Paikpara,Bondel Gate,22.5754,88.365,true
+33,Chetla,Paikpara,Hazra,22.523,88.345,false
+33,Chetla,Paikpara,Kalighat,22.518,88.3455,false
+33,Chetla,Paikpara,Alipur Rd,22.595,88.3746,true
+33,Chetla,Paikpara,Chetla,22.5167,88.3361,false
+33,Chetla,Paikpara,Paikpara,22.608,88.381,false
+7A,Sarsuna,Howrah,Sarsuna,22.478,88.289,false
+7A,Sarsuna,Howrah,Bakultala,22.4869,88.2935,true
+7A,Sarsuna,Howrah,Chowrasta,22.4975,88.3145,false
+7A,Sarsuna,Howrah,Manton Xing,22.5048,88.3024,true
+7A,Sarsuna,Howrah,Behala Tram Depot,22.4975,88.3145,false
+7A,Sarsuna,Howrah,Taratala Xing,22.508,88.312,false
+7A,Sarsuna,Howrah,Mominpur,22.527,88.328,false
+7A,Sarsuna,Howrah,Khidderpur,22.535,88.326,false
+7A,Sarsuna,Howrah,Casurina Ave,22.5493,88.3247,true
+7A,Sarsuna,Howrah,Esplanade,22.5645,88.3518,false
+7A,Sarsuna,Howrah,BBD Bag,22.5672,88.3337,true
+7A,Sarsuna,Howrah,Howrah Stn,22.585,88.3426,false
+7A,Sarsuna,Howrah,Howrah,22.585,88.3426,false
+11A,Dum Dum,Howrah,Dum Dum,22.6225,88.418,false
+11A,Dum Dum,Howrah,Dum Dum Stn,22.6225,88.418,false
+11A,Dum Dum,Howrah,Chria,22.6131,88.3992,true
+11A,Dum Dum,Howrah,Shyambazar,22.6026,88.3712,false
+11A,Dum Dum,Howrah,Manicktala,22.588,88.373,false
+11A,Dum Dum,Howrah,Bedon Squre,22.5991,88.3709,true
+11A,Dum Dum,Howrah,Howrah Bridge East/Barabazar,22.585,88.3426,false
+11A,Dum Dum,Howrah,Howrah Stn,22.585,88.3426,false
+11A,Dum Dum,Howrah,Howrah,22.585,88.3426,false
+14A,Bichalighat,Bikash Bhavan,Bichalighat,22.538,88.305,false
+14A,Bichalighat,Bikash Bhavan,HMG College/Metiabruj,22.5404,88.31,true
+14A,Bichalighat,Bikash Bhavan,Halder Para,22.5429,88.3151,true
+14A,Bichalighat,Bikash Bhavan,Abestors More,22.5453,88.3201,true
+14A,Bichalighat,Bikash Bhavan,Ramnagar More,22.5477,88.3252,true
+14A,Bichalighat,Bikash Bhavan,Dockyard,22.5501,88.3302,true
+14A,Bichalighat,Bikash Bhavan,Khiderpore,22.5526,88.3353,true
+14A,Bichalighat,Bikash Bhavan,Fancy Market,22.555,88.3403,true
+14A,Bichalighat,Bikash Bhavan,Hastings,22.548,88.334,false
+14A,Bichalighat,Bikash Bhavan,J.K.Island,22.5599,88.3504,true
+14A,Bichalighat,Bikash Bhavan,Mayo Rd,22.5623,88.3555,true
+14A,Bichalighat,Bikash Bhavan,Esplanade,22.5645,88.3518,false
+14A,Bichalighat,Bikash Bhavan,S.K.Mallick Rd,22.5671,88.3656,true
+14A,Bichalighat,Bikash Bhavan,Moulali,22.558,88.365,false
+14A,Bichalighat,Bikash Bhavan,Sealdah,22.567,88.3713,false
+14A,Bichalighat,Bikash Bhavan,Cannel Bridge,22.5744,88.3807,true
+14A,Bichalighat,Bikash Bhavan,Rashmoni Bazar,22.5769,88.3858,true
+14A,Bichalighat,Bikash Bhavan,Jora Mandir,22.5793,88.3908,true
+14A,Bichalighat,Bikash Bhavan,Beliaghata Main Road,22.5817,88.3959,true
+14A,Bichalighat,Bikash Bhavan,Central Park,22.584,88.414,false
+14A,Bichalighat,Bikash Bhavan,Karunamoyee. Unnayan Bhavan,22.5867,88.4183,false
+14A,Bichalighat,Bikash Bhavan,Bikash Bhavan,22.589,88.411,false
+5-N,Garia,Nabanna,Garia,22.5186,88.3653,false
+5-N,Garia,Nabanna,Ganguli Bagan,22.5215,88.3622,true
+5-N,Garia,Nabanna,Baghajatin,22.484,88.375,false
+5-N,Garia,Nabanna,Jadavpur,22.4988,88.3716,false
+5-N,Garia,Nabanna,dhakuria,22.51,88.364,false
+5-N,Garia,Nabanna,Golpark,22.512,88.367,false
+5-N,Garia,Nabanna,D.Park,22.536,88.3465,true
+5-N,Garia,Nabanna,R.B.Ave,22.5388,88.3433,true
+5-N,Garia,Nabanna,Hazra,22.523,88.345,false
+5-N,Garia,Nabanna,Elgin,22.5395,88.352,false
+5-N,Garia,Nabanna,Exide,22.539,88.349,false
+5-N,Garia,Nabanna,P.T.S,22.5504,88.3308,true
+5-N,Garia,Nabanna,Nabanna,22.5562,88.3245,false
+6-N,Garia,Nabanna,Garia,22.5186,88.3653,false
+6-N,Garia,Nabanna,Naktala,22.5217,88.3619,true
+6-N,Garia,Nabanna,Regentpark,22.5249,88.3585,true
+6-N,Garia,Nabanna,Ranikhuti,22.528,88.3551,true
+6-N,Garia,Nabanna,Tolligunge Metro,22.5311,88.3517,true
+6-N,Garia,Nabanna,Tollygunge Phari,22.4965,88.3458,false
+6-N,Garia,Nabanna,R.B.Ave,22.5374,88.3449,true
+6-N,Garia,Nabanna,Hazra,22.523,88.345,false
+6-N,Garia,Nabanna,Elgin,22.5395,88.352,false
+6-N,Garia,Nabanna,Exide,22.539,88.349,false
+6-N,Garia,Nabanna,PTS,22.5499,88.3313,true
+6-N,Garia,Nabanna,Nabanna,22.5562,88.3245,false
+12N,Thakurpukur,Nabanna,Thakurpukur,22.46,88.303,false
+12N,Thakurpukur,Nabanna,Thakurpukur 3A,22.46,88.303,false
+12N,Thakurpukur,Nabanna,D.H Road,22.4814,88.3078,true
+12N,Thakurpukur,Nabanna,Taratala Xing,22.508,88.312,false
+12N,Thakurpukur,Nabanna,Moninpor,22.5028,88.3126,true
+12N,Thakurpukur,Nabanna,Khidderpore,22.5134,88.3149,true
+12N,Thakurpukur,Nabanna,Hestings,22.5241,88.3173,true
+12N,Thakurpukur,Nabanna,Vidhya Sagar Satu,22.5348,88.3197,true
+12N,Thakurpukur,Nabanna,Nabanna,22.5562,88.3245,false
+AC-1,Jadavpur,Howrah,Jadavpur,22.4988,88.3716,false
+AC-1,Jadavpur,Howrah,JADAVPUR P.S,22.4988,88.3716,false
+AC-1,Jadavpur,Howrah,PRINCE A.SAHA RD,22.5234,88.3633,true
+AC-1,Jadavpur,Howrah,TOLLYGUNGE PHARI,22.4965,88.3458,false
+AC-1,Jadavpur,Howrah,HAZRA,22.523,88.345,false
+AC-1,Jadavpur,Howrah,ELGIN,22.5395,88.352,false
+AC-1,Jadavpur,Howrah,ESPL,22.5645,88.3518,false
+AC-1,Jadavpur,Howrah,Howrah,22.585,88.3426,false
+AC-2,Barasat,Howrah Station,Barasat,22.723,88.4815,false
+AC-2,Barasat,Howrah Station,Hridaypur,22.7164,88.4749,true
+AC-2,Barasat,Howrah Station,Madhyamgram Chowrasta Xing,22.4975,88.3145,false
+AC-2,Barasat,Howrah Station,Doltala,22.7033,88.4617,true
+AC-2,Barasat,Howrah Station,New Barrackpur B.T. College,22.6967,88.455,true
+AC-2,Barasat,Howrah Station,Michael Nagar,22.6901,88.4484,true
+AC-2,Barasat,Howrah Station,Bankra More,22.6836,88.4418,true
+AC-2,Barasat,Howrah Station,Birati More,22.67,88.44,false
+AC-2,Barasat,Howrah Station,Airport Gate No. 1,22.6547,88.4467,false
+AC-2,Barasat,Howrah Station,Kaikhali/Haldiram,22.634,88.437,false
+AC-2,Barasat,Howrah Station,Teghoria,22.627,88.432,false
+AC-2,Barasat,Howrah Station,Kestopur/Baguihati,22.603,88.42,false
+AC-2,Barasat,Howrah Station,Bangur/Dum Dum Park,22.6225,88.418,false
+AC-2,Barasat,Howrah Station,Lake Town Xing,22.609,88.402,false
+AC-2,Barasat,Howrah Station,HUDCO /Ultadanga,22.5973,88.3888,false
+AC-2,Barasat,Howrah Station,Kankurgachi,22.6244,88.3823,true
+AC-2,Barasat,Howrah Station,Manicktala,22.588,88.373,false
+AC-2,Barasat,Howrah Station,Girish Park/C.R. Avn. Xing,22.583,88.358,false
+AC-2,Barasat,Howrah Station,M.G.Road Xing,22.6047,88.3624,true
+AC-2,Barasat,Howrah Station,Satyanarayan Park,22.5981,88.3558,true
+AC-2,Barasat,Howrah Station,Howrah Bridge (East),22.585,88.3426,false
+AC-2,Barasat,Howrah Station,Howrah Station,22.585,88.3426,false
+AC-4,Parnasree,Howrah,Parnasree,22.502,88.307,false
+AC-4,Parnasree,Howrah,Taratala Xing,22.508,88.312,false
+AC-4,Parnasree,Howrah,Mominpur,22.527,88.328,false
+AC-4,Parnasree,Howrah,Khiddirpur,22.5246,88.3167,true
+AC-4,Parnasree,Howrah,Hestings,22.5322,88.3199,true
+AC-4,Parnasree,Howrah,PTS,22.5397,88.3232,true
+AC-4,Parnasree,Howrah,Rabindra Sadan,22.539,88.349,false
+AC-4,Parnasree,Howrah,Park Street,22.551,88.3524,false
+AC-4,Parnasree,Howrah,Esplanade,22.5645,88.3518,false
+AC-4,Parnasree,Howrah,BBD Bag,22.571,88.348,false
+AC-4,Parnasree,Howrah,Howrah Bridge South,22.585,88.3426,false
+AC-4,Parnasree,Howrah,Howrah,22.585,88.3426,false
+AC-4A,Parnasree,Sapoorji,Parnasree,22.502,88.307,false
+AC-4A,Parnasree,Sapoorji,T.DEPOT,22.5068,88.3231,true
+AC-4A,Parnasree,Sapoorji,MARINE COLLEGE,22.5091,88.3311,true
+AC-4A,Parnasree,Sapoorji,T.T.XING,22.5115,88.3392,true
+AC-4A,Parnasree,Sapoorji,NEWALIPORE,22.5139,88.3472,true
+AC-4A,Parnasree,Sapoorji,MAHABIRTALA,22.5163,88.3552,true
+AC-4A,Parnasree,Sapoorji,P A Sha Rd,22.5187,88.3633,true
+AC-4A,Parnasree,Sapoorji,LAKE GARDENS,22.521,88.3713,true
+AC-4A,Parnasree,Sapoorji,JADAVPUR P.S,22.4988,88.3716,false
+AC-4A,Parnasree,Sapoorji,SAPUIPARA,22.5258,88.3874,true
+AC-4A,Parnasree,Sapoorji,KALIKAPUR,22.5282,88.3954,true
+AC-4A,Parnasree,Sapoorji,RUBY,22.5135,88.3995,false
+AC-4A,Parnasree,Sapoorji,S.CITY,22.5329,88.4115,true
+AC-4A,Parnasree,Sapoorji,CHINGRIGHATA,22.564,88.401,false
+AC-4A,Parnasree,Sapoorji,SUKANTA NAGAR,22.5377,88.4276,true
+AC-4A,Parnasree,Sapoorji,NICCO PARK,22.571,88.42,false
+AC-4A,Parnasree,Sapoorji,SWASTHA BHAVAN,22.5425,88.4437,true
+AC-4A,Parnasree,Sapoorji,COLLEGE MORE,22.576,88.434,false
+AC-4A,Parnasree,Sapoorji,TECHONOPOLIS,22.5472,88.4598,true
+AC-4A,Parnasree,Sapoorji,NEWTOWN,22.585,88.48,false
+AC-4A,Parnasree,Sapoorji,HOMETOWN,22.552,88.4758,true
+AC-4A,Parnasree,Sapoorji,NARKELBAGAN,22.5544,88.4839,true
+AC-4A,Parnasree,Sapoorji,UNITECH,22.582,88.476,false
+AC-4A,Parnasree,Sapoorji,Sapoorji,22.5615,88.508,false
+AC-4B,Joka,New Town,Joka,22.4435,88.3032,false
+AC-4B,Joka,New Town,Thakurpukur,22.46,88.303,false
+AC-4B,Joka,New Town,Cancer Hospital,22.4637,88.3285,true
+AC-4B,Joka,New Town,Kabardanga,22.4738,88.3411,true
+AC-4B,Joka,New Town,Haridevpur,22.4839,88.3537,true
+AC-4B,Joka,New Town,Karunamoyee,22.5867,88.4183,false
+AC-4B,Joka,New Town,Tollygunge Metro,22.4965,88.3458,false
+AC-4B,Joka,New Town,Rashbehari Xing,22.5143,88.3916,true
+AC-4B,Joka,New Town,Gariahat,22.5186,88.3653,false
+AC-4B,Joka,New Town,Ruby,22.5135,88.3995,false
+AC-4B,Joka,New Town,Chingrighata,22.564,88.401,false
+AC-4B,Joka,New Town,SDF,22.5547,88.4421,true
+AC-4B,Joka,New Town,College More,22.576,88.434,false
+AC-4B,Joka,New Town,Technopolis,22.5775,88.437,false
+AC-4B,Joka,New Town,New Town,22.585,88.48,false
+AC-5,Garia,Howrah,Garia,22.5186,88.3653,false
+AC-5,Garia,Howrah,RAIPUR CLUB,22.523,88.3638,true
+AC-5,Garia,Howrah,BAGHAJATIN,22.484,88.375,false
+AC-5,Garia,Howrah,JADAVPUR,22.4988,88.3716,false
+AC-5,Garia,Howrah,GOLPARK,22.512,88.367,false
+AC-5,Garia,Howrah,GARIAHAT,22.5186,88.3653,false
+AC-5,Garia,Howrah,R.B.AVE,22.5452,88.3562,true
+AC-5,Garia,Howrah,HAZRA,22.523,88.345,false
+AC-5,Garia,Howrah,CHAKRABERIA,22.554,88.3532,true
+AC-5,Garia,Howrah,ELGIN,22.5395,88.352,false
+AC-5,Garia,Howrah,BIRLA TARAMONDAL,22.5629,88.3502,true
+AC-5,Garia,Howrah,PARK ST,22.551,88.3524,false
+AC-5,Garia,Howrah,ESPL,22.5645,88.3518,false
+AC-5,Garia,Howrah,BBD Bag,22.571,88.348,false
+AC-5,Garia,Howrah,HOWRAH BRIDGE,22.585,88.3426,false
+AC-5,Garia,Howrah,Howrah,22.585,88.3426,false
+AC-6,Garia,Howrah,Garia,22.5186,88.3653,false
+AC-6,Garia,Howrah,HOWRAH STN,22.585,88.3426,false
+AC-6,Garia,Howrah,HOWRAH BRIDGE EAST,22.585,88.3426,false
+AC-6,Garia,Howrah,B.B.D. BAG,22.5319,88.3608,true
+AC-6,Garia,Howrah,ESPL,22.5645,88.3518,false
+AC-6,Garia,Howrah,PARK ST,22.551,88.3524,false
+AC-6,Garia,Howrah,ELGIN,22.5395,88.352,false
+AC-6,Garia,Howrah,HAZRA,22.523,88.345,false
+AC-6,Garia,Howrah,RASHBEHARI AVE,22.554,88.3532,true
+AC-6,Garia,Howrah,TOLLYGUNJ PHARI,22.5584,88.3517,true
+AC-6,Garia,Howrah,T.T.DEPOT,22.5629,88.3502,true
+AC-6,Garia,Howrah,RANI KUTHI,22.5673,88.3487,true
+AC-6,Garia,Howrah,REGENT PARK,22.5717,88.3471,true
+AC-6,Garia,Howrah,NAKTALA,22.5761,88.3456,true
+AC-6,Garia,Howrah,GARIA,22.5186,88.3653,false
+AC-6,Garia,Howrah,Howrah,22.585,88.3426,false
+AC-9,Jadavpur,Karunamoyee,Jadavpur,22.4988,88.3716,false
+AC-9,Jadavpur,Karunamoyee,AJOYNAGAR,22.5134,88.3794,true
+AC-9,Jadavpur,Karunamoyee,RUBY,22.5135,88.3995,false
+AC-9,Jadavpur,Karunamoyee,Chingrighata,22.564,88.401,false
+AC-9,Jadavpur,Karunamoyee,BELIAGHATA CON,22.5574,88.4027,true
+AC-9,Jadavpur,Karunamoyee,CENTRAL PARK,22.584,88.414,false
+AC-9,Jadavpur,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+AC-9B,Jadavpur,Eco Space,Jadavpur,22.4988,88.3716,false
+AC-9B,Jadavpur,Eco Space,Sukanta Setu,22.5074,88.3687,true
+AC-9B,Jadavpur,Eco Space,Ajoynagar,22.516,88.3658,true
+AC-9B,Jadavpur,Eco Space,E M Byepass,22.5247,88.3629,true
+AC-9B,Jadavpur,Eco Space,Sc. City,22.5333,88.36,true
+AC-9B,Jadavpur,Eco Space,Chingrighata,22.564,88.401,false
+AC-9B,Jadavpur,Eco Space,SDF,22.5505,88.3542,true
+AC-9B,Jadavpur,Eco Space,College More,22.576,88.434,false
+AC-9B,Jadavpur,Eco Space,New Town,22.585,88.48,false
+AC-9B,Jadavpur,Eco Space,Narkel Bagan,22.5764,88.3455,true
+AC-9B,Jadavpur,Eco Space,Eco Space,22.585,88.3426,true
+AC-12,New Town (Sapoorji),Howrah,New Town (Sapoorji),22.585,88.48,false
+AC-12,New Town (Sapoorji),Howrah,Narkel Bagan,22.585,88.4663,true
+AC-12,New Town (Sapoorji),Howrah,Newtown,22.585,88.48,false
+AC-12,New Town (Sapoorji),Howrah,SDF,22.585,88.4388,true
+AC-12,New Town (Sapoorji),Howrah,Chingrighata,22.564,88.401,false
+AC-12,New Town (Sapoorji),Howrah,SC City,22.585,88.4113,true
+AC-12,New Town (Sapoorji),Howrah,Topsia,22.585,88.3976,true
+AC-12,New Town (Sapoorji),Howrah,Exide,22.539,88.349,false
+AC-12,New Town (Sapoorji),Howrah,Esplanade,22.5645,88.3518,false
+AC-12,New Town (Sapoorji),Howrah,BBD Bag,22.571,88.348,false
+AC-12,New Town (Sapoorji),Howrah,Howrah,22.585,88.3426,false
+AC-12D,Joka,Howrah,Joka,22.4435,88.3032,false
+AC-12D,Joka,Howrah,THAKURPUKUR,22.46,88.303,false
+AC-12D,Joka,Howrah,BEHALA,22.4975,88.3145,false
+AC-12D,Joka,Howrah,MOMINPUR,22.527,88.328,false
+AC-12D,Joka,Howrah,ZOO,22.5001,88.319,true
+AC-12D,Joka,Howrah,PTS,22.5143,88.3229,true
+AC-12D,Joka,Howrah,RABINDRA SADAN,22.539,88.349,false
+AC-12D,Joka,Howrah,ESPLANADE,22.5645,88.3518,false
+AC-12D,Joka,Howrah,MISSION ROW XING,22.5567,88.3347,true
+AC-12D,Joka,Howrah,BBD Bag,22.571,88.348,false
+AC-12D,Joka,Howrah,Howrah,22.585,88.3426,false
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Baruipur New Terminus,22.5726,88.3639,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Shibanipit,22.5731,88.3671,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Baruipur/Padmapukur,22.5735,88.3703,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Malancha Bazar,22.574,88.3735,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Harinavi,22.5744,88.3767,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Mission Gate,22.5749,88.3799,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Kamalgazi More,22.5754,88.3831,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Dhalai Bridge,22.5758,88.3863,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Patuli,22.5763,88.3895,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Peerless Hospital,22.5768,88.3926,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Ajay Nagar,22.5772,88.3958,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Ruby,22.5135,88.3995,false
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Sc. City,22.5782,88.4022,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Metropolitan,22.5786,88.4054,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),KBKC More,22.5791,88.4086,true
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Central Park,22.584,88.414,false
+AC-14,Baruipur New Terminus,Karunamoyee (Salt Lake),Karunamoyee (Salt Lake),22.58,88.415,false
+AC-20,Santragachi,Barrackpore,Santragachi,22.5726,88.3639,true
+AC-20,Santragachi,Barrackpore,PTS,22.574,88.3615,true
+AC-20,Santragachi,Barrackpore,Esplanade,22.5645,88.3518,false
+AC-20,Santragachi,Barrackpore,CR Avenue,22.5767,88.3568,true
+AC-20,Santragachi,Barrackpore,Shyambazar,22.6026,88.3712,false
+AC-20,Santragachi,Barrackpore,BT Road,22.5795,88.3521,true
+AC-20,Santragachi,Barrackpore,Dunlop,22.5809,88.3497,true
+AC-20,Santragachi,Barrackpore,Sodpur,22.5822,88.3473,true
+AC-20,Santragachi,Barrackpore,Titagarh,22.5836,88.345,true
+AC-20,Santragachi,Barrackpore,Barrackpore,22.585,88.3426,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Salt Lake Depot Gate,22.58,88.415,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Via : College More,22.576,88.434,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,New Town,22.585,88.48,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Unitech,22.582,88.476,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Eco Space,22.5814,88.3943,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Aliah University,22.5818,88.3891,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Daber More,22.5821,88.384,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,ECO Park,22.5825,88.3788,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,City Centre II,22.5885,88.408,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Haldiram,22.634,88.437,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Airport Gate No. 1,22.6547,88.4467,false
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Belghoria Exp. Way,22.5839,88.3581,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Dakshineswar,22.5843,88.3529,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Ballyhalt,22.5846,88.3478,true
+AC-23A,Salt Lake Depot Gate,Rajchandrapur,Rajchandrapur,22.585,88.3426,true
+AC-24,Patuli,Howrah,Patuli,22.5726,88.3639,true
+AC-24,Patuli,Howrah,RUBY,22.5135,88.3995,false
+AC-24,Patuli,Howrah,GARIAHAT,22.5186,88.3653,false
+AC-24,Patuli,Howrah,HAZRA,22.523,88.345,false
+AC-24,Patuli,Howrah,EXIDE,22.539,88.349,false
+AC-24,Patuli,Howrah,Park Street,22.551,88.3524,false
+AC-24,Patuli,Howrah,ESPL,22.5645,88.3518,false
+AC-24,Patuli,Howrah,Howrah,22.585,88.3426,false
+AC-24A,Kamalgazi,Howrah Station,Kamalgazi,22.5726,88.3639,true
+AC-24A,Kamalgazi,Howrah Station,Dhalai Bridge,22.5734,88.3625,true
+AC-24A,Kamalgazi,Howrah Station,Patuli,22.5743,88.3611,true
+AC-24A,Kamalgazi,Howrah Station,Peerless Hospital,22.5751,88.3596,true
+AC-24A,Kamalgazi,Howrah Station,Ajay Nagar,22.5759,88.3582,true
+AC-24A,Kamalgazi,Howrah Station,Kalikapur,22.5767,88.3568,true
+AC-24A,Kamalgazi,Howrah Station,Ruby Hospital,22.5135,88.3995,false
+AC-24A,Kamalgazi,Howrah Station,Gariahat,22.5186,88.3653,false
+AC-24A,Kamalgazi,Howrah Station,Rashbehari Xing,22.5792,88.3525,true
+AC-24A,Kamalgazi,Howrah Station,Hazra Park,22.523,88.345,false
+AC-24A,Kamalgazi,Howrah Station,Rabindrasadan,22.5809,88.3497,true
+AC-24A,Kamalgazi,Howrah Station,Park Street,22.551,88.3524,false
+AC-24A,Kamalgazi,Howrah Station,Esplanade,22.5645,88.3518,false
+AC-24A,Kamalgazi,Howrah Station,BBD Bag,22.571,88.348,false
+AC-24A,Kamalgazi,Howrah Station,Howrah Bridge East,22.585,88.3426,false
+AC-24A,Kamalgazi,Howrah Station,Howrah Station,22.585,88.3426,false
+AC-30,Lake Town (Jaya Cinema),Howrah Station,Lake Town (Jaya Cinema),22.609,88.402,false
+AC-30,Lake Town (Jaya Cinema),Howrah Station,HUDCO/Ultadanga,22.5973,88.3888,false
+AC-30,Lake Town (Jaya Cinema),Howrah Station,Kankurgachi,22.601,88.3822,true
+AC-30,Lake Town (Jaya Cinema),Howrah Station,Manicktala,22.588,88.373,false
+AC-30,Lake Town (Jaya Cinema),Howrah Station,Girish Park/C.R. Avn. Xing./M.G.Road Xing,22.583,88.358,false
+AC-30,Lake Town (Jaya Cinema),Howrah Station,Barrabazar,22.589,88.3525,true
+AC-30,Lake Town (Jaya Cinema),Howrah Station,Howrah Station,22.585,88.3426,false
+AC-30S (IT Spl.),Ultadanga,Sapoorji,Ultadanga,22.5973,88.3888,false
+AC-30S (IT Spl.),Ultadanga,Sapoorji,Kadapara/Beliaghata Xing,22.5928,88.4037,true
+AC-30S (IT Spl.),Ultadanga,Sapoorji,Chingrighata,22.564,88.401,false
+AC-30S (IT Spl.),Ultadanga,Sapoorji,SDF,22.5839,88.4335,true
+AC-30S (IT Spl.),Ultadanga,Sapoorji,College More,22.576,88.434,false
+AC-30S (IT Spl.),Ultadanga,Sapoorji,New Town Bus Terminus,22.585,88.48,false
+AC-30S (IT Spl.),Ultadanga,Sapoorji,Narkel Bagan,22.5705,88.4782,true
+AC-30S (IT Spl.),Ultadanga,Sapoorji,Unitech,22.582,88.476,false
+AC-30S (IT Spl.),Ultadanga,Sapoorji,Sapoorji,22.5615,88.508,false
+AC-31,Behala Chowrastha,Jadavpur,Behala Chowrastha,22.4975,88.3145,false
+AC-31,Behala Chowrastha,Jadavpur,James long Sarani&mdash,22.4977,88.3227,true
+AC-31,Behala Chowrastha,Jadavpur,Ramkrishna Ashram&mdash,22.4979,88.3308,true
+AC-31,Behala Chowrastha,Jadavpur,Motilal Gupta Road&mdash,22.4981,88.339,true
+AC-31,Behala Chowrastha,Jadavpur,Siriti More&mdash,22.4982,88.3471,true
+AC-31,Behala Chowrastha,Jadavpur,Karunamoyee&mdash,22.5867,88.4183,false
+AC-31,Behala Chowrastha,Jadavpur,Lake Gardens,22.4986,88.3634,true
+AC-31,Behala Chowrastha,Jadavpur,Jadavpur,22.4988,88.3716,false
+AC-37,Garia,Barasat,Garia,22.5186,88.3653,false
+AC-37,Garia,Barasat,Patuli,22.5372,88.3759,true
+AC-37,Garia,Barasat,Rubi Hospital,22.5558,88.3864,true
+AC-37,Garia,Barasat,Science City,22.539,88.395,false
+AC-37,Garia,Barasat,Chingrighata,22.564,88.401,false
+AC-37,Garia,Barasat,HUDCO,22.5973,88.3888,false
+AC-37,Garia,Barasat,V.I.P.Road,22.6301,88.4287,true
+AC-37,Garia,Barasat,Airport,22.6547,88.4467,false
+AC-37,Garia,Barasat,Doltala,22.6673,88.4498,true
+AC-37,Garia,Barasat,Madhyamgram Chowrasta Xing,22.4975,88.3145,false
+AC-37,Garia,Barasat,Hridaypur,22.7044,88.4709,true
+AC-37,Garia,Barasat,Barasat,22.723,88.4815,false
+AC-37A,Garia,Air Port,Garia,22.5186,88.3653,false
+AC-37A,Garia,Air Port,PATULI,22.5216,88.3643,true
+AC-37A,Garia,Air Port,PEERLESS,22.5246,88.3632,true
+AC-37A,Garia,Air Port,KALIKAPUR,22.5277,88.3622,true
+AC-37A,Garia,Air Port,RUBY,22.5135,88.3995,false
+AC-37A,Garia,Air Port,VIP BAZAR,22.5337,88.3601,true
+AC-37A,Garia,Air Port,S.CITY,22.5367,88.3591,true
+AC-37A,Garia,Air Port,CHINGRIGHATA,22.564,88.401,false
+AC-37A,Garia,Air Port,NICCO PARK,22.571,88.42,false
+AC-37A,Garia,Air Port,SASTHYABHAVAN,22.5458,88.356,true
+AC-37A,Garia,Air Port,SDF,22.5488,88.355,true
+AC-37A,Garia,Air Port,TECHNOPOLIS,22.5775,88.437,false
+AC-37A,Garia,Air Port,NEW TOWN,22.585,88.48,false
+AC-37A,Garia,Air Port,HOME TOWN,22.5578,88.3519,true
+AC-37A,Garia,Air Port,NARKELBAGAN,22.5609,88.3509,true
+AC-37A,Garia,Air Port,ECO PARK,22.5639,88.3498,true
+AC-37A,Garia,Air Port,NABADIGANTA MORE,22.5669,88.3488,true
+AC-37A,Garia,Air Port,C.C,22.5699,88.3478,true
+AC-37A,Garia,Air Port,CHINAR PARK,22.5729,88.3467,true
+AC-37A,Garia,Air Port,AIRPORT GATE NO.1,22.6547,88.4467,false
+AC-37A,Garia,Air Port,AIRPORT GATE NO,22.6547,88.4467,false
+AC-37A,Garia,Air Port,3,22.582,88.3436,true
+AC-37A,Garia,Air Port,Air Port,22.585,88.3426,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,Dum Dum 11A Stand,22.6225,88.418,false
+AC-38,Dum Dum 11A Stand,Karunamoyee,Nager Bazar,22.6189,88.418,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,Airport Gate No. 1,22.6547,88.4467,false
+AC-38,Dum Dum 11A Stand,Karunamoyee,Chiner Park,22.6118,88.4181,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,Akhankha More,22.6082,88.4181,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,Eco Park,22.6046,88.4181,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,Jatragachi,22.601,88.4182,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,New Town Central Stand,22.585,88.48,false
+AC-38,Dum Dum 11A Stand,Karunamoyee,College More,22.576,88.434,false
+AC-38,Dum Dum 11A Stand,Karunamoyee,Wipro,22.5903,88.4183,true
+AC-38,Dum Dum 11A Stand,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+AC-39,Howrah,Air Port,Howrah,22.585,88.3426,false
+AC-39,Howrah,Air Port,HOWRAH STN,22.585,88.3426,false
+AC-39,Howrah,Air Port,HOWRAH BRIDGE EAST,22.585,88.3426,false
+AC-39,Howrah,Air Port,BBD Bag,22.571,88.348,false
+AC-39,Howrah,Air Port,ESPLANADE EAST,22.5645,88.3518,false
+AC-39,Howrah,Air Port,LALBAZAR,22.585,88.3426,true
+AC-39,Howrah,Air Port,COLUTALA XING,22.585,88.3426,true
+AC-39,Howrah,Air Port,M.G.RD,22.585,88.3426,true
+AC-39,Howrah,Air Port,GIRISH PARK,22.583,88.358,false
+AC-39,Howrah,Air Port,MANICKTALA,22.588,88.373,false
+AC-39,Howrah,Air Port,KANKURGACHI,22.585,88.3426,true
+AC-39,Howrah,Air Port,ULTADANGA,22.5973,88.3888,false
+AC-39,Howrah,Air Port,LAKETOWN,22.585,88.3426,true
+AC-39,Howrah,Air Port,Baguiati,22.621,88.428,false
+AC-39,Howrah,Air Port,KAIKHALI,22.637,88.439,false
+AC-39,Howrah,Air Port,AIRPORT GATE NO,22.6547,88.4467,false
+AC-39,Howrah,Air Port,1,22.585,88.3426,true
+AC-39,Howrah,Air Port,Air Port,22.585,88.3426,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Airport Gate No. 1,22.6547,88.4467,false
+AC-40,Airport Gate No. 1,Howrah Maidan,Nager Bazar,22.6477,88.4363,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Jessor Road,22.6408,88.4259,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Laketown Xing,22.6338,88.4155,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Patipukur,22.6268,88.4051,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Shyambazar,22.6026,88.3712,false
+AC-40,Airport Gate No. 1,Howrah Maidan,Girish Park,22.583,88.358,false
+AC-40,Airport Gate No. 1,Howrah Maidan,M.G. Road,22.6059,88.3738,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Burrabazar,22.5989,88.3634,true
+AC-40,Airport Gate No. 1,Howrah Maidan,Howrah Stn,22.585,88.3426,false
+AC-40,Airport Gate No. 1,Howrah Maidan,Howrah Maidan,22.585,88.3426,false
+AC-43,Golf Green,Air Port,Golf Green,22.5726,88.3639,true
+AC-43,Golf Green,Air Port,LAKE GARDENS,22.5732,88.3628,true
+AC-43,Golf Green,Air Port,JADAVPUR P.S,22.4988,88.3716,false
+AC-43,Golf Green,Air Port,SALIMPUR,22.5745,88.3607,true
+AC-43,Golf Green,Air Port,SAPUIPARA KALIKAPUR,22.5751,88.3596,true
+AC-43,Golf Green,Air Port,RUBY,22.5135,88.3995,false
+AC-43,Golf Green,Air Port,EM BYEPASS,22.5763,88.3575,true
+AC-43,Golf Green,Air Port,SC CITY,22.5769,88.3564,true
+AC-43,Golf Green,Air Port,Chingrighata,22.564,88.401,false
+AC-43,Golf Green,Air Port,NICCO PK,22.5782,88.3543,true
+AC-43,Golf Green,Air Port,SWASTHA BHAVAN,22.5788,88.3533,true
+AC-43,Golf Green,Air Port,COLLEGE MORE,22.576,88.434,false
+AC-43,Golf Green,Air Port,TECHONOPOLIS,22.58,88.3511,true
+AC-43,Golf Green,Air Port,NEW TOWN,22.585,88.48,false
+AC-43,Golf Green,Air Port,HOME TOWN,22.5813,88.349,true
+AC-43,Golf Green,Air Port,NARKEL BAGAN,22.5819,88.3479,true
+AC-43,Golf Green,Air Port,C.C.2,22.5825,88.3469,true
+AC-43,Golf Green,Air Port,KAIKHALI,22.637,88.439,false
+AC-43,Golf Green,Air Port,AIRPORT GATE NO.1,22.6547,88.4467,false
+AC-43,Golf Green,Air Port,AIRPORT PORT GATE NO.3,22.6547,88.4467,false
+AC-43,Golf Green,Air Port,Air Port,22.585,88.3426,true
+AC-47,Kundghat,Sapoorji,Kundghat,22.5726,88.3639,true
+AC-47,Kundghat,Sapoorji,Tollygunge Tram Depot,22.4965,88.3458,false
+AC-47,Kundghat,Sapoorji,Rashbehari Xing,22.5708,88.3879,true
+AC-47,Kundghat,Sapoorji,Gariahat,22.5186,88.3653,false
+AC-47,Kundghat,Sapoorji,Ruby,22.5135,88.3995,false
+AC-47,Kundghat,Sapoorji,Science City,22.539,88.395,false
+AC-47,Kundghat,Sapoorji,Chingrighata,22.564,88.401,false
+AC-47,Kundghat,Sapoorji,Swasthya Bhawan,22.5661,88.448,true
+AC-47,Kundghat,Sapoorji,SDF,22.5652,88.46,true
+AC-47,Kundghat,Sapoorji,New Town,22.585,88.48,false
+AC-47,Kundghat,Sapoorji,Narkel Bagan,22.5633,88.484,true
+AC-47,Kundghat,Sapoorji,Unitech,22.582,88.476,false
+AC-47,Kundghat,Sapoorji,Sapoorji,22.5615,88.508,false
+AC-50A,Garia,Rajchandra- pur,Garia,22.5186,88.3653,false
+AC-50A,Garia,Rajchandra- pur,Patuli,22.5237,88.3636,true
+AC-50A,Garia,Rajchandra- pur,E.M.Bye Pass,22.5288,88.3618,true
+AC-50A,Garia,Rajchandra- pur,Sc. City,22.5339,88.3601,true
+AC-50A,Garia,Rajchandra- pur,Chingrighata,22.564,88.401,false
+AC-50A,Garia,Rajchandra- pur,HUDCO,22.5973,88.3888,false
+AC-50A,Garia,Rajchandra- pur,VIP Road,22.5492,88.3548,true
+AC-50A,Garia,Rajchandra- pur,Kaikhali,22.637,88.439,false
+AC-50A,Garia,Rajchandra- pur,Airport Gate No. 1,22.6547,88.4467,false
+AC-50A,Garia,Rajchandra- pur,Durganagar,22.5646,88.3496,true
+AC-50A,Garia,Rajchandra- pur,Belghoria Exp. Way,22.5697,88.3478,true
+AC-50A,Garia,Rajchandra- pur,Dakshineswar,22.5748,88.3461,true
+AC-50A,Garia,Rajchandra- pur,Ballyhalt,22.5799,88.3443,true
+AC-50A,Garia,Rajchandra- pur,Rajchandra- pur,22.585,88.3426,true
+AC-52,Amtala,Howrah,Amtala,22.5726,88.3639,true
+AC-52,Amtala,Howrah,Pailan,22.574,88.3615,true
+AC-52,Amtala,Howrah,Joka,22.4435,88.3032,false
+AC-52,Amtala,Howrah,Thakurpukur,22.46,88.303,false
+AC-52,Amtala,Howrah,Behala,22.4975,88.3145,false
+AC-52,Amtala,Howrah,Taratala Xing,22.508,88.312,false
+AC-52,Amtala,Howrah,Khidirpore,22.535,88.326,false
+AC-52,Amtala,Howrah,Carzon Park,22.5822,88.3473,true
+AC-52,Amtala,Howrah,BBD Bag,22.571,88.348,false
+AC-52,Amtala,Howrah,Howrah,22.585,88.3426,false
+C2A,Tollygunge,Ghatatkpukur,Tollygunge,22.4965,88.3458,false
+C2A,Tollygunge,Ghatatkpukur,Tollygunge Phari,22.4965,88.3458,false
+C2A,Tollygunge,Ghatatkpukur,Rabindra Sarovar,22.5049,88.3455,true
+C2A,Tollygunge,Ghatatkpukur,Rashbehari,22.5091,88.3453,true
+C2A,Tollygunge,Ghatatkpukur,Deshapriya Park,22.5134,88.3452,true
+C2A,Tollygunge,Ghatatkpukur,Gariahat,22.5186,88.3653,false
+C2A,Tollygunge,Ghatatkpukur,Ballygunge Station,22.5218,88.3449,true
+C2A,Tollygunge,Ghatatkpukur,Kasba PS,22.526,88.3447,true
+C2A,Tollygunge,Ghatatkpukur,Bosepukur,22.5302,88.3446,true
+C2A,Tollygunge,Ghatatkpukur,Ruby Hospital,22.5135,88.3995,false
+C2A,Tollygunge,Ghatatkpukur,VIP Bazar,22.5386,88.3443,true
+C2A,Tollygunge,Ghatatkpukur,Uttar Panchannagram,22.5429,88.3441,true
+C2A,Tollygunge,Ghatatkpukur,Science City,22.539,88.395,false
+C2A,Tollygunge,Ghatatkpukur,Chowbaga,22.5513,88.3438,true
+C2A,Tollygunge,Ghatatkpukur,Bantala Bazar,22.5555,88.3437,true
+C2A,Tollygunge,Ghatatkpukur,Leather Complex,22.5597,88.3435,true
+C2A,Tollygunge,Ghatatkpukur,Kantatala,22.5639,88.3434,true
+C2A,Tollygunge,Ghatatkpukur,Bhojerhat,22.5681,88.3432,true
+C2A,Tollygunge,Ghatatkpukur,Paglarhat,22.5724,88.3431,true
+C2A,Tollygunge,Ghatatkpukur,Borali Ghat,22.5766,88.3429,true
+C2A,Tollygunge,Ghatatkpukur,Nalmuri,22.5808,88.3428,true
+C2A,Tollygunge,Ghatatkpukur,Ghatatkpukur,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Howrah,22.585,88.3426,false
+C7,Howrah,H M Ghosh College,Barabazar,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Dalhousie,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Esplanade,22.5645,88.3518,false
+C7,Howrah,H M Ghosh College,Babughat,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Princep Ghat,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Hastings,22.548,88.334,false
+C7,Howrah,H M Ghosh College,Khidderpore,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Babubazar,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,BNR More,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Muduali,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Kachhi sarab,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Garden Reach,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Ramnagar,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,Fatehpur,22.585,88.3426,true
+C7,Howrah,H M Ghosh College,H M Ghosh College,22.585,88.3426,true
+C8,Barasat,Joka,Barasat,22.723,88.4815,false
+C8,Barasat,Joka,Dackbanglow More,22.7066,88.471,true
+C8,Barasat,Joka,Madhyamgram,22.699,88.455,false
+C8,Barasat,Joka,B.T. Colleg,22.6737,88.45,true
+C8,Barasat,Joka,Birati,22.67,88.44,false
+C8,Barasat,Joka,Airpport,22.6408,88.4291,true
+C8,Barasat,Joka,Chinar Park,22.6244,88.4186,true
+C8,Barasat,Joka,Eco Park,22.6079,88.4081,true
+C8,Barasat,Joka,Narkelbagn,22.5915,88.3976,true
+C8,Barasat,Joka,Newtown,22.585,88.48,false
+C8,Barasat,Joka,Sec5,22.5586,88.3766,true
+C8,Barasat,Joka,Chingrighata,22.564,88.401,false
+C8,Barasat,Joka,Science City,22.539,88.395,false
+C8,Barasat,Joka,Ruby,22.5135,88.3995,false
+C8,Barasat,Joka,Rashbihari,22.4928,88.3347,true
+C8,Barasat,Joka,Tollygunge,22.4965,88.3458,false
+C8,Barasat,Joka,Kabardanga,22.4599,88.3137,true
+C8,Barasat,Joka,Joka,22.4435,88.3032,false
+C23,Park Circus,Dankuni,Park Circus,22.5726,88.3639,true
+C23,Park Circus,Dankuni,Science City,22.539,88.395,false
+C23,Park Circus,Dankuni,Chingrighata,22.564,88.401,false
+C23,Park Circus,Dankuni,SDF,22.5753,88.3593,true
+C23,Park Circus,Dankuni,Technopolis,22.5775,88.437,false
+C23,Park Circus,Dankuni,Rabindra Tirtha,22.577,88.3563,true
+C23,Park Circus,Dankuni,Nababpur,22.5779,88.3548,true
+C23,Park Circus,Dankuni,Chiner Park,22.5788,88.3533,true
+C23,Park Circus,Dankuni,Airport,22.6547,88.4467,false
+C23,Park Circus,Dankuni,Durganagar,22.5806,88.3502,true
+C23,Park Circus,Dankuni,Nimta,22.5815,88.3487,true
+C23,Park Circus,Dankuni,Dakshineswar,22.5823,88.3472,true
+C23,Park Circus,Dankuni,Bally Halt,22.5832,88.3456,true
+C23,Park Circus,Dankuni,Rajchandrapur,22.5841,88.3441,true
+C23,Park Circus,Dankuni,Dankuni,22.585,88.3426,true
+C24,Rajabazar,Howrah,Rajabazar,22.5726,88.3639,true
+C24,Rajabazar,Howrah,College Street/MG Road,22.5757,88.3586,true
+C24,Rajabazar,Howrah,Central,22.584,88.414,false
+C24,Rajabazar,Howrah,Burrabazar,22.5819,88.3479,true
+C24,Rajabazar,Howrah,Howrah,22.585,88.3426,false
+C26,Baruipur,Howrah,Baruipur,22.5726,88.3639,true
+C26,Baruipur,Howrah,Shibanipith,22.573,88.3631,true
+C26,Baruipur,Howrah,Baruipur Hospital,22.5735,88.3624,true
+C26,Baruipur,Howrah,Baruipur Station,22.5739,88.3616,true
+C26,Baruipur,Howrah,Padmapukur,22.5744,88.3609,true
+C26,Baruipur,Howrah,Khasmallick,22.5748,88.3601,true
+C26,Baruipur,Howrah,Harinavi,22.5753,88.3593,true
+C26,Baruipur,Howrah,Rajpur Bazar,22.5757,88.3586,true
+C26,Baruipur,Howrah,Narendrapur,22.5761,88.3578,true
+C26,Baruipur,Howrah,Kamalgazi,22.5766,88.3571,true
+C26,Baruipur,Howrah,Dhalai Bridge,22.577,88.3563,true
+C26,Baruipur,Howrah,Patuli More,22.5775,88.3555,true
+C26,Baruipur,Howrah,Peerless Hospital,22.5779,88.3548,true
+C26,Baruipur,Howrah,Hiland Park,22.5784,88.354,true
+C26,Baruipur,Howrah,Ajaynagar,22.5788,88.3533,true
+C26,Baruipur,Howrah,EM Bypass,22.5792,88.3525,true
+C26,Baruipur,Howrah,Mukundapur,22.5797,88.3517,true
+C26,Baruipur,Howrah,Kalikapur,22.5801,88.351,true
+C26,Baruipur,Howrah,Ruby Hospital,22.5135,88.3995,false
+C26,Baruipur,Howrah,VIP Bazar. Uttar Panchannagram,22.581,88.3494,true
+C26,Baruipur,Howrah,Science City,22.539,88.395,false
+C26,Baruipur,Howrah,Topsia More,22.5819,88.3479,true
+C26,Baruipur,Howrah,4no. Bridge,22.5823,88.3472,true
+C26,Baruipur,Howrah,Chittaranjan Hospital,22.5828,88.3464,true
+C26,Baruipur,Howrah,CIT Road,22.5832,88.3456,true
+C26,Baruipur,Howrah,Moulali More,22.558,88.365,false
+C26,Baruipur,Howrah,Esplanade,22.5645,88.3518,false
+C26,Baruipur,Howrah,Dalhousie,22.5846,88.3434,true
+C26,Baruipur,Howrah,Howrah,22.585,88.3426,false
+C28,Barrackpur,Howrah,Barrackpur,22.5726,88.3639,true
+C28,Barrackpur,Howrah,Titagarh,22.5733,88.3626,true
+C28,Barrackpur,Howrah,Khardah,22.5741,88.3614,true
+C28,Barrackpur,Howrah,Sodepur Girja,22.5748,88.3601,true
+C28,Barrackpur,Howrah,Kamarhati,22.5755,88.3589,true
+C28,Barrackpur,Howrah,Rathtala More,22.5762,88.3576,true
+C28,Barrackpur,Howrah,Dunlop More,22.577,88.3564,true
+C28,Barrackpur,Howrah,Bonhooghly,22.5777,88.3551,true
+C28,Barrackpur,Howrah,Tobin Road,22.5784,88.3539,true
+C28,Barrackpur,Howrah,Sinthee More,22.5792,88.3526,true
+C28,Barrackpur,Howrah,Chiria More,22.5799,88.3514,true
+C28,Barrackpur,Howrah,Shyambazar,22.6026,88.3712,false
+C28,Barrackpur,Howrah,Rajballavpara,22.5814,88.3489,true
+C28,Barrackpur,Howrah,Sovabazar,22.5821,88.3476,true
+C28,Barrackpur,Howrah,Girish Park,22.583,88.358,false
+C28,Barrackpur,Howrah,MG Road,22.5835,88.3451,true
+C28,Barrackpur,Howrah,Barabazar,22.5843,88.3439,true
+C28,Barrackpur,Howrah,Howrah,22.585,88.3426,false
+C29,Barrackpur,Barasat,Barrackpur,22.5726,88.3639,true
+C29,Barrackpur,Barasat,Barrackpore Chiria More,22.5833,88.3723,true
+C29,Barrackpur,Barasat,Barrackpore Station,22.5941,88.3807,true
+C29,Barrackpur,Barasat,Subhash Colony,22.6048,88.3891,true
+C29,Barrackpur,Barasat,Wireless More,22.6156,88.3975,true
+C29,Barrackpur,Barasat,Mohanpur,22.6263,88.4059,true
+C29,Barrackpur,Barasat,Debpukur,22.6371,88.4143,true
+C29,Barrackpur,Barasat,Chapuria,22.6478,88.4227,true
+C29,Barrackpur,Barasat,Mathrangi,22.6585,88.4311,true
+C29,Barrackpur,Barasat,Nilgunge,22.6693,88.4395,true
+C29,Barrackpur,Barasat,Rangapur,22.68,88.4479,true
+C29,Barrackpur,Barasat,Kokapur,22.6908,88.4563,true
+C29,Barrackpur,Barasat,Jagannathpur,22.7015,88.4647,true
+C29,Barrackpur,Barasat,Barbaria,22.7123,88.4731,true
+C29,Barrackpur,Barasat,Barasat,22.723,88.4815,false
+C31,Karunamoyee,Bhattanagar,Karunamoyee,22.5867,88.4183,false
+C31,Karunamoyee,Bhattanagar,SDF,22.5866,88.412,true
+C31,Karunamoyee,Bhattanagar,Technopolis,22.5775,88.437,false
+C31,Karunamoyee,Bhattanagar,Rabindra Tirtha,22.5863,88.3994,true
+C31,Karunamoyee,Bhattanagar,Nababpur,22.5861,88.3931,true
+C31,Karunamoyee,Bhattanagar,Chiner Park,22.586,88.3868,true
+C31,Karunamoyee,Bhattanagar,Airport,22.6547,88.4467,false
+C31,Karunamoyee,Bhattanagar,Durganagar,22.5857,88.3741,true
+C31,Karunamoyee,Bhattanagar,Nimta,22.5856,88.3678,true
+C31,Karunamoyee,Bhattanagar,Dakshineswar,22.5854,88.3615,true
+C31,Karunamoyee,Bhattanagar,Bally Ghat,22.5853,88.3552,true
+C31,Karunamoyee,Bhattanagar,Belurmath,22.5851,88.3489,true
+C31,Karunamoyee,Bhattanagar,Bhattanagar,22.585,88.3426,true
+C36,Rajabazar,Hanskhali,Rajabazar,22.5726,88.3639,true
+C36,Rajabazar,Hanskhali,Esplanade,22.5645,88.3518,false
+C36,Rajabazar,Hanskhali,Rabindra Sadan/PTS,22.539,88.349,false
+C36,Rajabazar,Hanskhali,Toll Tax/College ghat,22.58,88.3511,true
+C36,Rajabazar,Hanskhali,D. Sekh Lane,22.5825,88.3469,true
+C36,Rajabazar,Hanskhali,Hanskhali,22.585,88.3426,true
+C37,Amtala,Howrah,Amtala,22.5726,88.3639,true
+C37,Amtala,Howrah,Bishnupur,22.5733,88.3626,true
+C37,Amtala,Howrah,Khariberia,22.5741,88.3614,true
+C37,Amtala,Howrah,Bhasha 14no,22.5748,88.3601,true
+C37,Amtala,Howrah,Pailan,22.5755,88.3589,true
+C37,Amtala,Howrah,Joka Bridge,22.4435,88.3032,false
+C37,Amtala,Howrah,Thakurpukur,22.46,88.303,false
+C37,Amtala,Howrah,Shilpara,22.5777,88.3551,true
+C37,Amtala,Howrah,Sakher Bazar,22.5784,88.3539,true
+C37,Amtala,Howrah,Behala,22.4975,88.3145,false
+C37,Amtala,Howrah,Majherhat,22.5799,88.3514,true
+C37,Amtala,Howrah,Mominpore,22.527,88.328,false
+C37,Amtala,Howrah,Ekbalpur,22.5814,88.3489,true
+C37,Amtala,Howrah,Khidderpore,22.5821,88.3476,true
+C37,Amtala,Howrah,Hastings,22.548,88.334,false
+C37,Amtala,Howrah,Esplanade,22.5645,88.3518,false
+C37,Amtala,Howrah,Dalhousie,22.5843,88.3439,true
+C37,Amtala,Howrah,Howrah,22.585,88.3426,false
+C42,Ganganagar,Howrah,Ganganagar,22.5726,88.3639,true
+C42,Ganganagar,Howrah,BT College,22.5733,88.3628,true
+C42,Ganganagar,Howrah,Mickelnagar,22.5739,88.3617,true
+C42,Ganganagar,Howrah,Birati,22.67,88.44,false
+C42,Ganganagar,Howrah,Airport 1 No. Gate,22.6547,88.4467,false
+C42,Ganganagar,Howrah,Kaikhali,22.637,88.439,false
+C42,Ganganagar,Howrah,Baguiati,22.621,88.428,false
+C42,Ganganagar,Howrah,Kestopur,22.603,88.42,false
+C42,Ganganagar,Howrah,Laketown,22.5778,88.3549,true
+C42,Ganganagar,Howrah,Ultadanga,22.5973,88.3888,false
+C42,Ganganagar,Howrah,Kankurgachi,22.5791,88.3527,true
+C42,Ganganagar,Howrah,Maniktala,22.5798,88.3516,true
+C42,Ganganagar,Howrah,Rajabazar,22.5804,88.3504,true
+C42,Ganganagar,Howrah,Sealdah,22.567,88.3713,false
+C42,Ganganagar,Howrah,Bank of India,22.5817,88.3482,true
+C42,Ganganagar,Howrah,Bowbazar,22.5824,88.3471,true
+C42,Ganganagar,Howrah,Central Avenue,22.583,88.346,true
+C42,Ganganagar,Howrah,BBD Bag/GPO,22.571,88.348,false
+C42,Ganganagar,Howrah,Stand Road,22.5843,88.3437,true
+C42,Ganganagar,Howrah,Howrah,22.585,88.3426,false
+C43,Habra,Garia,Habra,22.5726,88.3639,true
+C43,Habra,Garia,Ashoknagar,22.5698,88.364,true
+C43,Habra,Garia,Guma,22.5669,88.364,true
+C43,Habra,Garia,Bira,22.67,88.44,false
+C43,Habra,Garia,Duttapukur,22.5612,88.3642,true
+C43,Habra,Garia,Barasat,22.723,88.4815,false
+C43,Habra,Garia,Madhyamgram,22.699,88.455,false
+C43,Habra,Garia,Airport 1no,22.6547,88.4467,false
+C43,Habra,Garia,Chinar Park,22.5499,88.3645,true
+C43,Habra,Garia,Eco Park,22.547,88.3646,true
+C43,Habra,Garia,Narkelbagn,22.5442,88.3646,true
+C43,Habra,Garia,Newtown,22.585,88.48,false
+C43,Habra,Garia,Sec5,22.5385,88.3648,true
+C43,Habra,Garia,Chingrighata,22.564,88.401,false
+C43,Habra,Garia,Science City,22.539,88.395,false
+C43,Habra,Garia,Ruby,22.5135,88.3995,false
+C43,Habra,Garia,Ajaynagar,22.5271,88.3651,true
+C43,Habra,Garia,Peerless,22.5243,88.3652,true
+C43,Habra,Garia,Patuli,22.5214,88.3652,true
+C43,Habra,Garia,Garia,22.5186,88.3653,false
+C46,Baruipur,Nabanna,Baruipur,22.5726,88.3639,true
+C46,Baruipur,Nabanna,Hastings/Watgangemore,22.548,88.334,false
+C46,Baruipur,Nabanna,Taratala,22.508,88.312,false
+C46,Baruipur,Nabanna,Behala Tram Depot,22.4975,88.3145,false
+C46,Baruipur,Nabanna,Sakherbajar,22.5687,88.3546,true
+C46,Baruipur,Nabanna,3A Bus Stand,22.5678,88.3523,true
+C46,Baruipur,Nabanna,Pilan,22.5668,88.35,true
+C46,Baruipur,Nabanna,Kheriberia,22.5658,88.3477,true
+C46,Baruipur,Nabanna,Amtala,22.5649,88.3454,true
+C46,Baruipur,Nabanna,Rajarhat,22.5639,88.343,true
+C46,Baruipur,Nabanna,Tahelarampur bazar,22.563,88.3407,true
+C46,Baruipur,Nabanna,Amratal,22.562,88.3384,true
+C46,Baruipur,Nabanna,Magurkhali Bridge,22.561,88.3361,true
+C46,Baruipur,Nabanna,Dhamua,22.5601,88.3338,true
+C46,Baruipur,Nabanna,Basundharia,22.5591,88.3315,true
+C46,Baruipur,Nabanna,Suryapur,22.5581,88.3291,true
+C46,Baruipur,Nabanna,Ranabelia ghat,22.5572,88.3268,true
+C46,Baruipur,Nabanna,Nabanna,22.5562,88.3245,false
+C48,Barasat/ Ecospace,Baruipur,Barasat/ Ecospace,22.723,88.4815,false
+C48,Barasat/ Ecospace,Baruipur,Madhyamgram,22.699,88.455,false
+C48,Barasat/ Ecospace,Baruipur,Airport 1 No,22.6547,88.4467,false
+C48,Barasat/ Ecospace,Baruipur,Chinar Park,22.7023,88.4607,true
+C48,Barasat/ Ecospace,Baruipur,Eco Park,22.6954,88.4537,true
+C48,Barasat/ Ecospace,Baruipur,Aliah,22.6885,88.4468,true
+C48,Barasat/ Ecospace,Baruipur,Ecospace,22.6816,88.4398,true
+C48,Barasat/ Ecospace,Baruipur,Narkelbagan,22.6747,88.4329,true
+C48,Barasat/ Ecospace,Baruipur,Newtown,22.585,88.48,false
+C48,Barasat/ Ecospace,Baruipur,Sector 5,22.6609,88.419,true
+C48,Barasat/ Ecospace,Baruipur,Chingrighata,22.564,88.401,false
+C48,Barasat/ Ecospace,Baruipur,Science City,22.539,88.395,false
+C48,Barasat/ Ecospace,Baruipur,Ruby,22.5135,88.3995,false
+C48,Barasat/ Ecospace,Baruipur,Ajaynagar,22.6333,88.3912,true
+C48,Barasat/ Ecospace,Baruipur,Peerless,22.6264,88.3843,true
+C48,Barasat/ Ecospace,Baruipur,Patuli,22.6195,88.3773,true
+C48,Barasat/ Ecospace,Baruipur,Garia,22.5186,88.3653,false
+C48,Barasat/ Ecospace,Baruipur,Narendrapur,22.6057,88.3634,true
+C48,Barasat/ Ecospace,Baruipur,Harinavi,22.5988,88.3565,true
+C48,Barasat/ Ecospace,Baruipur,Padmapukur,22.5919,88.3495,true
+C48,Barasat/ Ecospace,Baruipur,Baruipur,22.585,88.3426,true
+D17,Garia,KWIC,Garia,22.5186,88.3653,false
+D17,Garia,KWIC,Jdavpur,22.5252,88.363,true
+D17,Garia,KWIC,Anwar Shah Road,22.5319,88.3608,true
+D17,Garia,KWIC,Hazra Crossing,22.523,88.345,false
+D17,Garia,KWIC,Rabindra Sadan/PTS,22.539,88.349,false
+D17,Garia,KWIC,Toll Tax/Carryroad,22.5518,88.3539,true
+D17,Garia,KWIC,Belepole,22.5584,88.3517,true
+D17,Garia,KWIC,Santragachi,22.5651,88.3494,true
+D17,Garia,KWIC,Kona Express/NH6,22.5717,88.3471,true
+D17,Garia,KWIC,Salap,22.5784,88.3449,true
+D17,Garia,KWIC,KWIC,22.585,88.3426,true
+D1A,Barasat,Tollygunge,Barasat,22.723,88.4815,false
+D1A,Barasat,Tollygunge,Dackbanglow More,22.7097,88.4735,true
+D1A,Barasat,Tollygunge,Madhyamgram,22.699,88.455,false
+D1A,Barasat,Tollygunge,B. T. College,22.683,88.4576,true
+D1A,Barasat,Tollygunge,Airport,22.6547,88.4467,false
+D1A,Barasat,Tollygunge,Baguiati,22.621,88.428,false
+D1A,Barasat,Tollygunge,Birati,22.67,88.44,false
+D1A,Barasat,Tollygunge,Kestopur,22.603,88.42,false
+D1A,Barasat,Tollygunge,Laketown,22.6164,88.4176,true
+D1A,Barasat,Tollygunge,Ultadanga,22.5973,88.3888,false
+D1A,Barasat,Tollygunge,EM Byapss,22.5898,88.4017,true
+D1A,Barasat,Tollygunge,Belaghata,22.5764,88.3937,true
+D1A,Barasat,Tollygunge,Chinghreeghata,22.5631,88.3857,true
+D1A,Barasat,Tollygunge,Science City,22.539,88.395,false
+D1A,Barasat,Tollygunge,Ruby,22.5135,88.3995,false
+D1A,Barasat,Tollygunge,Gariahgat,22.4645,88.3813,false
+D1A,Barasat,Tollygunge,Rashbihari,22.5098,88.3538,true
+D1A,Barasat,Tollygunge,Tollygunge,22.4965,88.3458,false
+E-1,Jadavpur,Howrah,Jadavpur,22.4988,88.3716,false
+E-1,Jadavpur,Howrah,Dhakuria,22.51,88.364,false
+E-1,Jadavpur,Howrah,Golpark,22.512,88.367,false
+E-1,Jadavpur,Howrah,Lake Kali Bari,22.5253,88.3627,true
+E-1,Jadavpur,Howrah,RB Avenue,22.532,88.3604,true
+E-1,Jadavpur,Howrah,Hazra,22.523,88.345,false
+E-1,Jadavpur,Howrah,Elgin,22.5395,88.352,false
+E-1,Jadavpur,Howrah,Rabindra Sadan,22.539,88.349,false
+E-1,Jadavpur,Howrah,Park St,22.551,88.3524,false
+E-1,Jadavpur,Howrah,Esplanade,22.5645,88.3518,false
+E-1,Jadavpur,Howrah,BBD Bag,22.5717,88.3471,true
+E-1,Jadavpur,Howrah,Howrah,22.585,88.3426,false
+E-4,Parnasree,Howrah,Parnasree,22.502,88.307,false
+E-4,Parnasree,Howrah,Taratala Xing,22.508,88.312,false
+E-4,Parnasree,Howrah,Mominpur,22.527,88.328,false
+E-4,Parnasree,Howrah,Khiderpur,22.5297,88.3189,true
+E-4,Parnasree,Howrah,Casurina Ave,22.5389,88.3228,true
+E-4,Parnasree,Howrah,Esplanade,22.5645,88.3518,false
+E-4,Parnasree,Howrah,BBD Bag,22.571,88.348,false
+E-4,Parnasree,Howrah,Howrah Bridge East,22.585,88.3426,false
+E-4,Parnasree,Howrah,Howrah Stn,22.585,88.3426,false
+E-4,Parnasree,Howrah,Howrah,22.585,88.3426,false
+E-32,Neilgunj,Howrah,Neilgunj,22.5726,88.3639,true
+E-32,Neilgunj,Howrah,Nilgunge Depot,22.5732,88.3629,true
+E-32,Neilgunj,Howrah,Mohanpur,22.5738,88.3619,true
+E-32,Neilgunj,Howrah,Lalkuthi,22.5744,88.3609,true
+E-32,Neilgunj,Howrah,BKP/Chiriamore,22.575,88.3598,true
+E-32,Neilgunj,Howrah,Talpukur,22.5756,88.3588,true
+E-32,Neilgunj,Howrah,Titagarh P.S,22.5761,88.3578,true
+E-32,Neilgunj,Howrah,Khardha,22.5767,88.3568,true
+E-32,Neilgunj,Howrah,Sukchar Manument,22.5773,88.3558,true
+E-32,Neilgunj,Howrah,Panihati,22.5779,88.3548,true
+E-32,Neilgunj,Howrah,Kamarhati,22.5785,88.3538,true
+E-32,Neilgunj,Howrah,Rathtala,22.5791,88.3527,true
+E-32,Neilgunj,Howrah,Dunlop,22.5797,88.3517,true
+E-32,Neilgunj,Howrah,SinthiMore,22.5803,88.3507,true
+E-32,Neilgunj,Howrah,Shyambazar,22.6026,88.3712,false
+E-32,Neilgunj,Howrah,Gray St,22.5815,88.3487,true
+E-32,Neilgunj,Howrah,Vivekananda Rd,22.582,88.3477,true
+E-32,Neilgunj,Howrah,MG Rd,22.5826,88.3467,true
+E-32,Neilgunj,Howrah,Satya Narayan Park,22.5832,88.3456,true
+E-32,Neilgunj,Howrah,Howrah Bridge East,22.585,88.3426,false
+E-32,Neilgunj,Howrah,Howrah Stn,22.585,88.3426,false
+E-32,Neilgunj,Howrah,Howrah,22.585,88.3426,false
+E36,Habra,Santragachi,Habra,22.5726,88.3639,true
+E36,Habra,Santragachi,Ashoknagar,22.5731,88.363,true
+E36,Habra,Santragachi,Guma,22.5737,88.362,true
+E36,Habra,Santragachi,Bira,22.67,88.44,false
+E36,Habra,Santragachi,Duttapukur,22.5748,88.3602,true
+E36,Habra,Santragachi,Barasat,22.723,88.4815,false
+E36,Habra,Santragachi,Dackbanglow More,22.5758,88.3583,true
+E36,Habra,Santragachi,Madhyamgram,22.699,88.455,false
+E36,Habra,Santragachi,B.T. College,22.5769,88.3565,true
+E36,Habra,Santragachi,Mickel Nagar,22.5775,88.3556,true
+E36,Habra,Santragachi,Airport 1 no,22.6547,88.4467,false
+E36,Habra,Santragachi,Baguiati,22.621,88.428,false
+E36,Habra,Santragachi,Kestopur,22.603,88.42,false
+E36,Habra,Santragachi,Laketown,22.5796,88.3519,true
+E36,Habra,Santragachi,Ultadanga,22.5973,88.3888,false
+E36,Habra,Santragachi,Kankugachi,22.5807,88.35,true
+E36,Habra,Santragachi,Maniktala,22.5812,88.3491,true
+E36,Habra,Santragachi,Girish Park,22.583,88.358,false
+E36,Habra,Santragachi,LalBazar,22.5823,88.3472,true
+E36,Habra,Santragachi,Esplanade,22.5645,88.3518,false
+E36,Habra,Santragachi,Rabinrasadan/PTS,22.5834,88.3454,true
+E36,Habra,Santragachi,Toll Tax/Carry Road,22.5839,88.3445,true
+E36,Habra,Santragachi,Belepore,22.5845,88.3435,true
+E36,Habra,Santragachi,Santragachi,22.585,88.3426,true
+E 36 Spl,Barasat,Santragachi,Barasat,22.723,88.4815,false
+E 36 Spl,Barasat,Santragachi,Dackbanglow More,22.7153,88.4738,true
+E 36 Spl,Barasat,Santragachi,Madhyamgram,22.699,88.455,false
+E 36 Spl,Barasat,Santragachi,B. T. College,22.7,88.4583,true
+E 36 Spl,Barasat,Santragachi,Birati,22.67,88.44,false
+E 36 Spl,Barasat,Santragachi,Airport,22.6547,88.4467,false
+E 36 Spl,Barasat,Santragachi,Baguiati,22.621,88.428,false
+E 36 Spl,Barasat,Santragachi,Kestopur,22.603,88.42,false
+E 36 Spl,Barasat,Santragachi,Laketown,22.6617,88.4198,true
+E 36 Spl,Barasat,Santragachi,Ultadanga,22.5973,88.3888,false
+E 36 Spl,Barasat,Santragachi,Kankugachi,22.6463,88.4043,true
+E 36 Spl,Barasat,Santragachi,Maniktala,22.6387,88.3966,true
+E 36 Spl,Barasat,Santragachi,Girish Park,22.583,88.358,false
+E 36 Spl,Barasat,Santragachi,LalBazar,22.6233,88.3812,true
+E 36 Spl,Barasat,Santragachi,Esplanade,22.5645,88.3518,false
+E 36 Spl,Barasat,Santragachi,PTS,22.608,88.3658,true
+E 36 Spl,Barasat,Santragachi,Carryroad,22.6003,88.358,true
+E 36 Spl,Barasat,Santragachi,Belepole,22.5927,88.3503,true
+E 36 Spl,Barasat,Santragachi,Santragachi,22.585,88.3426,true
+E 37A,Barasat,Esplanade,Barasat,22.723,88.4815,false
+E 37A,Barasat,Esplanade,Dackbanglow More,22.7117,88.4722,true
+E 37A,Barasat,Esplanade,Madhyamgram,22.699,88.455,false
+E 37A,Barasat,Esplanade,B. T. College,22.689,88.4537,true
+E 37A,Barasat,Esplanade,Birati,22.67,88.44,false
+E 37A,Barasat,Esplanade,Airport,22.6547,88.4467,false
+E 37A,Barasat,Esplanade,Baguiati,22.621,88.428,false
+E 37A,Barasat,Esplanade,Kestopur,22.603,88.42,false
+E 37A,Barasat,Esplanade,Laketown,22.6324,88.4074,true
+E 37A,Barasat,Esplanade,Ultadanga,22.5973,88.3888,false
+E 37A,Barasat,Esplanade,Kankugachi,22.6098,88.3889,true
+E 37A,Barasat,Esplanade,Maniktala,22.5985,88.3796,true
+E 37A,Barasat,Esplanade,Girish Park,22.583,88.358,false
+E 37A,Barasat,Esplanade,LalBazar,22.5758,88.3611,true
+E 37A,Barasat,Esplanade,Esplanade,22.5645,88.3518,false
+E43A,Howrah,Bhebia,Howrah,22.585,88.3426,false
+E43A,Howrah,Bhebia,Dalhousie,22.585,88.3426,true
+E43A,Howrah,Bhebia,Esplanade,22.5645,88.3518,false
+E43A,Howrah,Bhebia,Moulali More,22.558,88.365,false
+E43A,Howrah,Bhebia,Park Circus,22.585,88.3426,true
+E43A,Howrah,Bhebia,Topsia More,22.585,88.3426,true
+E43A,Howrah,Bhebia,Science City,22.539,88.395,false
+E43A,Howrah,Bhebia,Bantala,22.585,88.3426,true
+E43A,Howrah,Bhebia,Katatala,22.585,88.3426,true
+E43A,Howrah,Bhebia,Karidanga,22.585,88.3426,true
+E43A,Howrah,Bhebia,Bhojerhat,22.585,88.3426,true
+E43A,Howrah,Bhebia,Paglahat,22.585,88.3426,true
+E43A,Howrah,Bhebia,Baralighat,22.585,88.3426,true
+E43A,Howrah,Bhebia,Ghatakpukur,22.585,88.3426,true
+E43A,Howrah,Bhebia,Chandipur,22.585,88.3426,true
+E43A,Howrah,Bhebia,Bhushighata,22.585,88.3426,true
+E43A,Howrah,Bhebia,Bamanpukur,22.585,88.3426,true
+E43A,Howrah,Bhebia,Minakhan,22.585,88.3426,true
+E43A,Howrah,Bhebia,Joypur,22.585,88.3426,true
+E43A,Howrah,Bhebia,Malancha,22.585,88.3426,true
+E43A,Howrah,Bhebia,Chaital,22.585,88.3426,true
+E43A,Howrah,Bhebia,Battala,22.585,88.3426,true
+E43A,Howrah,Bhebia,Nimchabari,22.585,88.3426,true
+E43A,Howrah,Bhebia,Bhebia,22.585,88.3426,true
+E75,Barasat,Baruipur,Barasat,22.723,88.4815,false
+E75,Barasat,Baruipur,Dackbalglow More,22.717,88.4755,true
+E75,Barasat,Baruipur,Madhyamgram,22.699,88.455,false
+E75,Barasat,Baruipur,B.T. College,22.705,88.4634,true
+E75,Barasat,Baruipur,Mickel Nagar,22.699,88.4573,true
+E75,Barasat,Baruipur,Birati,22.67,88.44,false
+E75,Barasat,Baruipur,Airpport,22.687,88.4453,true
+E75,Barasat,Baruipur,Chinar Park,22.681,88.4392,true
+E75,Barasat,Baruipur,Eco Park,22.675,88.4332,true
+E75,Barasat,Baruipur,Narkelbagn,22.669,88.4271,true
+E75,Barasat,Baruipur,Newtown,22.585,88.48,false
+E75,Barasat,Baruipur,Sec5,22.657,88.4151,true
+E75,Barasat,Baruipur,Chingrighata,22.564,88.401,false
+E75,Barasat,Baruipur,Science City,22.539,88.395,false
+E75,Barasat,Baruipur,Bantala,22.639,88.397,true
+E75,Barasat,Baruipur,Kantala,22.633,88.3909,true
+E75,Barasat,Baruipur,Karaidanga,22.627,88.3849,true
+E75,Barasat,Baruipur,Bhojerhat,22.621,88.3788,true
+E75,Barasat,Baruipur,Paglahat,22.615,88.3728,true
+E75,Barasat,Baruipur,Baralighat,22.609,88.3668,true
+E75,Barasat,Baruipur,Ghatakpukur,22.603,88.3607,true
+E75,Barasat,Baruipur,Bodra,22.597,88.3547,true
+E75,Barasat,Baruipur,Champahati,22.591,88.3486,true
+E75,Barasat,Baruipur,Baruipur,22.585,88.3426,true
+E77,Esplanade,Sukanta Park,Esplanade,22.5645,88.3518,false
+E77,Esplanade,Sukanta Park,Rabindra Sadan/PTS,22.539,88.349,false
+E77,Esplanade,Sukanta Park,Toll Tax/Carry Road,22.5669,88.3507,true
+E77,Esplanade,Sukanta Park,Belepole,22.5681,88.3502,true
+E77,Esplanade,Sukanta Park,Santragachi,22.5693,88.3496,true
+E77,Esplanade,Sukanta Park,NH,22.5705,88.3491,true
+E77,Esplanade,Sukanta Park,6 Crossing,22.5717,88.3486,true
+E77,Esplanade,Sukanta Park,Salap More,22.5729,88.348,true
+E77,Esplanade,Sukanta Park,Makardaha,22.5741,88.3475,true
+E77,Esplanade,Sukanta Park,Domjur,22.5754,88.3469,true
+E77,Esplanade,Sukanta Park,Rajapur,22.5766,88.3464,true
+E77,Esplanade,Sukanta Park,Dakshinbari,22.5778,88.3458,true
+E77,Esplanade,Sukanta Park,Bargachia,22.579,88.3453,true
+E77,Esplanade,Sukanta Park,Kalitala bazar,22.5802,88.3448,true
+E77,Esplanade,Sukanta Park,Ichanagari,22.5814,88.3442,true
+E77,Esplanade,Sukanta Park,Jagatballavpur,22.5826,88.3437,true
+E77,Esplanade,Sukanta Park,Dilakhash,22.5838,88.3431,true
+E77,Esplanade,Sukanta Park,Sukanta Park,22.585,88.3426,true
+EB1,Nabanna,Newtown,Nabanna,22.5562,88.3245,false
+EB1,Nabanna,Newtown,Mandirtala,22.5584,88.3365,true
+EB1,Nabanna,Newtown,Vidyasagar Setu,22.5606,88.3484,true
+EB1,Nabanna,Newtown,PTS More,22.5628,88.3604,true
+EB1,Nabanna,Newtown,Rabindra Sadan,22.539,88.349,false
+EB1,Nabanna,Newtown,Minto Park,22.5673,88.3843,true
+EB1,Nabanna,Newtown,Beckbagan,22.5695,88.3963,true
+EB1,Nabanna,Newtown,Park Circus,22.5717,88.4082,true
+EB1,Nabanna,Newtown,Science City,22.539,88.395,false
+EB1,Nabanna,Newtown,Chingrighata,22.564,88.401,false
+EB1,Nabanna,Newtown,Wipro More,22.5784,88.4441,true
+EB1,Nabanna,Newtown,College More,22.576,88.434,false
+EB1,Nabanna,Newtown,DLF 1,22.5828,88.468,true
+EB1,Nabanna,Newtown,Newtown,22.585,88.48,false
+EB3,Tollygunge,Eco space,Tollygunge,22.4965,88.3458,false
+EB3,Tollygunge,Eco space,Rashbehari,22.5014,88.3456,true
+EB3,Tollygunge,Eco space,Deshapriya Park,22.5063,88.3454,true
+EB3,Tollygunge,Eco space,Gariahat,22.5186,88.3653,false
+EB3,Tollygunge,Eco space,Ruby Hospital,22.5135,88.3995,false
+EB3,Tollygunge,Eco space,Science City,22.539,88.395,false
+EB3,Tollygunge,Eco space,Mathpukur,22.526,88.3447,true
+EB3,Tollygunge,Eco space,Chingrighata,22.564,88.401,false
+EB3,Tollygunge,Eco space,Nicco Park,22.571,88.42,false
+EB3,Tollygunge,Eco space,Wipro More,22.5408,88.3442,true
+EB3,Tollygunge,Eco space,SDF More,22.5457,88.344,true
+EB3,Tollygunge,Eco space,College More,22.576,88.434,false
+EB3,Tollygunge,Eco space,DLF 1,22.5555,88.3437,true
+EB3,Tollygunge,Eco space,Newtown,22.585,88.48,false
+EB3,Tollygunge,Eco space,Axis Mall,22.5653,88.3433,true
+EB3,Tollygunge,Eco space,Narkelbagan,22.5703,88.3431,true
+EB3,Tollygunge,Eco space,Unitech Gate 2,22.582,88.476,false
+EB3,Tollygunge,Eco space,DLF 2,22.5801,88.3428,true
+EB3,Tollygunge,Eco space,Eco space,22.585,88.3426,true
+EB-12,Barasat,Sapoorji,Barasat,22.723,88.4815,false
+EB-12,Barasat,Sapoorji,Via,22.7095,88.4837,true
+EB-12,Barasat,Sapoorji,Hridaypur,22.6961,88.4859,true
+EB-12,Barasat,Sapoorji,Madhyamgram Chowrasta,22.4975,88.3145,false
+EB-12,Barasat,Sapoorji,New Barrackpur B.T. College,22.6692,88.4903,true
+EB-12,Barasat,Sapoorji,Bankra More,22.6557,88.4925,true
+EB-12,Barasat,Sapoorji,Airport Gate 1,22.6547,88.4467,false
+EB-12,Barasat,Sapoorji,City Centre II,22.5885,88.408,false
+EB-12,Barasat,Sapoorji,Eco Park,22.6153,88.4992,true
+EB-12,Barasat,Sapoorji,Aliah University,22.6019,88.5014,true
+EB-12,Barasat,Sapoorji,Eco Space,22.5884,88.5036,true
+EB-12,Barasat,Sapoorji,Adibasi Bhavan,22.575,88.5058,true
+EB-12,Barasat,Sapoorji,Sapoorji,22.5615,88.508,false
+EB-14,Santragachi,Eco Space,Santragachi,22.5726,88.3639,true
+EB-14,Santragachi,Eco Space,Via,22.5733,88.3627,true
+EB-14,Santragachi,Eco Space,Betore More,22.574,88.3615,true
+EB-14,Santragachi,Eco Space,Mandirtala,22.5747,88.3603,true
+EB-14,Santragachi,Eco Space,Toll Plaza,22.5754,88.3592,true
+EB-14,Santragachi,Eco Space,P.T.S,22.576,88.358,true
+EB-14,Santragachi,Eco Space,Rabindra Sadan,22.539,88.349,false
+EB-14,Santragachi,Eco Space,Beckbagan,22.5774,88.3556,true
+EB-14,Santragachi,Eco Space,Topsia Road Xing,22.5781,88.3544,true
+EB-14,Santragachi,Eco Space,Sc. City &ndash,22.5788,88.3533,true
+EB-14,Santragachi,Eco Space,Chingrighata,22.564,88.401,false
+EB-14,Santragachi,Eco Space,Nicco Park,22.571,88.42,false
+EB-14,Santragachi,Eco Space,Swastha Bhawan,22.5809,88.3497,true
+EB-14,Santragachi,Eco Space,College More,22.576,88.434,false
+EB-14,Santragachi,Eco Space,Technopolish,22.5775,88.437,false
+EB-14,Santragachi,Eco Space,New Town,22.585,88.48,false
+EB-14,Santragachi,Eco Space,Narkelbagan,22.5836,88.345,true
+EB-14,Santragachi,Eco Space,Unitech,22.582,88.476,false
+EB-14,Santragachi,Eco Space,Eco Space,22.585,88.3426,true
+M-7B,Shibrampur,Howrah Station,Shibrampur,22.5726,88.3639,true
+M-7B,Shibrampur,Howrah Station,Bakultala,22.5737,88.362,true
+M-7B,Shibrampur,Howrah Station,Behala Chowrastha,22.4975,88.3145,false
+M-7B,Shibrampur,Howrah Station,Raja Rammohan Roy Rd,22.576,88.3581,true
+M-7B,Shibrampur,Howrah Station,Karunamoyee,22.5867,88.4183,false
+M-7B,Shibrampur,Howrah Station,Tollygunge Metro,22.4965,88.3458,false
+M-7B,Shibrampur,Howrah Station,Rashbehari Xing,22.5794,88.3523,true
+M-7B,Shibrampur,Howrah Station,Exide,22.539,88.349,false
+M-7B,Shibrampur,Howrah Station,Park Street,22.551,88.3524,false
+M-7B,Shibrampur,Howrah Station,Esplanade,22.5645,88.3518,false
+M-7B,Shibrampur,Howrah Station,Mission Row Xing/ BBD Bag,22.571,88.348,false
+M-7B,Shibrampur,Howrah Station,Howrah Station,22.585,88.3426,false
+M-7C,Sasthir More,Howrah,Sasthir More,22.5726,88.3639,true
+M-7C,Sasthir More,Howrah,Bakultala,22.5736,88.3623,true
+M-7C,Sasthir More,Howrah,Chowrasta,22.4975,88.3145,false
+M-7C,Sasthir More,Howrah,Manton,22.5755,88.359,true
+M-7C,Sasthir More,Howrah,Behala P.S,22.4975,88.3145,false
+M-7C,Sasthir More,Howrah,Taratala Xing,22.508,88.312,false
+M-7C,Sasthir More,Howrah,Mominpur,22.527,88.328,false
+M-7C,Sasthir More,Howrah,Kidderpore,22.5793,88.3524,true
+M-7C,Sasthir More,Howrah,Casurina Ave,22.5802,88.3508,true
+M-7C,Sasthir More,Howrah,Esplanade,22.5645,88.3518,false
+M-7C,Sasthir More,Howrah,BBD Bag,22.571,88.348,false
+M-7C,Sasthir More,Howrah,Howrah Bridge East,22.585,88.3426,false
+M-7C,Sasthir More,Howrah,Howrah Stn,22.585,88.3426,false
+M-7C,Sasthir More,Howrah,Howrah,22.585,88.3426,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Sonamukhi Bazar,22.5726,88.3639,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Sarsuna,22.478,88.289,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Behala chowrasta,22.4975,88.3145,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Behala Tram Depot,22.4975,88.3145,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Taratala Xing,22.508,88.312,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Mint,22.5757,88.3586,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Mominpur,22.527,88.328,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Gopalnagar,22.5769,88.3564,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Hazra,22.523,88.345,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Elgin,22.5395,88.352,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Park Street,22.551,88.3524,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Esplanade,22.5645,88.3518,false
+M-7D,Sonamukhi Bazar,Kankurgachi,S.C.Mallick Square,22.58,88.3511,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Moulali,22.558,88.365,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Sealdah,22.567,88.3713,false
+M-7D,Sonamukhi Bazar,Kankurgachi,Canal Bridge(East),22.5819,88.3479,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Rashmoni Bazar,22.5825,88.3469,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Beliaghata /CITRd. Xing,22.5831,88.3458,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Phool Bagan,22.5838,88.3447,true
+M-7D,Sonamukhi Bazar,Kankurgachi,Kankurgachi,22.5844,88.3437,true
+M-7E,Bagpota,Howrah,Bagpota,22.5726,88.3639,true
+M-7E,Bagpota,Howrah,Kestor More,22.5736,88.3621,true
+M-7E,Bagpota,Howrah,Sarsuna,22.478,88.289,false
+M-7E,Bagpota,Howrah,Behala,22.4975,88.3145,false
+M-7E,Bagpota,Howrah,Taratala Xing,22.508,88.312,false
+M-7E,Bagpota,Howrah,Mominpore,22.527,88.328,false
+M-7E,Bagpota,Howrah,Khidirpore,22.535,88.326,false
+M-7E,Bagpota,Howrah,Casurina Ave,22.5798,88.3515,true
+M-7E,Bagpota,Howrah,Esplanade,22.5645,88.3518,false
+M-7E,Bagpota,Howrah,BBD Bag,22.571,88.348,false
+M-7E,Bagpota,Howrah,Howrah Bridge East,22.585,88.3426,false
+M-7E,Bagpota,Howrah,Howrah Stn,22.585,88.3426,false
+M-7E,Bagpota,Howrah,Howrah,22.585,88.3426,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Khudiram Park (Sarsuna),22.478,88.289,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Sarsuna,22.478,88.289,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Behala Chowrastha,22.4975,88.3145,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Panchanantala,22.5023,88.3114,true
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Muchipara Xing,22.5104,88.3189,true
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Karunamoyee,22.5867,88.4183,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Tollygunge Metro Stn,22.4965,88.3458,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Rashbehari Avn,22.5346,88.3414,true
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Park Street,22.551,88.3524,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Esplanade,22.5645,88.3518,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Moulali,22.558,88.365,false
+M-7K,Khudiram Park (Sarsuna),Sealdah (Rajabazar T.D. ),Sealdah (Rajabazar T.D. ),22.567,88.3713,false
+M-14,Behala,New Town,Behala,22.4975,88.3145,false
+M-14,Behala,New Town,Roy Bahadur Road,22.5042,88.3272,true
+M-14,Behala,New Town,Burashibtala Main Road,22.511,88.34,true
+M-14,Behala,New Town,New Alipore Petrol Pump,22.5177,88.3527,true
+M-14,Behala,New Town,Chetla,22.5167,88.3361,false
+M-14,Behala,New Town,Rashbehari Xing,22.5312,88.3782,true
+M-14,Behala,New Town,Gariahat,22.5186,88.3653,false
+M-14,Behala,New Town,Ruby,22.5135,88.3995,false
+M-14,Behala,New Town,Science City,22.539,88.395,false
+M-14,Behala,New Town,Chingrihata&mdash,22.564,88.401,false
+M-14,Behala,New Town,SDF,22.5648,88.4418,true
+M-14,Behala,New Town,College More,22.576,88.434,false
+M-14,Behala,New Town,New Town,22.585,88.48,false
+M-24,Shibtala Math,Howrah Station,Shibtala Math,22.5726,88.3639,true
+M-24,Shibtala Math,Howrah Station,C.I.T. Road Xing,22.5742,88.3612,true
+M-24,Shibtala Math,Howrah Station,Ananda Palit,22.5757,88.3586,true
+M-24,Shibtala Math,Howrah Station,Moulali,22.558,88.365,false
+M-24,Shibtala Math,Howrah Station,Sealdah,22.567,88.3713,false
+M-24,Shibtala Math,Howrah Station,M.G. Road,22.5804,88.3506,true
+M-24,Shibtala Math,Howrah Station,College Street Xing,22.5819,88.3479,true
+M-24,Shibtala Math,Howrah Station,Burrabazar,22.5834,88.3453,true
+M-24,Shibtala Math,Howrah Station,Howrah Station,22.585,88.3426,false
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,Howrah Maidan,22.585,88.3426,false
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,Howrah Station,22.585,88.3426,false
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,Bura Bazar,22.585,88.3426,true
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,Chitpur Crossing,22.585,88.3426,true
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,M.G. Road Xing,22.585,88.3426,true
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,College Street,22.585,88.3426,true
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,Sealdah,22.567,88.3713,false
+MIDI - 1,Howrah Maidan,Rajabazar Tram Depot,Rajabazar Tram Depot,22.585,88.3426,true
+S-2,Kundghat,Howrah,Kundghat,22.5726,88.3639,true
+S-2,Kundghat,Howrah,Chandi Ghosh Rd,22.5737,88.362,true
+S-2,Kundghat,Howrah,Tollygunge Tram Depot,22.4965,88.3458,false
+S-2,Kundghat,Howrah,Tollygunge Phari,22.4965,88.3458,false
+S-2,Kundghat,Howrah,Rashbehari Ave,22.5771,88.3562,true
+S-2,Kundghat,Howrah,Hazra,22.523,88.345,false
+S-2,Kundghat,Howrah,Elgin,22.5395,88.352,false
+S-2,Kundghat,Howrah,Espl,22.5645,88.3518,false
+S-2,Kundghat,Howrah,B.B.D. Bag,22.5816,88.3484,true
+S-2,Kundghat,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-2,Kundghat,Howrah,Howrah Bridge,22.585,88.3426,false
+S-2,Kundghat,Howrah,Howrah,22.585,88.3426,false
+S-3A,Thakurpukur,Sealdah,Thakurpukur,22.46,88.303,false
+S-3A,Thakurpukur,Sealdah,Thakurpukur 3A Bus Stand,22.46,88.303,false
+S-3A,Thakurpukur,Sealdah,Thakurpukur Bazar,22.46,88.303,false
+S-3A,Thakurpukur,Sealdah,Silpara,22.4814,88.3167,true
+S-3A,Thakurpukur,Sealdah,Chourasta,22.4885,88.3212,true
+S-3A,Thakurpukur,Sealdah,Menton,22.4957,88.3258,true
+S-3A,Thakurpukur,Sealdah,Behala Tram Depot,22.4975,88.3145,false
+S-3A,Thakurpukur,Sealdah,Taratala More,22.508,88.312,false
+S-3A,Thakurpukur,Sealdah,Mouminpur,22.5171,88.3394,true
+S-3A,Thakurpukur,Sealdah,Khidirpore,22.535,88.326,false
+S-3A,Thakurpukur,Sealdah,Water Gate,22.5313,88.3485,true
+S-3A,Thakurpukur,Sealdah,Espl,22.5645,88.3518,false
+S-3A,Thakurpukur,Sealdah,BBD Bag,22.571,88.348,false
+S-3A,Thakurpukur,Sealdah,B.B.Ganguly St,22.5527,88.3622,true
+S-3A,Thakurpukur,Sealdah,Sealdh,22.567,88.3713,false
+S-3A,Thakurpukur,Sealdah,Sealdah,22.567,88.3713,false
+S-3B,Behala,Kankurgachi,Behala,22.4975,88.3145,false
+S-3B,Behala,Kankurgachi,Taratala More,22.508,88.312,false
+S-3B,Behala,Kankurgachi,Mominpur,22.527,88.328,false
+S-3B,Behala,Kankurgachi,Khidderpur,22.535,88.326,false
+S-3B,Behala,Kankurgachi,Water Gate,22.5325,88.3257,true
+S-3B,Behala,Kankurgachi,Esplanade,22.5645,88.3518,false
+S-3B,Behala,Kankurgachi,BBD.BAGB.B.Ganguli St.Sealdah,22.567,88.3713,false
+S-3B,Behala,Kankurgachi,Rajabazar,22.5587,88.3342,true
+S-3B,Behala,Kankurgachi,Phoolbagn,22.5675,88.337,true
+S-3B,Behala,Kankurgachi,Kankurgachi,22.5763,88.3398,true
+S-3W,Joka,Eco Space,Joka,22.4435,88.3032,false
+S-3W,Joka,Eco Space,Thakurpukur 3A Stand,22.46,88.303,false
+S-3W,Joka,Eco Space,Thakurpukur Bazar,22.46,88.303,false
+S-3W,Joka,Eco Space,Sakhar Bazar,22.4605,88.3079,true
+S-3W,Joka,Eco Space,Behala Chorasta,22.4975,88.3145,false
+S-3W,Joka,Eco Space,Behala Tram Depot,22.4975,88.3145,false
+S-3W,Joka,Eco Space,Taratala xing,22.508,88.312,false
+S-3W,Joka,Eco Space,New Alipore,22.4831,88.3142,true
+S-3W,Joka,Eco Space,Chetla,22.5167,88.3361,false
+S-3W,Joka,Eco Space,RB Av xing,22.4944,88.3174,true
+S-3W,Joka,Eco Space,Gariahat,22.5186,88.3653,false
+S-3W,Joka,Eco Space,Kasba P.S,22.5058,88.3205,true
+S-3W,Joka,Eco Space,Ruby,22.5135,88.3995,false
+S-3W,Joka,Eco Space,VIP Bazar,22.5171,88.3237,true
+S-3W,Joka,Eco Space,Science City Chingrighata,22.539,88.395,false
+S-3W,Joka,Eco Space,Sukanta Nagar,22.5284,88.3268,true
+S-3W,Joka,Eco Space,Nicco Park,22.571,88.42,false
+S-3W,Joka,Eco Space,SDF,22.5397,88.33,true
+S-3W,Joka,Eco Space,College More,22.576,88.434,false
+S-3W,Joka,Eco Space,Techopolic,22.551,88.3331,true
+S-3W,Joka,Eco Space,New Town,22.585,88.48,false
+S-3W,Joka,Eco Space,Home Town,22.5624,88.3363,true
+S-3W,Joka,Eco Space,Narkel Bagan,22.568,88.3379,true
+S-3W,Joka,Eco Space,Ecispace,22.5737,88.3394,true
+S-3W,Joka,Eco Space,Aliah Univercity,22.5793,88.341,true
+S-3W,Joka,Eco Space,Eco Space,22.585,88.3426,true
+S-4,Parnashree,Karunamoyee,Parnashree,22.5726,88.3639,true
+S-4,Parnashree,Karunamoyee,Taratala Xing,22.508,88.312,false
+S-4,Parnashree,Karunamoyee,Tollygunge Phari,22.4965,88.3458,false
+S-4,Parnashree,Karunamoyee,Rashbehari,22.5764,88.3787,true
+S-4,Parnashree,Karunamoyee,Gariahat,22.5186,88.3653,false
+S-4,Parnashree,Karunamoyee,Kasba Depot Gate,22.579,88.3886,true
+S-4,Parnashree,Karunamoyee,VIP Bazar,22.5803,88.3936,true
+S-4,Parnashree,Karunamoyee,Sc. City,22.5816,88.3985,true
+S-4,Parnashree,Karunamoyee,Chingri Ghata,22.5829,88.4035,true
+S-4,Parnashree,Karunamoyee,HUDCO,22.5973,88.3888,false
+S-4,Parnashree,Karunamoyee,PNB/Quality,22.5854,88.4134,true
+S-4,Parnashree,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+S-4C,Haridebpur,Howrah,Haridebpur,22.5726,88.3639,true
+S-4C,Haridebpur,Howrah,Haridevpur,22.5736,88.3623,true
+S-4C,Haridebpur,Howrah,Karunamoyee,22.5867,88.4183,false
+S-4C,Haridebpur,Howrah,Tollygunge Tram depot,22.4965,88.3458,false
+S-4C,Haridebpur,Howrah,Tollygunge Phari,22.4965,88.3458,false
+S-4C,Haridebpur,Howrah,Rashbehari Avenue Xing,22.5774,88.3557,true
+S-4C,Haridebpur,Howrah,Hazra,22.523,88.345,false
+S-4C,Haridebpur,Howrah,Rabindra Sadan,22.539,88.349,false
+S-4C,Haridebpur,Howrah,Park Street,22.551,88.3524,false
+S-4C,Haridebpur,Howrah,Esplanade,22.5645,88.3518,false
+S-4C,Haridebpur,Howrah,BBD Bag,22.571,88.348,false
+S-4C,Haridebpur,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-4C,Haridebpur,Howrah,Howrah Stn,22.585,88.3426,false
+S-4C,Haridebpur,Howrah,Howrah,22.585,88.3426,false
+S-4D,Parnasree,Eco Space,Parnasree,22.502,88.307,false
+S-4D,Parnasree,Eco Space,Taratala Xing,22.508,88.312,false
+S-4D,Parnasree,Eco Space,New Alipore,22.5151,88.3126,true
+S-4D,Parnasree,Eco Space,P.A.Sh Rd,22.5195,88.3145,true
+S-4D,Parnasree,Eco Space,Lords Beckary,22.5238,88.3164,true
+S-4D,Parnasree,Eco Space,Jadavpur PS,22.4988,88.3716,false
+S-4D,Parnasree,Eco Space,Sapuipara,22.5326,88.3201,true
+S-4D,Parnasree,Eco Space,Kalikapur,22.5369,88.322,true
+S-4D,Parnasree,Eco Space,Ruby Hospital,22.5135,88.3995,false
+S-4D,Parnasree,Eco Space,E.M.Byepass,22.5457,88.3257,true
+S-4D,Parnasree,Eco Space,Sc.City,22.5501,88.3276,true
+S-4D,Parnasree,Eco Space,Chingrighata,22.564,88.401,false
+S-4D,Parnasree,Eco Space,Nicco Park,22.571,88.42,false
+S-4D,Parnasree,Eco Space,SDF,22.5632,88.3332,true
+S-4D,Parnasree,Eco Space,Technopolis,22.5775,88.437,false
+S-4D,Parnasree,Eco Space,New Town Bus Stand,22.585,88.48,false
+S-4D,Parnasree,Eco Space,Home Town,22.5763,88.3389,true
+S-4D,Parnasree,Eco Space,Narkel Bagan,22.5806,88.3407,true
+S-4D,Parnasree,Eco Space,Eco Space,22.585,88.3426,true
+S-5,Garia,Howrah,Garia,22.5186,88.3653,false
+S-5,Garia,Howrah,Ganguli Bagan,22.5227,88.3639,true
+S-5,Garia,Howrah,Baghajatin,22.484,88.375,false
+S-5,Garia,Howrah,Jadavpur,22.4988,88.3716,false
+S-5,Garia,Howrah,Dhakuria,22.51,88.364,false
+S-5,Garia,Howrah,Golpark,22.512,88.367,false
+S-5,Garia,Howrah,S.Ave,22.5435,88.3568,true
+S-5,Garia,Howrah,D.Park,22.5477,88.3554,true
+S-5,Garia,Howrah,R.B.Ave,22.5518,88.3539,true
+S-5,Garia,Howrah,Hazra,22.523,88.345,false
+S-5,Garia,Howrah,Elgin Rd,22.5395,88.352,false
+S-5,Garia,Howrah,Park Street,22.551,88.3524,false
+S-5,Garia,Howrah,Espl,22.5645,88.3518,false
+S-5,Garia,Howrah,BBD.BAG,22.571,88.348,false
+S-5,Garia,Howrah,Burra Bazar,22.5767,88.3454,true
+S-5,Garia,Howrah,Howrah Stn,22.585,88.3426,false
+S-5,Garia,Howrah,Howrah,22.585,88.3426,false
+S-7,Garia,Howrah,Garia,22.5186,88.3653,false
+S-7,Garia,Howrah,Naktala,22.5233,88.3637,true
+S-7,Garia,Howrah,Regent Park,22.5281,88.3621,true
+S-7,Garia,Howrah,Ranikuthi,22.5328,88.3604,true
+S-7,Garia,Howrah,Tollygunge T.Depot,22.4965,88.3458,false
+S-7,Garia,Howrah,Tollygunge Phari,22.4965,88.3458,false
+S-7,Garia,Howrah,Rashbehari Ave,22.5471,88.3556,true
+S-7,Garia,Howrah,Hazra,22.523,88.345,false
+S-7,Garia,Howrah,Elgin,22.5395,88.352,false
+S-7,Garia,Howrah,Park St,22.551,88.3524,false
+S-7,Garia,Howrah,Esplanade,22.5645,88.3518,false
+S-7,Garia,Howrah,BBD Bag,22.571,88.348,false
+S-7,Garia,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-7,Garia,Howrah,Howrah Stn,22.585,88.3426,false
+S-7,Garia,Howrah,Howrah,22.585,88.3426,false
+S-9,Jadavpur,Karunamoyee,Jadavpur,22.4988,88.3716,false
+S-9,Jadavpur,Karunamoyee,Sukanta Setu,22.5068,88.3758,true
+S-9,Jadavpur,Karunamoyee,Santoshpur,22.5148,88.3801,true
+S-9,Jadavpur,Karunamoyee,Ruby Hospital,22.5135,88.3995,false
+S-9,Jadavpur,Karunamoyee,VIP. Nagar,22.5308,88.3886,true
+S-9,Jadavpur,Karunamoyee,Since City,22.5388,88.3928,true
+S-9,Jadavpur,Karunamoyee,Metro politon Hou. Est,22.5467,88.3971,true
+S-9,Jadavpur,Karunamoyee,EM ByPass Connector,22.5547,88.4013,true
+S-9,Jadavpur,Karunamoyee,KBKC More,22.5627,88.4056,true
+S-9,Jadavpur,Karunamoyee,Central Park,22.584,88.414,false
+S-9,Jadavpur,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+S-9A,Dunlop,Ballygunge,Dunlop,22.5726,88.3639,true
+S-9A,Dunlop,Ballygunge,Tobin Rd,22.5733,88.3627,true
+S-9A,Dunlop,Ballygunge,Sinthi More,22.574,88.3615,true
+S-9A,Dunlop,Ballygunge,Chiriamore,22.5747,88.3603,true
+S-9A,Dunlop,Ballygunge,Shyambazar,22.6026,88.3712,false
+S-9A,Dunlop,Ballygunge,Grey St,22.576,88.358,true
+S-9A,Dunlop,Ballygunge,Vivekananda Rd,22.5767,88.3568,true
+S-9A,Dunlop,Ballygunge,M.G.Road,22.5774,88.3556,true
+S-9A,Dunlop,Ballygunge,Colutala St,22.5781,88.3544,true
+S-9A,Dunlop,Ballygunge,C.R.Ave,22.5788,88.3533,true
+S-9A,Dunlop,Ballygunge,BBD Bag,22.571,88.348,false
+S-9A,Dunlop,Ballygunge,Espl,22.5645,88.3518,false
+S-9A,Dunlop,Ballygunge,Park Street,22.551,88.3524,false
+S-9A,Dunlop,Ballygunge,Hazra,22.523,88.345,false
+S-9A,Dunlop,Ballygunge,Rashbehari Ave,22.5822,88.3473,true
+S-9A,Dunlop,Ballygunge,Deshapriya Park,22.5829,88.3462,true
+S-9A,Dunlop,Ballygunge,Gariahat,22.5186,88.3653,false
+S-9A,Dunlop,Ballygunge,Ballygunge Stn,22.5843,88.3438,true
+S-9A,Dunlop,Ballygunge,Ballygunge,22.585,88.3426,true
+S-9C,Kamalgazi,Eco Space,Kamalgazi,22.5726,88.3639,true
+S-9C,Kamalgazi,Eco Space,Patuli,22.5733,88.3627,true
+S-9C,Kamalgazi,Eco Space,Peerless Hospital,22.574,88.3615,true
+S-9C,Kamalgazi,Eco Space,Ajoy Nagar,22.5747,88.3603,true
+S-9C,Kamalgazi,Eco Space,Kalikapur,22.5754,88.3592,true
+S-9C,Kamalgazi,Eco Space,Ruby Xing,22.5135,88.3995,false
+S-9C,Kamalgazi,Eco Space,V.I.P. Bazar,22.5767,88.3568,true
+S-9C,Kamalgazi,Eco Space,Science City,22.539,88.395,false
+S-9C,Kamalgazi,Eco Space,Metropolitan,22.5781,88.3544,true
+S-9C,Kamalgazi,Eco Space,Chingrighata,22.564,88.401,false
+S-9C,Kamalgazi,Eco Space,NICCO Park,22.571,88.42,false
+S-9C,Kamalgazi,Eco Space,Swastha Bhawan,22.5802,88.3509,true
+S-9C,Kamalgazi,Eco Space,College More/SDF,22.576,88.434,false
+S-9C,Kamalgazi,Eco Space,Philips /Technopolis,22.5775,88.437,false
+S-9C,Kamalgazi,Eco Space,New Town/DLF,22.585,88.48,false
+S-9C,Kamalgazi,Eco Space,Home Town,22.5829,88.3462,true
+S-9C,Kamalgazi,Eco Space,Narkel Bagan,22.5836,88.345,true
+S-9C,Kamalgazi,Eco Space,Tata Medical Centre,22.5843,88.3438,true
+S-9C,Kamalgazi,Eco Space,Eco Space,22.585,88.3426,true
+S-10,Airport,Nabanna,Airport,22.6547,88.4467,false
+S-10,Airport,Nabanna,Airport 3 no. gate,22.6547,88.4467,false
+S-10,Airport,Nabanna,Airport 1 No. gate,22.6547,88.4467,false
+S-10,Airport,Nabanna,Central Jail,22.6391,88.4274,true
+S-10,Airport,Nabanna,Nager Bazar,22.634,88.421,true
+S-10,Airport,Nabanna,Dum Dum Stn,22.6225,88.418,false
+S-10,Airport,Nabanna,Chiria More,22.6236,88.4081,true
+S-10,Airport,Nabanna,Paikpara Xing,22.608,88.381,false
+S-10,Airport,Nabanna,Shyam Bazar,22.6132,88.3952,true
+S-10,Airport,Nabanna,Grey Street,22.608,88.3888,true
+S-10,Airport,Nabanna,Vivekananda Rd,22.6029,88.3824,true
+S-10,Airport,Nabanna,M.G.Road,22.5977,88.376,true
+S-10,Airport,Nabanna,Colutala Street,22.5925,88.3695,true
+S-10,Airport,Nabanna,BB Ganguly Xing,22.5873,88.3631,true
+S-10,Airport,Nabanna,Esplanade,22.5645,88.3518,false
+S-10,Airport,Nabanna,Mayo Rd,22.5769,88.3502,true
+S-10,Airport,Nabanna,PTS,22.5718,88.3438,true
+S-10,Airport,Nabanna,Toll Plaza,22.5666,88.3374,true
+S-10,Airport,Nabanna,Nabanna,22.5562,88.3245,false
+S-10A,Ballygunge,Howrah,Ballygunge,22.5726,88.3639,true
+S-10A,Ballygunge,Howrah,Ballygunge Stn,22.5736,88.3621,true
+S-10A,Ballygunge,Howrah,Gariahat,22.5186,88.3653,false
+S-10A,Ballygunge,Howrah,Deshapriya Park,22.5757,88.3586,true
+S-10A,Ballygunge,Howrah,RB Avenue,22.5767,88.3568,true
+S-10A,Ballygunge,Howrah,Hazra,22.523,88.345,false
+S-10A,Ballygunge,Howrah,Elgin,22.5395,88.352,false
+S-10A,Ballygunge,Howrah,Parkstreet,22.5798,88.3515,true
+S-10A,Ballygunge,Howrah,Esplanade,22.5645,88.3518,false
+S-10A,Ballygunge,Howrah,BBD Bag,22.571,88.348,false
+S-10A,Ballygunge,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-10A,Ballygunge,Howrah,Howrah Stn,22.585,88.3426,false
+S-10A,Ballygunge,Howrah,Howrah,22.585,88.3426,false
+S-11,Neilgunj,Esplanade,Neilgunj,22.5726,88.3639,true
+S-11,Neilgunj,Esplanade,Nilgunge Depot,22.5722,88.3633,true
+S-11,Neilgunj,Esplanade,Mohanpur,22.5717,88.3626,true
+S-11,Neilgunj,Esplanade,Lalkuthi,22.5713,88.362,true
+S-11,Neilgunj,Esplanade,BKP Chiriamore,22.5709,88.3614,true
+S-11,Neilgunj,Esplanade,Talpukur,22.5705,88.3607,true
+S-11,Neilgunj,Esplanade,Titagarh P.S,22.57,88.3601,true
+S-11,Neilgunj,Esplanade,Khardha,22.5696,88.3594,true
+S-11,Neilgunj,Esplanade,Panihati,22.5692,88.3588,true
+S-11,Neilgunj,Esplanade,Rathtala,22.5688,88.3582,true
+S-11,Neilgunj,Esplanade,Dunlop,22.5683,88.3575,true
+S-11,Neilgunj,Esplanade,SinthiMore,22.5679,88.3569,true
+S-11,Neilgunj,Esplanade,Shyambazar,22.6026,88.3712,false
+S-11,Neilgunj,Esplanade,Gray St,22.5671,88.3556,true
+S-11,Neilgunj,Esplanade,Vivekananda Rd,22.5666,88.355,true
+S-11,Neilgunj,Esplanade,MG Rd,22.5662,88.3543,true
+S-11,Neilgunj,Esplanade,Kalutala,22.5658,88.3537,true
+S-11,Neilgunj,Esplanade,BB Ganguly St,22.5654,88.3531,true
+S-11,Neilgunj,Esplanade,Esplanade,22.5645,88.3518,false
+S-12,New Town,Howrah,New Town,22.585,88.48,false
+S-12,New Town,Howrah,SLD Gate,22.585,88.4702,true
+S-12,New Town,Howrah,Weble House,22.585,88.4604,true
+S-12,New Town,Howrah,Nicco Park,22.571,88.42,false
+S-12,New Town,Howrah,Chinrighata,22.585,88.4407,true
+S-12,New Town,Howrah,EMBypass,22.585,88.4309,true
+S-12,New Town,Howrah,Ranirashmoni Bazar,22.585,88.4211,true
+S-12,New Town,Howrah,Sealdah,22.567,88.3713,false
+S-12,New Town,Howrah,Moulali,22.558,88.365,false
+S-12,New Town,Howrah,S.Mullick Sq,22.585,88.3917,true
+S-12,New Town,Howrah,Esplanade,22.5645,88.3518,false
+S-12,New Town,Howrah,BBD Bag,22.571,88.348,false
+S-12,New Town,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-12,New Town,Howrah,Howrah Stn,22.585,88.3426,false
+S-12,New Town,Howrah,Howrah,22.585,88.3426,false
+S-12D,Thakurpukur,Howrah,Thakurpukur,22.46,88.303,false
+S-12D,Thakurpukur,Howrah,Thakurpukur 3A Bus Stand,22.46,88.303,false
+S-12D,Thakurpukur,Howrah,Thakurpukur Bazar,22.46,88.303,false
+S-12D,Thakurpukur,Howrah,Silpara,22.4913,88.3129,true
+S-12D,Thakurpukur,Howrah,Chowrasta,22.4975,88.3145,false
+S-12D,Thakurpukur,Howrah,Menton,22.5121,88.3195,true
+S-12D,Thakurpukur,Howrah,Khiddirpor,22.5225,88.3228,true
+S-12D,Thakurpukur,Howrah,Casurina Ave,22.5329,88.3261,true
+S-12D,Thakurpukur,Howrah,Espl,22.5645,88.3518,false
+S-12D,Thakurpukur,Howrah,.BBd Bag,22.571,88.348,false
+S-12D,Thakurpukur,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-12D,Thakurpukur,Howrah,Howrah Stn,22.585,88.3426,false
+S-12D,Thakurpukur,Howrah,Howrah,22.585,88.3426,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Howrah Station to,22.585,88.3426,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,BBD Bag,22.571,88.348,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Esplanade,22.5645,88.3518,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Subodh Mallick Square,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Moulali,22.558,88.365,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Sealdah,22.567,88.3713,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Cannel Bridge,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Rashmoni Bazar,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Beliaghata Xing /Paribesh Bhavan,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,K.B.K.C,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Panchayat Bhawa,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Tank No. 16,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Techno India,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Technopolish,22.5775,88.437,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,New Town &ndash,22.585,88.48,false
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Narkelbagan,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Eco Space,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Aliah University,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Malanch More,22.585,88.3426,true
+S-12E,Howrah Station to,Hiland Willow/ Picnic Park,Hiland Willow/ Picnic Park,22.585,88.3426,true
+S-14,Garia,Karunamoyee,Garia,22.5186,88.3653,false
+S-14,Garia,Karunamoyee,Dinobandhu Andrews College,22.5238,88.3694,true
+S-14,Garia,Karunamoyee,Patuli,22.5291,88.3735,true
+S-14,Garia,Karunamoyee,Peerless,22.5343,88.3775,true
+S-14,Garia,Karunamoyee,Ajoy Nagar,22.5396,88.3816,true
+S-14,Garia,Karunamoyee,Kaikhali,22.637,88.439,false
+S-14,Garia,Karunamoyee,Ruby,22.5135,88.3995,false
+S-14,Garia,Karunamoyee,VIP Bazar,22.5553,88.3938,true
+S-14,Garia,Karunamoyee,Sc. City,22.5605,88.3979,true
+S-14,Garia,Karunamoyee,Metropolitan,22.5657,88.402,true
+S-14,Garia,Karunamoyee,Bldg. More,22.571,88.4061,true
+S-14,Garia,Karunamoyee,KBKC More,22.5762,88.4101,true
+S-14,Garia,Karunamoyee,Central Park,22.584,88.414,false
+S-14,Garia,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+S-16,Thakurpukur,Salt Lake,Thakurpukur,22.46,88.303,false
+S-16,Thakurpukur,Salt Lake,Thakurpukur 3A Bus Stand,22.46,88.303,false
+S-16,Thakurpukur,Salt Lake,Thakurpukur Bazar,22.46,88.303,false
+S-16,Thakurpukur,Salt Lake,Silpara,22.4738,88.3159,true
+S-16,Thakurpukur,Salt Lake,Chowrasta,22.4975,88.3145,false
+S-16,Thakurpukur,Salt Lake,Menton,22.4831,88.3245,true
+S-16,Thakurpukur,Salt Lake,Behala Tram Depot,22.4975,88.3145,false
+S-16,Thakurpukur,Salt Lake,Taratala More,22.508,88.312,false
+S-16,Thakurpukur,Salt Lake,Mominpore,22.527,88.328,false
+S-16,Thakurpukur,Salt Lake,Khiddirpor,22.5015,88.3418,true
+S-16,Thakurpukur,Salt Lake,Water Gate,22.5062,88.3461,true
+S-16,Thakurpukur,Salt Lake,Espl,22.5645,88.3518,false
+S-16,Thakurpukur,Salt Lake,Subodh Mullick Square,22.5154,88.3547,true
+S-16,Thakurpukur,Salt Lake,Moulali,22.558,88.365,false
+S-16,Thakurpukur,Salt Lake,Sealdah,22.567,88.3713,false
+S-16,Thakurpukur,Salt Lake,Rajabazar,22.5292,88.3676,true
+S-16,Thakurpukur,Salt Lake,Manicktala,22.588,88.373,false
+S-16,Thakurpukur,Salt Lake,Kankurgachi,22.5385,88.3762,true
+S-16,Thakurpukur,Salt Lake,Hudco,22.5973,88.3888,false
+S-16,Thakurpukur,Salt Lake,PNB,22.5477,88.3848,true
+S-16,Thakurpukur,Salt Lake,C.A.Island,22.5523,88.3892,true
+S-16,Thakurpukur,Salt Lake,Labony,22.5569,88.3935,true
+S-16,Thakurpukur,Salt Lake,Seva Hospital,22.5615,88.3978,true
+S-16,Thakurpukur,Salt Lake,Baisaki,22.5662,88.4021,true
+S-16,Thakurpukur,Salt Lake,Bhavan,22.589,88.411,false
+S-16,Thakurpukur,Salt Lake,Karunamoyee,22.5867,88.4183,false
+S-16,Thakurpukur,Salt Lake,Salt Lake,22.58,88.415,false
+S-17A,Ariadaha,Kundghat,Ariadaha,22.5726,88.3639,true
+S-17A,Ariadaha,Kundghat,Dakshineswar,22.5731,88.363,true
+S-17A,Ariadaha,Kundghat,Alambazar,22.5737,88.362,true
+S-17A,Ariadaha,Kundghat,Bonhooghly,22.5742,88.3611,true
+S-17A,Ariadaha,Kundghat,Baghajatin Rd,22.484,88.375,false
+S-17A,Ariadaha,Kundghat,Baranagar Bazar,22.5753,88.3593,true
+S-17A,Ariadaha,Kundghat,Bibir Bazar,22.5758,88.3583,true
+S-17A,Ariadaha,Kundghat,Cossipur,22.5764,88.3574,true
+S-17A,Ariadaha,Kundghat,Bag Bazar,22.5769,88.3565,true
+S-17A,Ariadaha,Kundghat,Sovabazar,22.5775,88.3556,true
+S-17A,Ariadaha,Kundghat,M.G.Road Jn,22.578,88.3546,true
+S-17A,Ariadaha,Kundghat,Colutala St,22.5785,88.3537,true
+S-17A,Ariadaha,Kundghat,B.B.Ganguly St,22.5791,88.3528,true
+S-17A,Ariadaha,Kundghat,BBD Bag,22.5796,88.3519,true
+S-17A,Ariadaha,Kundghat,Espl,22.5645,88.3518,false
+S-17A,Ariadaha,Kundghat,Parkstreet,22.5807,88.35,true
+S-17A,Ariadaha,Kundghat,Elgin Rd,22.5395,88.352,false
+S-17A,Ariadaha,Kundghat,Hazra Rd,22.523,88.345,false
+S-17A,Ariadaha,Kundghat,R.B.Ave,22.5823,88.3472,true
+S-17A,Ariadaha,Kundghat,Tollygunge Phari,22.4965,88.3458,false
+S-17A,Ariadaha,Kundghat,Tollygunge Tram Depot,22.4965,88.3458,false
+S-17A,Ariadaha,Kundghat,Chandi Ghosh,22.5839,88.3445,true
+S-17A,Ariadaha,Kundghat,Kudghat,22.5845,88.3435,true
+S-17A,Ariadaha,Kundghat,Kundghat,22.585,88.3426,true
+S-21,Garia,Baghbazar,Garia,22.5186,88.3653,false
+S-21,Garia,Baghbazar,Bagbazar,22.5241,88.3634,true
+S-21,Garia,Baghbazar,Shyambazar,22.6026,88.3712,false
+S-21,Garia,Baghbazar,Khanna,22.592,88.375,false
+S-21,Garia,Baghbazar,HUDCO,22.5973,88.3888,false
+S-21,Garia,Baghbazar,EM bypass,22.5463,88.3558,true
+S-21,Garia,Baghbazar,Ruby,22.5135,88.3995,false
+S-21,Garia,Baghbazar,Kalikapur,22.5573,88.3521,true
+S-21,Garia,Baghbazar,Ajoynagar,22.5629,88.3502,true
+S-21,Garia,Baghbazar,Pearless Hospital,22.5684,88.3483,true
+S-21,Garia,Baghbazar,Patuli P.S,22.5739,88.3464,true
+S-21,Garia,Baghbazar,Garia,22.5186,88.3653,false
+S-21,Garia,Baghbazar,Baghbazar,22.585,88.3426,true
+S-22,Karunamoyee,Sakuntala Park,Karunamoyee,22.5867,88.4183,false
+S-22,Karunamoyee,Sakuntala Park,Sakuntala Park,22.5866,88.415,true
+S-22,Karunamoyee,Sakuntala Park,Raidighi,22.5866,88.4117,true
+S-22,Karunamoyee,Sakuntala Park,Bakultala,22.5865,88.4084,true
+S-22,Karunamoyee,Sakuntala Park,Nutan Para,22.5864,88.4051,true
+S-22,Karunamoyee,Sakuntala Park,Behala Chowrasta,22.4975,88.3145,false
+S-22,Karunamoyee,Sakuntala Park,Manton,22.5863,88.3986,true
+S-22,Karunamoyee,Sakuntala Park,Behala P.S,22.4975,88.3145,false
+S-22,Karunamoyee,Sakuntala Park,Taratala Xing,22.508,88.312,false
+S-22,Karunamoyee,Sakuntala Park,New Alipore,22.586,88.3887,true
+S-22,Karunamoyee,Sakuntala Park,Chetla,22.5167,88.3361,false
+S-22,Karunamoyee,Sakuntala Park,R.B.Ave,22.5859,88.3821,true
+S-22,Karunamoyee,Sakuntala Park,Gariahat,22.5186,88.3653,false
+S-22,Karunamoyee,Sakuntala Park,Kasba P.S,22.5857,88.3755,true
+S-22,Karunamoyee,Sakuntala Park,Rubi,22.5857,88.3722,true
+S-22,Karunamoyee,Sakuntala Park,Science City,22.539,88.395,false
+S-22,Karunamoyee,Sakuntala Park,Chingrighata,22.564,88.401,false
+S-22,Karunamoyee,Sakuntala Park,Sukanta Nagar,22.5854,88.3623,true
+S-22,Karunamoyee,Sakuntala Park,Nicco Park,22.571,88.42,false
+S-22,Karunamoyee,Sakuntala Park,SDF,22.5853,88.3558,true
+S-22,Karunamoyee,Sakuntala Park,College More,22.576,88.434,false
+S-22,Karunamoyee,Sakuntala Park,WIPRO Xing,22.5851,88.3492,true
+S-22,Karunamoyee,Sakuntala Park,Karunamoyee,22.5867,88.4183,false
+S-22,Karunamoyee,Sakuntala Park,Sakuntala Park,22.585,88.3426,true
+S-23A,Rajchandrapur,Karunamoyee,Rajchandrapur,22.5726,88.3639,true
+S-23A,Rajchandrapur,Karunamoyee,Balihalt,22.5733,88.3665,true
+S-23A,Rajchandrapur,Karunamoyee,Balikhal,22.5739,88.3691,true
+S-23A,Rajchandrapur,Karunamoyee,Nimtala,22.5746,88.3717,true
+S-23A,Rajchandrapur,Karunamoyee,Dakshineswar,22.5753,88.3743,true
+S-23A,Rajchandrapur,Karunamoyee,Dunlop,22.576,88.3769,true
+S-23A,Rajchandrapur,Karunamoyee,Durganagar,22.5766,88.3794,true
+S-23A,Rajchandrapur,Karunamoyee,Sreenagar / 3 No. Gate,22.5773,88.382,true
+S-23A,Rajchandrapur,Karunamoyee,Airport Gate No,22.6547,88.4467,false
+S-23A,Rajchandrapur,Karunamoyee,Chinar Park,22.5786,88.3872,true
+S-23A,Rajchandrapur,Karunamoyee,City Center,22.5793,88.3898,true
+S-23A,Rajchandrapur,Karunamoyee,Nabadiganta,22.58,88.3924,true
+S-23A,Rajchandrapur,Karunamoyee,More,22.576,88.434,false
+S-23A,Rajchandrapur,Karunamoyee,Eco Park,22.5813,88.3976,true
+S-23A,Rajchandrapur,Karunamoyee,Narkel Bagan,22.582,88.4002,true
+S-23A,Rajchandrapur,Karunamoyee,Ne,22.585,88.48,false
+S-23A,Rajchandrapur,Karunamoyee,New Town Central Stand,22.585,88.48,false
+S-23A,Rajchandrapur,Karunamoyee,Technopolis,22.5775,88.437,false
+S-23A,Rajchandrapur,Karunamoyee,College More / SDF,22.576,88.434,false
+S-23A,Rajchandrapur,Karunamoyee,Nicco Park,22.571,88.42,false
+S-23A,Rajchandrapur,Karunamoyee,SLD,22.586,88.4157,true
+S-23A,Rajchandrapur,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+S-24,Kamalgazi,Howrah,Kamalgazi,22.5726,88.3639,true
+S-24,Kamalgazi,Howrah,Patuli,22.5733,88.3627,true
+S-24,Kamalgazi,Howrah,Arabinda Pally,22.574,88.3615,true
+S-24,Kamalgazi,Howrah,Peerless Hospital,22.5747,88.3603,true
+S-24,Kamalgazi,Howrah,Ajoynagar,22.5754,88.3592,true
+S-24,Kamalgazi,Howrah,Kalikapur,22.576,88.358,true
+S-24,Kamalgazi,Howrah,Ruby,22.5135,88.3995,false
+S-24,Kamalgazi,Howrah,Panchanan Gram,22.5774,88.3556,true
+S-24,Kamalgazi,Howrah,EM Byepass,22.5781,88.3544,true
+S-24,Kamalgazi,Howrah,Topsia Rd. Xing,22.5788,88.3533,true
+S-24,Kamalgazi,Howrah,Lohapoll,22.5795,88.3521,true
+S-24,Kamalgazi,Howrah,Middle Rd,22.5802,88.3509,true
+S-24,Kamalgazi,Howrah,Moulali,22.558,88.365,false
+S-24,Kamalgazi,Howrah,S.N.Banarjee Rd,22.5816,88.3485,true
+S-24,Kamalgazi,Howrah,Esplanade,22.5645,88.3518,false
+S-24,Kamalgazi,Howrah,BBD Bag,22.571,88.348,false
+S-24,Kamalgazi,Howrah,Burra Bazar,22.5836,88.345,true
+S-24,Kamalgazi,Howrah,Howrah Stn,22.585,88.3426,false
+S-24,Kamalgazi,Howrah,Howrah,22.585,88.3426,false
+S-24N,Patuli,Nabanna,Patuli,22.5726,88.3639,true
+S-24N,Patuli,Nabanna,Arabinda Pally,22.5716,88.3616,true
+S-24N,Patuli,Nabanna,Peerless Hospital,22.5707,88.3593,true
+S-24N,Patuli,Nabanna,Ajoynagar,22.5697,88.3569,true
+S-24N,Patuli,Nabanna,Kalikapur,22.5687,88.3546,true
+S-24N,Patuli,Nabanna,Ruby,22.5135,88.3995,false
+S-24N,Patuli,Nabanna,Panchanan Gram,22.5668,88.35,true
+S-24N,Patuli,Nabanna,EM Byepass,22.5658,88.3477,true
+S-24N,Patuli,Nabanna,Topsia Rd. Xing,22.5649,88.3454,true
+S-24N,Patuli,Nabanna,Lohapoll,22.5639,88.343,true
+S-24N,Patuli,Nabanna,Middle Rd,22.563,88.3407,true
+S-24N,Patuli,Nabanna,Moulali,22.558,88.365,false
+S-24N,Patuli,Nabanna,S.N.Banarjee Rd,22.561,88.3361,true
+S-24N,Patuli,Nabanna,Esplanade,22.5645,88.3518,false
+S-24N,Patuli,Nabanna,Rabindra Sadan,22.539,88.349,false
+S-24N,Patuli,Nabanna,P.T.S,22.5581,88.3291,true
+S-24N,Patuli,Nabanna,Nabanna,22.5562,88.3245,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,Ultadanga,22.5973,88.3888,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,Ultadanga 15 No.Bus Stand,22.5973,88.3888,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,Kadapara,22.5951,88.3804,true
+S-30 (IT. Spl.),Ultadanga,Eco Space,Chingrighata,22.564,88.401,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,Nicco Park,22.571,88.42,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,SDFCollege More,22.576,88.434,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,Techonopolis,22.5906,88.3636,true
+S-30 (IT. Spl.),Ultadanga,Eco Space,New Town bus Stand,22.585,88.48,false
+S-30 (IT. Spl.),Ultadanga,Eco Space,Hidco Bhavan /Narkel Bagan,22.5884,88.3552,true
+S-30 (IT. Spl.),Ultadanga,Eco Space,Tata Medical Centre,22.5872,88.351,true
+S-30 (IT. Spl.),Ultadanga,Eco Space,Eco Space,22.5861,88.3468,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Ultadanga - Salt Lake-Ultadanga,22.58,88.415,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Ultadanga 15 No.Bus Stand,22.5973,88.3888,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,HUDCO,22.5973,88.3888,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,PNB,22.5806,88.406,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,C.A. Island,22.5808,88.4029,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,City Centre I,22.5885,88.408,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,4 No. Tank /Ramkrishna Mission,22.5812,88.3969,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,C.G.O. Complex,22.5815,88.3939,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Purta Bhawan /Unnayan Bhawan,22.5817,88.3909,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Kanunamoyee,22.5819,88.3879,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,WIPRO,22.5821,88.3848,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Lock Gate,22.5823,88.3818,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Technopolis,22.5775,88.437,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Philips/R.S. Software,22.5827,88.3758,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,College More,22.576,88.434,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,SDG,22.5831,88.3698,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,NICCO Park,22.571,88.42,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Police Camp/G.D. Island,22.5835,88.3637,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Falguni,22.5838,88.3607,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Vidyasagar Island,22.584,88.3577,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,C.A. Island,22.5842,88.3547,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,PNB,22.5844,88.3517,true
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,HUDCO,22.5973,88.3888,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Ultadanga 15 No. Bus Stand,22.5973,88.3888,false
+S-30A,Ultadanga - Salt Lake-Ultadanga,Circuitous Service,Circuitous Service,22.585,88.3426,true
+S-31,Jadavpur,Janakalyan,Jadavpur,22.4988,88.3716,false
+S-31,Jadavpur,Janakalyan,Chowrastha,22.5074,88.3687,true
+S-31,Jadavpur,Janakalyan,James Long Sarani,22.516,88.3658,true
+S-31,Jadavpur,Janakalyan,Ramkrishna Ashram,22.5247,88.3629,true
+S-31,Jadavpur,Janakalyan,Motilal Gupta Rd,22.5333,88.36,true
+S-31,Jadavpur,Janakalyan,Siriti More,22.5419,88.3571,true
+S-31,Jadavpur,Janakalyan,Karunamoyee,22.5867,88.4183,false
+S-31,Jadavpur,Janakalyan,D.P.Sasmal Rd,22.5591,88.3513,true
+S-31,Jadavpur,Janakalyan,Lake Gardens,22.5678,88.3484,true
+S-31,Jadavpur,Janakalyan,Jadavpur,22.4988,88.3716,false
+S-31,Jadavpur,Janakalyan,Janakalyan,22.585,88.3426,true
+S-32,Barrackpore,Howrah,Barrackpore,22.5726,88.3639,true
+S-32,Barrackpore,Howrah,Barrackpore Court,22.5732,88.3629,true
+S-32,Barrackpore,Howrah,Bakrakpur College,22.5738,88.3619,true
+S-32,Barrackpore,Howrah,Barakpur Chiriamore,22.5744,88.3609,true
+S-32,Barrackpore,Howrah,Talpukur,22.575,88.3598,true
+S-32,Barrackpore,Howrah,Titagarh P.S,22.5756,88.3588,true
+S-32,Barrackpore,Howrah,Khardha Bazar,22.5761,88.3578,true
+S-32,Barrackpore,Howrah,Sukchar Manument,22.5767,88.3568,true
+S-32,Barrackpore,Howrah,Panihati,22.5773,88.3558,true
+S-32,Barrackpore,Howrah,Kamarhati,22.5779,88.3548,true
+S-32,Barrackpore,Howrah,Rathtala,22.5785,88.3538,true
+S-32,Barrackpore,Howrah,Dunlop Bridge,22.5791,88.3527,true
+S-32,Barrackpore,Howrah,Tobin Rd,22.5797,88.3517,true
+S-32,Barrackpore,Howrah,Sinthi More,22.5803,88.3507,true
+S-32,Barrackpore,Howrah,Chiria More,22.5809,88.3497,true
+S-32,Barrackpore,Howrah,Shyambazar,22.6026,88.3712,false
+S-32,Barrackpore,Howrah,Grey St,22.582,88.3477,true
+S-32,Barrackpore,Howrah,Vivekananda Rd,22.5826,88.3467,true
+S-32,Barrackpore,Howrah,Ranindra Sarani,22.5832,88.3456,true
+S-32,Barrackpore,Howrah,Howrah Bridge,22.585,88.3426,false
+S-32,Barrackpore,Howrah,Howrah Stn,22.585,88.3426,false
+S-32,Barrackpore,Howrah,Howrah,22.585,88.3426,false
+S-32A,Dunlop,Howrah Station,Dunlop,22.5726,88.3639,true
+S-32A,Dunlop,Howrah Station,Dakshineswar,22.574,88.3615,true
+S-32A,Dunlop,Howrah Station,Vivekananda Bridge,22.5754,88.3592,true
+S-32A,Dunlop,Howrah Station,Bally Bazar /Municipality,22.5767,88.3568,true
+S-32A,Dunlop,Howrah Station,Belur Math,22.5781,88.3544,true
+S-32A,Dunlop,Howrah Station,Liluah,22.5795,88.3521,true
+S-32A,Dunlop,Howrah Station,Salkia Chowrastha,22.5809,88.3497,true
+S-32A,Dunlop,Howrah Station,Howrah Maidan,22.585,88.3426,false
+S-32A,Dunlop,Howrah Station,Howrah Station,22.585,88.3426,false
+S-34B,Barrackpur Court,W. B. State University (Barasat),Barrackpur Court,22.5726,88.3639,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),Chiria More,22.5941,88.3807,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),Lalkuthi,22.6156,88.3975,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),Mohanpur,22.6371,88.4143,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),Nilgunge Bazar,22.6585,88.4311,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),Kazibari More,22.68,88.4479,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),Narayanpur More,22.7015,88.4647,true
+S-34B,Barrackpur Court,W. B. State University (Barasat),W. B. State University (Barasat),22.723,88.4815,false
+S-34C,State University,Nager Bazar,State University,22.5726,88.3639,true
+S-34C,State University,Nager Bazar,Kazibari,22.5742,88.3612,true
+S-34C,State University,Nager Bazar,Nilgunge Depot,22.5757,88.3586,true
+S-34C,State University,Nager Bazar,Barrackpore Stn,22.5772,88.3559,true
+S-34C,State University,Nager Bazar,Dunlop,22.5788,88.3533,true
+S-34C,State University,Nager Bazar,Sinthee,22.5804,88.3506,true
+S-34C,State University,Nager Bazar,DumDum Chiria More,22.5819,88.3479,true
+S-34C,State University,Nager Bazar,DumDum Stn,22.5834,88.3453,true
+S-34C,State University,Nager Bazar,Nager Bazar,22.585,88.3426,true
+S - 37,Garia,Barasat,Garia,22.5186,88.3653,false
+S - 37,Garia,Barasat,Patuli,22.539,88.3769,true
+S - 37,Garia,Barasat,Ruby,22.5135,88.3995,false
+S - 37,Garia,Barasat,Sc. City,22.5799,88.4002,true
+S - 37,Garia,Barasat,HUDCO,22.5973,88.3888,false
+S - 37,Garia,Barasat,Baguiati,22.621,88.428,false
+S - 37,Garia,Barasat,Airport Gate 1,22.6547,88.4467,false
+S - 37,Garia,Barasat,Madhyamgram,22.699,88.455,false
+S - 37,Garia,Barasat,Champadali More,22.6821,88.4583,true
+S - 37,Garia,Barasat,Barasat Depot / Kazipara,22.723,88.4815,false
+S - 37,Garia,Barasat,Barasat,22.723,88.4815,false
+S-45,Sakuntala Park,Kolkata Stn,Sakuntala Park,22.5726,88.3639,true
+S-45,Sakuntala Park,Kolkata Stn,Raidighi,22.5731,88.363,true
+S-45,Sakuntala Park,Kolkata Stn,Bakultala,22.5737,88.362,true
+S-45,Sakuntala Park,Kolkata Stn,Nutan para,22.5742,88.3611,true
+S-45,Sakuntala Park,Kolkata Stn,Chowrasta,22.4975,88.3145,false
+S-45,Sakuntala Park,Kolkata Stn,Manton,22.5753,88.3593,true
+S-45,Sakuntala Park,Kolkata Stn,Behala P.S,22.4975,88.3145,false
+S-45,Sakuntala Park,Kolkata Stn,Taratala Xing,22.508,88.312,false
+S-45,Sakuntala Park,Kolkata Stn,MOMINPUR,22.527,88.328,false
+S-45,Sakuntala Park,Kolkata Stn,ALIPORE ZOO,22.5775,88.3556,true
+S-45,Sakuntala Park,Kolkata Stn,P.T.S,22.578,88.3546,true
+S-45,Sakuntala Park,Kolkata Stn,RABINDRA SADAN,22.539,88.349,false
+S-45,Sakuntala Park,Kolkata Stn,Jeevan Deep,22.5791,88.3528,true
+S-45,Sakuntala Park,Kolkata Stn,Parkstreet,22.5796,88.3519,true
+S-45,Sakuntala Park,Kolkata Stn,ESPLANADE,22.5645,88.3518,false
+S-45,Sakuntala Park,Kolkata Stn,Welington Sq,22.5807,88.35,true
+S-45,Sakuntala Park,Kolkata Stn,MOULALI,22.558,88.365,false
+S-45,Sakuntala Park,Kolkata Stn,SEALDAH,22.567,88.3713,false
+S-45,Sakuntala Park,Kolkata Stn,Rajabazar,22.5823,88.3472,true
+S-45,Sakuntala Park,Kolkata Stn,Manicktala,22.588,88.373,false
+S-45,Sakuntala Park,Kolkata Stn,Khanna,22.592,88.375,false
+S-45,Sakuntala Park,Kolkata Stn,SHYAMBAZAR,22.6026,88.3712,false
+S-45,Sakuntala Park,Kolkata Stn,R.G.KAR Hospital / Kolkata Stn,22.5845,88.3435,true
+S-45,Sakuntala Park,Kolkata Stn,Kolkata Stn,22.585,88.3426,true
+S-46,Karunamoyee,Akra Rabindranagar,Karunamoyee,22.5867,88.4183,false
+S-46,Karunamoyee,Akra Rabindranagar,Akra Rabindranagar,22.5866,88.4138,true
+S-46,Karunamoyee,Akra Rabindranagar,Santoshpur Stn,22.5865,88.4094,true
+S-46,Karunamoyee,Akra Rabindranagar,Paharpur,22.5864,88.4049,true
+S-46,Karunamoyee,Akra Rabindranagar,Nature's Park,22.5863,88.4005,true
+S-46,Karunamoyee,Akra Rabindranagar,Taratala Depot,22.508,88.312,false
+S-46,Karunamoyee,Akra Rabindranagar,Taratala Xing,22.508,88.312,false
+S-46,Karunamoyee,Akra Rabindranagar,Sahapur P.Pump,22.586,88.3871,true
+S-46,Karunamoyee,Akra Rabindranagar,Chetla,22.5167,88.3361,false
+S-46,Karunamoyee,Akra Rabindranagar,RB Avenue xing,22.5858,88.3782,true
+S-46,Karunamoyee,Akra Rabindranagar,Gariahat,22.5186,88.3653,false
+S-46,Karunamoyee,Akra Rabindranagar,Bijan Setu,22.5856,88.3693,true
+S-46,Karunamoyee,Akra Rabindranagar,Rubi,22.5855,88.3649,true
+S-46,Karunamoyee,Akra Rabindranagar,Science City,22.539,88.395,false
+S-46,Karunamoyee,Akra Rabindranagar,Paribesh Bhaban,22.5853,88.356,true
+S-46,Karunamoyee,Akra Rabindranagar,Central Park,22.584,88.414,false
+S-46,Karunamoyee,Akra Rabindranagar,Karunamoyee,22.5867,88.4183,false
+S-46,Karunamoyee,Akra Rabindranagar,Akra Rabindranagar,22.585,88.3426,true
+S-47,Eden City,Howrah,Eden City,22.5726,88.3639,true
+S-47,Eden City,Howrah,Eden City Gate,22.5733,88.3627,true
+S-47,Eden City,Howrah,Nungimore,22.574,88.3615,true
+S-47,Eden City,Howrah,Batamore,22.5747,88.3603,true
+S-47,Eden City,Howrah,Dakghar,22.5754,88.3592,true
+S-47,Eden City,Howrah,Jalkol,22.576,88.358,true
+S-47,Eden City,Howrah,Mollar Gate,22.5767,88.3568,true
+S-47,Eden City,Howrah,Rampur,22.5774,88.3556,true
+S-47,Eden City,Howrah,Jingirabazar,22.5781,88.3544,true
+S-47,Eden City,Howrah,Taratala Depot,22.508,88.312,false
+S-47,Eden City,Howrah,Taratala Xing,22.508,88.312,false
+S-47,Eden City,Howrah,Momonpore,22.5802,88.3509,true
+S-47,Eden City,Howrah,Khidirpore,22.535,88.326,false
+S-47,Eden City,Howrah,Casurina Ave,22.5816,88.3485,true
+S-47,Eden City,Howrah,Espl,22.5645,88.3518,false
+S-47,Eden City,Howrah,BBD Bag,22.571,88.348,false
+S-47,Eden City,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-47,Eden City,Howrah,Howrah Stn,22.585,88.3426,false
+S-47,Eden City,Howrah,Howrah,22.585,88.3426,false
+S-47A,Behala Airport,Howrah,Behala Airport,22.4975,88.3145,false
+S-47A,Behala Airport,Howrah,Parnasree,22.502,88.307,false
+S-47A,Behala Airport,Howrah,Taratala Xing,22.508,88.312,false
+S-47A,Behala Airport,Howrah,Mominpur,22.527,88.328,false
+S-47A,Behala Airport,Howrah,khidirpore,22.535,88.326,false
+S-47A,Behala Airport,Howrah,Casurina Ave,22.5412,88.3286,true
+S-47A,Behala Airport,Howrah,Esplanade,22.5645,88.3518,false
+S-47A,Behala Airport,Howrah,BBD Bag,22.571,88.348,false
+S-47A,Behala Airport,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-47A,Behala Airport,Howrah,Howrah Stn,22.585,88.3426,false
+S-47A,Behala Airport,Howrah,Howrah,22.585,88.3426,false
+S-57,Ariadaha,Nabanna,Ariadaha,22.5726,88.3639,true
+S-57,Ariadaha,Nabanna,Sabeda Bagan,22.5712,88.3606,true
+S-57,Ariadaha,Nabanna,Dunlop,22.5699,88.3573,true
+S-57,Ariadaha,Nabanna,Sinthi,22.5685,88.3541,true
+S-57,Ariadaha,Nabanna,Shyambazar,22.6026,88.3712,false
+S-57,Ariadaha,Nabanna,C.R. Avenue,22.5658,88.3475,true
+S-57,Ariadaha,Nabanna,Central Metro Stn,22.5644,88.3442,true
+S-57,Ariadaha,Nabanna,Lalbazar,22.563,88.3409,true
+S-57,Ariadaha,Nabanna,Esplanade,22.5645,88.3518,false
+S-57,Ariadaha,Nabanna,Mayo Road,22.5603,88.3344,true
+S-57,Ariadaha,Nabanna,PTS,22.5589,88.3311,true
+S-57,Ariadaha,Nabanna,Tollplaza,22.5576,88.3278,true
+S-57,Ariadaha,Nabanna,Nabanna,22.5562,88.3245,false
+S-58,Barrackpur Court,Karunamoyee,Barrackpur Court,22.5726,88.3639,true
+S-58,Barrackpur Court,Karunamoyee,Titagarh,22.5739,88.3688,true
+S-58,Barrackpur Court,Karunamoyee,Sodepur,22.5752,88.3738,true
+S-58,Barrackpur Court,Karunamoyee,Dunlop,22.5764,88.3787,true
+S-58,Barrackpur Court,Karunamoyee,Sinthi More,22.5777,88.3837,true
+S-58,Barrackpur Court,Karunamoyee,Shyambazar,22.6026,88.3712,false
+S-58,Barrackpur Court,Karunamoyee,Khanna,22.592,88.375,false
+S-58,Barrackpur Court,Karunamoyee,Ultadanga /HUDCO,22.5973,88.3888,false
+S-58,Barrackpur Court,Karunamoyee,PNB,22.5829,88.4035,true
+S-58,Barrackpur Court,Karunamoyee,Bidhannagar College,22.5841,88.4084,true
+S-58,Barrackpur Court,Karunamoyee,City Centre 1/Bhavans,22.5885,88.408,false
+S-58,Barrackpur Court,Karunamoyee,Karunamoyee,22.5867,88.4183,false
+S-5C,Nayabad,Howrah,Nayabad,22.5726,88.3639,true
+S-5C,Nayabad,Howrah,Nayabad Stand,22.5733,88.3628,true
+S-5C,Nayabad,Howrah,Garia STn,22.4645,88.3813,false
+S-5C,Nayabad,Howrah,Panchasayar,22.5746,88.3605,true
+S-5C,Nayabad,Howrah,Peerless Hosp,22.5752,88.3594,true
+S-5C,Nayabad,Howrah,Ajoynagar,22.5759,88.3583,true
+S-5C,Nayabad,Howrah,Sukanta Setu,22.5765,88.3572,true
+S-5C,Nayabad,Howrah,Jadavpur,22.4988,88.3716,false
+S-5C,Nayabad,Howrah,Dhakuria,22.51,88.364,false
+S-5C,Nayabad,Howrah,Gariahat,22.5186,88.3653,false
+S-5C,Nayabad,Howrah,D. Park,22.5791,88.3527,true
+S-5C,Nayabad,Howrah,RB Avenue,22.5798,88.3516,true
+S-5C,Nayabad,Howrah,Hazra,22.523,88.345,false
+S-5C,Nayabad,Howrah,Elgin Rd,22.5395,88.352,false
+S-5C,Nayabad,Howrah,Pk St,22.5817,88.3482,true
+S-5C,Nayabad,Howrah,Esplanade,22.5645,88.3518,false
+S-5C,Nayabad,Howrah,BBD Bag,22.571,88.348,false
+S-5C,Nayabad,Howrah,Howrah Bridge East,22.585,88.3426,false
+S-5C,Nayabad,Howrah,Howrah Stn,22.585,88.3426,false
+S-5C,Nayabad,Howrah,Howrah,22.585,88.3426,false
+S-61,Taratala,Achipur,Taratala,22.508,88.312,false
+S-61,Taratala,Achipur,Jingira Bazar,22.5176,88.3158,true
+S-61,Taratala,Achipur,Mollar Gate,22.5272,88.3196,true
+S-61,Taratala,Achipur,Dakghar,22.5369,88.3235,true
+S-61,Taratala,Achipur,Nungi/Eden City,22.5465,88.3273,true
+S-61,Taratala,Achipur,Budge Budge Hospital,22.5561,88.3311,true
+S-61,Taratala,Achipur,Charial,22.5658,88.335,true
+S-61,Taratala,Achipur,Pujali CESC Plant,22.5754,88.3388,true
+S-61,Taratala,Achipur,Achipur,22.585,88.3426,true
+S - 62,Patuli,Metiabruz,Patuli,22.5726,88.3639,true
+S - 62,Patuli,Metiabruz,Ruby,22.5135,88.3995,false
+S - 62,Patuli,Metiabruz,Kasba P.S,22.5751,88.3596,true
+S - 62,Patuli,Metiabruz,Gariahat,22.5186,88.3653,false
+S - 62,Patuli,Metiabruz,Rashbehari Xing,22.5776,88.3554,true
+S - 62,Patuli,Metiabruz,Chetla,22.5167,88.3361,false
+S - 62,Patuli,Metiabruz,Mominpur,22.527,88.328,false
+S - 62,Patuli,Metiabruz,Khedderpur,22.5813,88.349,true
+S - 62,Patuli,Metiabruz,ITC More,22.5825,88.3469,true
+S - 62,Patuli,Metiabruz,Ramnagar,22.5838,88.3447,true
+S - 62,Patuli,Metiabruz,Metiabruz,22.585,88.3426,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Metiabruz S.S. Hospital,22.5726,88.3639,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Battala,22.5632,88.3577,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Santoshpur Railway Gate,22.5538,88.3516,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Garden Reach Water Plant,22.5444,88.3454,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Jinjira Bazar,22.535,88.3392,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Taratala State Garage,22.508,88.312,false
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Taratala Xing &ndash,22.508,88.312,false
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Pathakpara,22.5069,88.3207,true
+S-63,Metiabruz S.S. Hospital,Behala 14 No. B.T,Behala 14 No. B.T,22.4975,88.3145,false
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Naihati Bus Terminus,22.5726,88.3639,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Bhatpara,22.5736,88.3728,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Shyamnagar,22.5745,88.3818,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Lalkuthi,22.5755,88.3907,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Nilgunge Bazar,22.5764,88.3996,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Hela Battala,22.5774,88.4086,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Hridaypur,22.5783,88.4175,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Airport Gate No. 1,22.6547,88.4467,false
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Baguiati,22.621,88.428,false
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Ultadanga,22.5973,88.3888,false
+S-64,Naihati Bus Terminus,New Town Bus Terminus,PNB,22.5821,88.4532,true
+S-64,Naihati Bus Terminus,New Town Bus Terminus,Karunamoyee,22.5867,88.4183,false
+S-64,Naihati Bus Terminus,New Town Bus Terminus,College More,22.576,88.434,false
+S-64,Naihati Bus Terminus,New Town Bus Terminus,New Town Bus Terminus,22.585,88.48,false
+S-65,Sealdah,Sankrail Bharat Co-Op,Sealdah,22.567,88.3713,false
+S-65,Sealdah,Sankrail Bharat Co-Op,Esplanade,22.5645,88.3518,false
+S-65,Sealdah,Sankrail Bharat Co-Op,Rabindra Sadan,22.539,88.349,false
+S-65,Sealdah,Sankrail Bharat Co-Op,P.T.S. Danersekh Lane,22.5738,88.3605,true
+S-65,Sealdah,Sankrail Bharat Co-Op,Bakultala,22.576,88.357,true
+S-65,Sealdah,Sankrail Bharat Co-Op,Podra,22.5783,88.3534,true
+S-65,Sealdah,Sankrail Bharat Co-Op,Champatala,22.5805,88.3498,true
+S-65,Sealdah,Sankrail Bharat Co-Op,Sankrail Station,22.5828,88.3462,true
+S-65,Sealdah,Sankrail Bharat Co-Op,Sankrail Bharat Co-Op,22.585,88.3426,true
+ST-16,Sapoorjee,Joinpur,Sapoorjee,22.5726,88.3639,true
+ST-16,Sapoorjee,Joinpur,Technopolis,22.5775,88.437,false
+ST-16,Sapoorjee,Joinpur,Swastha Bhaban,22.5761,88.3578,true
+ST-16,Sapoorjee,Joinpur,Chingrighata,22.564,88.401,false
+ST-16,Sapoorjee,Joinpur,Science City,22.539,88.395,false
+ST-16,Sapoorjee,Joinpur,Ruby,22.5135,88.3995,false
+ST-16,Sapoorjee,Joinpur,Garia,22.5186,88.3653,false
+ST-16,Sapoorjee,Joinpur,Joinpur,22.585,88.3426,true
+ST-6,Salt Lake,Tollygunge Karunamoyee,Salt Lake,22.58,88.415,false
+ST-6,Salt Lake,Tollygunge Karunamoyee,Chingrighata,22.564,88.401,false
+ST-6,Salt Lake,Tollygunge Karunamoyee,Science City,22.539,88.395,false
+ST-6,Salt Lake,Tollygunge Karunamoyee,Ruby,22.5135,88.3995,false
+ST-6,Salt Lake,Tollygunge Karunamoyee,Kalkapur,22.5429,88.3842,true
+ST-6,Salt Lake,Tollygunge Karunamoyee,Sanpui Para,22.5336,88.3766,true
+ST-6,Salt Lake,Tollygunge Karunamoyee,Jadavpur Thana,22.4988,88.3716,false
+ST-6,Salt Lake,Tollygunge Karunamoyee,Anwar Shah Rd,22.5151,88.3612,true
+ST-6,Salt Lake,Tollygunge Karunamoyee,Tollygunge,22.4965,88.3458,false
+ST-6,Salt Lake,Tollygunge Karunamoyee,Tollygunge Karunamoyee,22.4965,88.3458,false
+T12,Howrah,Malancha,Howrah,22.585,88.3426,false
+T12,Howrah,Malancha,Dalhousie,22.585,88.3426,true
+T12,Howrah,Malancha,Esplanade,22.5645,88.3518,false
+T12,Howrah,Malancha,Moulali More,22.558,88.365,false
+T12,Howrah,Malancha,Park Circus,22.585,88.3426,true
+T12,Howrah,Malancha,Topsia More,22.585,88.3426,true
+T12,Howrah,Malancha,Science City,22.539,88.395,false
+T12,Howrah,Malancha,Bantala,22.585,88.3426,true
+T12,Howrah,Malancha,Katatala,22.585,88.3426,true
+T12,Howrah,Malancha,Karidanga,22.585,88.3426,true
+T12,Howrah,Malancha,Bhojerhat,22.585,88.3426,true
+T12,Howrah,Malancha,Paglahat,22.585,88.3426,true
+T12,Howrah,Malancha,Baralighat,22.585,88.3426,true
+T12,Howrah,Malancha,Ghatakpukur,22.585,88.3426,true
+T12,Howrah,Malancha,Chandipur,22.585,88.3426,true
+T12,Howrah,Malancha,Bhushighata,22.585,88.3426,true
+T12,Howrah,Malancha,Bamanpukur,22.585,88.3426,true
+T12,Howrah,Malancha,Minakhan,22.585,88.3426,true
+T12,Howrah,Malancha,Joypur,22.585,88.3426,true
+T12,Howrah,Malancha,Malancha,22.585,88.3426,true
+T2,BBD Bag,Madirtala,BBD Bag,22.571,88.348,false
+T2,BBD Bag,Madirtala,Esplanade,22.5645,88.3518,false
+T2,BBD Bag,Madirtala,Park Street,22.551,88.3524,false
+T2,BBD Bag,Madirtala,Maidan Metro,22.5763,88.346,true
+T2,BBD Bag,Madirtala,Rabindra Sadan,22.539,88.349,false
+T2,BBD Bag,Madirtala,PTS More,22.5798,88.3446,true
+T2,BBD Bag,Madirtala,Hastings,22.548,88.334,false
+T2,BBD Bag,Madirtala,Vidyasagar Setu,22.5832,88.3433,true
+T2,BBD Bag,Madirtala,Madirtala,22.585,88.3426,true
+T8,Tikiapara,BBD Bag,Tikiapara,22.5726,88.3639,true
+T8,Tikiapara,BBD Bag,Esplanade,22.5645,88.3518,false
+T8,Tikiapara,BBD Bag,Park Street,22.551,88.3524,false
+T8,Tikiapara,BBD Bag,Maidan Metro,22.5721,88.3586,true
+T8,Tikiapara,BBD Bag,Rabindra Sadan,22.539,88.349,false
+T8,Tikiapara,BBD Bag,PTS More,22.5717,88.3551,true
+T8,Tikiapara,BBD Bag,Toll Tax/Carryroad,22.5715,88.3533,true
+T8,Tikiapara,BBD Bag,Belepore,22.5714,88.3515,true
+T8,Tikiapara,BBD Bag,Telecom,22.5712,88.3498,true
+T8,Tikiapara,BBD Bag,BBD Bag,22.571,88.348,false
+V1,Tollygunge,Airport,Tollygunge,22.4965,88.3458,false
+V1,Tollygunge,Airport,Rashbehari,22.5087,88.3536,true
+V1,Tollygunge,Airport,Gariahat,22.5186,88.3653,false
+V1,Tollygunge,Airport,Ballygunge Station,22.533,88.3691,true
+V1,Tollygunge,Airport,Ruby Hospital,22.5135,88.3995,false
+V1,Tollygunge,Airport,Science City,22.539,88.395,false
+V1,Tollygunge,Airport,Chingrighata,22.564,88.401,false
+V1,Tollygunge,Airport,Ultadanga,22.5973,88.3888,false
+V1,Tollygunge,Airport,Laketown,22.5939,88.4079,true
+V1,Tollygunge,Airport,Kestopur,22.603,88.42,false
+V1,Tollygunge,Airport,Baguiati,22.621,88.428,false
+V1,Tollygunge,Airport,Tegharia,22.6304,88.4312,true
+V1,Tollygunge,Airport,Kaikhali,22.637,88.439,false
+V1,Tollygunge,Airport,Airport,22.6547,88.4467,false
+V-1 (L),Tollygunge,Airport Terminal,Tollygunge,22.4965,88.3458,false
+V-1 (L),Tollygunge,Airport Terminal,Tollygunge Phari,22.4965,88.3458,false
+V-1 (L),Tollygunge,Airport Terminal,Rashbehari Xing,22.5191,88.3602,true
+V-1 (L),Tollygunge,Airport Terminal,Gariahat,22.5186,88.3653,false
+V-1 (L),Tollygunge,Airport Terminal,Ruby,22.5135,88.3995,false
+V-1 (L),Tollygunge,Airport Terminal,VIP Bazar,22.553,88.3818,true
+V-1 (L),Tollygunge,Airport Terminal,Science City,22.539,88.395,false
+V-1 (L),Tollygunge,Airport Terminal,Chingrighata,22.564,88.401,false
+V-1 (L),Tollygunge,Airport Terminal,Appolo Hospital,22.5869,88.4035,true
+V-1 (L),Tollygunge,Airport Terminal,Bengal Chemical,22.5982,88.4107,true
+V-1 (L),Tollygunge,Airport Terminal,HUDCO,22.5973,88.3888,false
+V-1 (L),Tollygunge,Airport Terminal,Bangur,22.606,88.408,false
+V-1 (L),Tollygunge,Airport Terminal,Raghunathpur,22.6321,88.4323,true
+V-1 (L),Tollygunge,Airport Terminal,Kaikhali,22.637,88.439,false
+V-1 (L),Tollygunge,Airport Terminal,Airport Terminal,22.6547,88.4467,false
+VS-1,Airport,Dharmatala,Airport,22.6547,88.4467,false
+VS-1,Airport,Dharmatala,Koikhali,22.6447,88.4318,true
+VS-1,Airport,Dharmatala,Baguiati,22.621,88.428,false
+VS-1,Airport,Dharmatala,ultadanga,22.5973,88.3888,false
+VS-1,Airport,Dharmatala,kankurgachi,22.6149,88.3872,true
+VS-1,Airport,Dharmatala,Grish park,22.6049,88.3723,true
+VS-1,Airport,Dharmatala,Lalbazar,22.595,88.3575,true
+VS-1,Airport,Dharmatala,Dharmatala,22.585,88.3426,true
+VS-12,New Town,Santragachi,New Town,22.585,88.48,false
+VS-12,New Town,Santragachi,Santragachi,22.585,88.3426,true
+VS-2,Airport,Howrah,Airport,22.6547,88.4467,false
+VS-2,Airport,Howrah,Koikhali,22.6447,88.4318,true
+VS-2,Airport,Howrah,Baguiati,22.621,88.428,false
+VS-2,Airport,Howrah,ultadanga,22.5973,88.3888,false
+VS-2,Airport,Howrah,kankurgachi,22.6149,88.3872,true
+VS-2,Airport,Howrah,Grish park,22.6049,88.3723,true
+VS-2,Airport,Howrah,M.G. Rd,22.595,88.3575,true
+VS-2,Airport,Howrah,Howrah,22.585,88.3426,false
+Less than 2 hours,100% of the actual fare,Nil,100% of the actual fare,22.5726,88.3639,true
+Less than 2 hours,100% of the actual fare,Nil,Nil,22.585,88.3426,true

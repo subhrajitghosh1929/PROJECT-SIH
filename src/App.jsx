@@ -55,6 +55,7 @@ import InteractiveMap from "./components/InteractiveMap.jsx";
 import WbtcRouteExplorer from "./components/WbtcRouteExplorer.jsx";
 import WalletModal from "./components/WalletModal.jsx";
 import BusSeatLayoutModal from "./components/BusSeatLayoutModal.jsx";
+import FieldTripLoggerModal from "./components/FieldTripLoggerModal.jsx";
 import { useGeolocation, KOLKATA_PRESETS } from "./hooks/useGeolocation.js";
 import { buildRouteCoordinates, interpolatePositionAlongPath, calculateRouteDistanceKm, calculateFare } from "./utils/geoUtils.js";
 
@@ -366,6 +367,7 @@ export default function TransitMateApp() {
   const [walletRequiredAmount, setWalletRequiredAmount] = useState(null);
   const [showSeatModal, setShowSeatModal] = useState(false);
   const [selectedBusForSeat, setSelectedBusForSeat] = useState(null);
+  const [showFieldLogger, setShowFieldLogger] = useState(false);
 
   const fetchWallet = async () => {
     try {
@@ -845,7 +847,7 @@ export default function TransitMateApp() {
                   >
                     <ArrowLeft size={16} style={{ color: "var(--tm-heading)" }} />
                   </button>
-                  <div>
+                  <div className="flex-1 min-w-0">
                     <h1 className="text-base font-bold" style={{ color: "var(--tm-heading)" }}>
                       WBTC City Bus Network
                     </h1>
@@ -853,6 +855,17 @@ export default function TransitMateApp() {
                       Live Kolkata corridors & interactive map
                     </p>
                   </div>
+                  <button
+                    onClick={() => setShowFieldLogger(true)}
+                    className="px-3 py-1.5 rounded-xl text-xs font-medium shrink-0"
+                    style={{
+                      background: "var(--tm-accent-soft)",
+                      color: "var(--tm-accent)",
+                      border: "1px solid var(--tm-accent-border)",
+                    }}
+                  >
+                    Field Log
+                  </button>
                 </div>
                 <WbtcRouteExplorer
                   userCoords={userLocation.coords}
@@ -1041,6 +1054,15 @@ export default function TransitMateApp() {
               handleWalletBalanceUpdated(newBal);
               fireToast(`Ticket booked! Seat: ${ticket.seatNumber}`);
             }}
+            onToast={fireToast}
+          />
+        )}
+
+        {/* On-Field Trip Timing Logger Modal */}
+        {showFieldLogger && (
+          <FieldTripLoggerModal
+            userCoords={userLocation.coords}
+            onClose={() => setShowFieldLogger(false)}
             onToast={fireToast}
           />
         )}

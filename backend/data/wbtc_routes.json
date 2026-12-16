@@ -15,10 +15,10 @@
       "Mominpur",
       "Hazra",
       "Elgin Road",
-      "Park street",
+      "Park Street",
       "Esplanade",
-      "Subod Mallick Squre",
-      "Moulali.",
+      "Subodh Mallick Square",
+      "Moulali",
       "Sealdah"
     ],
     "stopDetails": [
@@ -53,7 +53,7 @@
         "isEstimated": false
       },
       {
-        "name": "Park street",
+        "name": "Park Street",
         "lat": 22.551,
         "lng": 88.3524,
         "isEstimated": false
@@ -65,13 +65,13 @@
         "isEstimated": false
       },
       {
-        "name": "Subod Mallick Squre",
+        "name": "Subodh Mallick Square",
         "lat": 22.561,
         "lng": 88.3599,
         "isEstimated": true
       },
       {
-        "name": "Moulali.",
+        "name": "Moulali",
         "lat": 22.558,
         "lng": 88.365,
         "isEstimated": false
@@ -144,10 +144,10 @@
       "Khanna",
       "Hatibagan",
       "Grey St",
-      "Nimtala Ghat St.",
-      "B.K.Paul Ave.",
+      "Nimtala Ghat St",
+      "B.K.Paul Ave",
       "Howrah Bridge East",
-      "Howrah Stn..",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -176,13 +176,13 @@
         "isEstimated": true
       },
       {
-        "name": "Nimtala Ghat St.",
+        "name": "Nimtala Ghat St",
         "lat": 22.5911,
         "lng": 88.3657,
         "isEstimated": true
       },
       {
-        "name": "B.K.Paul Ave.",
+        "name": "B.K.Paul Ave",
         "lat": 22.5896,
         "lng": 88.3599,
         "isEstimated": true
@@ -194,7 +194,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn..",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -264,15 +264,15 @@
       "Shyambazar",
       "Khanna",
       "Manicktala",
-      "Sealdha",
+      "Sealdah",
       "Moulali",
       "Padmapukur",
-      "Darga Rd.",
+      "Darga Rd",
       "Bondel Gate",
       "Hazra",
       "Kalighat",
-      "Alipur Rd.",
-      "Chetla.",
+      "Alipur Rd",
+      "Chetla",
       "Paikpara"
     ],
     "stopDetails": [
@@ -307,7 +307,7 @@
         "isEstimated": false
       },
       {
-        "name": "Sealdha",
+        "name": "Sealdah",
         "lat": 22.567,
         "lng": 88.3713,
         "isEstimated": false
@@ -325,7 +325,7 @@
         "isEstimated": true
       },
       {
-        "name": "Darga Rd.",
+        "name": "Darga Rd",
         "lat": 22.5689,
         "lng": 88.3618,
         "isEstimated": true
@@ -349,13 +349,13 @@
         "isEstimated": false
       },
       {
-        "name": "Alipur Rd.",
+        "name": "Alipur Rd",
         "lat": 22.595,
         "lng": 88.3746,
         "isEstimated": true
       },
       {
-        "name": "Chetla.",
+        "name": "Chetla",
         "lat": 22.5167,
         "lng": 88.3361,
         "isEstimated": false
@@ -450,12 +450,12 @@
       "Manton Xing",
       "Behala Tram Depot",
       "Taratala Xing",
-      "Mominpor",
-      "Khidirpor",
-      "Casurina Ave.",
+      "Mominpur",
+      "Khidderpur",
+      "Casurina Ave",
       "Esplanade",
-      "B.B.D.Bag",
-      "Howrah Stn..",
+      "BBD Bag",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -496,19 +496,19 @@
         "isEstimated": false
       },
       {
-        "name": "Mominpor",
+        "name": "Mominpur",
         "lat": 22.527,
         "lng": 88.328,
         "isEstimated": false
       },
       {
-        "name": "Khidirpor",
+        "name": "Khidderpur",
         "lat": 22.535,
         "lng": 88.326,
         "isEstimated": false
       },
       {
-        "name": "Casurina Ave.",
+        "name": "Casurina Ave",
         "lat": 22.5493,
         "lng": 88.3247,
         "isEstimated": true
@@ -520,13 +520,13 @@
         "isEstimated": false
       },
       {
-        "name": "B.B.D.Bag",
+        "name": "BBD Bag",
         "lat": 22.5672,
         "lng": 88.3337,
         "isEstimated": true
       },
       {
-        "name": "Howrah Stn..",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -608,13 +608,13 @@
     "rawStoppages": "Dum Dum Stn.-Chria-Shyambazar-Manicktala-Bedon Squre- Howrah Bridge East/Barabazar-Howrah Stn.",
     "stops": [
       "Dum Dum",
-      "Dum Dum Stn.",
+      "Dum Dum Stn",
       "Chria",
       "Shyambazar",
       "Manicktala",
       "Bedon Squre",
       "Howrah Bridge East/Barabazar",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -625,7 +625,7 @@
         "isEstimated": false
       },
       {
-        "name": "Dum Dum Stn.",
+        "name": "Dum Dum Stn",
         "lat": 22.6225,
         "lng": 88.418,
         "isEstimated": false
@@ -661,7 +661,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -736,9 +736,9 @@
       "Fancy Market",
       "Hastings",
       "J.K.Island",
-      "Mayo Rd.",
+      "Mayo Rd",
       "Esplanade",
-      "S.K.Mallick Rd.",
+      "S.K.Mallick Rd",
       "Moulali",
       "Sealdah",
       "Cannel Bridge",
@@ -746,7 +746,7 @@
       "Jora Mandir",
       "Beliaghata Main Road",
       "Central Park",
-      "Karunamoyee. Unnayan Bhavan.",
+      "Karunamoyee. Unnayan Bhavan",
       "Bikash Bhavan"
     ],
     "stopDetails": [
@@ -811,7 +811,7 @@
         "isEstimated": true
       },
       {
-        "name": "Mayo Rd.",
+        "name": "Mayo Rd",
         "lat": 22.5623,
         "lng": 88.3555,
         "isEstimated": true
@@ -823,7 +823,7 @@
         "isEstimated": false
       },
       {
-        "name": "S.K.Mallick Rd.",
+        "name": "S.K.Mallick Rd",
         "lat": 22.5671,
         "lng": 88.3656,
         "isEstimated": true
@@ -871,7 +871,7 @@
         "isEstimated": false
       },
       {
-        "name": "Karunamoyee. Unnayan Bhavan.",
+        "name": "Karunamoyee. Unnayan Bhavan",
         "lat": 22.5867,
         "lng": 88.4183,
         "isEstimated": false
@@ -995,12 +995,11 @@
       "dhakuria",
       "Golpark",
       "D.Park",
-      "R.B.Ave.",
+      "R.B.Ave",
       "Hazra",
       "Elgin",
       "Exide",
       "P.T.S",
-      "Nabanna.",
       "Nabanna"
     ],
     "stopDetails": [
@@ -1047,7 +1046,7 @@
         "isEstimated": true
       },
       {
-        "name": "R.B.Ave.",
+        "name": "R.B.Ave",
         "lat": 22.5388,
         "lng": 88.3433,
         "isEstimated": true
@@ -1075,12 +1074,6 @@
         "lat": 22.5504,
         "lng": 88.3308,
         "isEstimated": true
-      },
-      {
-        "name": "Nabanna.",
-        "lat": 22.5562,
-        "lng": 88.3245,
-        "isEstimated": false
       },
       {
         "name": "Nabanna",
@@ -1173,7 +1166,6 @@
       "Elgin",
       "Exide",
       "PTS",
-      "Nabanna.",
       "Nabanna"
     ],
     "stopDetails": [
@@ -1242,12 +1234,6 @@
         "lat": 22.5499,
         "lng": 88.3313,
         "isEstimated": true
-      },
-      {
-        "name": "Nabanna.",
-        "lat": 22.5562,
-        "lng": 88.3245,
-        "isEstimated": false
       },
       {
         "name": "Nabanna",
@@ -1333,7 +1319,6 @@
       "Khidderpore",
       "Hestings",
       "Vidhya Sagar Satu",
-      "Nabanna.",
       "Nabanna"
     ],
     "stopDetails": [
@@ -1384,12 +1369,6 @@
         "lat": 22.5348,
         "lng": 88.3197,
         "isEstimated": true
-      },
-      {
-        "name": "Nabanna.",
-        "lat": 22.5562,
-        "lng": 88.3245,
-        "isEstimated": false
       },
       {
         "name": "Nabanna",
@@ -1447,7 +1426,7 @@
   {
     "id": "wbtc-ac-1",
     "routeNo": "AC-1",
-    "origin": "Jadavpore",
+    "origin": "Jadavpur",
     "destination": "Howrah",
     "isAC": true,
     "fareMin": 25,
@@ -1455,18 +1434,18 @@
     "frequencyMin": "12-18 min",
     "rawStoppages": "JADAVPUR P.S-PRINCE A.SAHA RD.-TOLLYGUNGE PHARI-HAZRA-ELGIN- ESPL.",
     "stops": [
-      "Jadavpore",
+      "Jadavpur",
       "JADAVPUR P.S",
-      "PRINCE A.SAHA RD.",
+      "PRINCE A.SAHA RD",
       "TOLLYGUNGE PHARI",
       "HAZRA",
       "ELGIN",
-      "ESPL.",
+      "ESPL",
       "Howrah"
     ],
     "stopDetails": [
       {
-        "name": "Jadavpore",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -1478,7 +1457,7 @@
         "isEstimated": false
       },
       {
-        "name": "PRINCE A.SAHA RD.",
+        "name": "PRINCE A.SAHA RD",
         "lat": 22.5234,
         "lng": 88.3633,
         "isEstimated": true
@@ -1502,7 +1481,7 @@
         "isEstimated": false
       },
       {
-        "name": "ESPL.",
+        "name": "ESPL",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
@@ -1835,7 +1814,7 @@
       "Park Street",
       "Esplanade",
       "BBD Bag",
-      "Howrah Bridge South.",
+      "Howrah Bridge South",
       "Howrah"
     ],
     "stopDetails": [
@@ -1900,7 +1879,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Bridge South.",
+        "name": "Howrah Bridge South",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -1969,7 +1948,7 @@
   {
     "id": "wbtc-ac-4a",
     "routeNo": "AC-4A",
-    "origin": "Parnashri",
+    "origin": "Parnasree",
     "destination": "Sapoorji",
     "isAC": true,
     "fareMin": 25,
@@ -1977,8 +1956,7 @@
     "frequencyMin": "12-18 min",
     "rawStoppages": "PARNASREE-T.DEPOT-MARINE COLLEGE-T.T.XING-NEWALIPORE-MAHABIRTALA-I-P A Sha Rd-LAKE GARDENS-JADAVPUR P.S-SAPUIPARA-KALIKAPUR-RUBY-S.CITY-CHINGRIGHATA-SUKANTA NAGAR-NICCO PARK-SWASTHA BHAVAN-COLLEGE MORE-TECHONOPOLIS-NEWTOWN-HOMETOWN-NARKELBAGAN-UNITECH-SAPURJI.",
     "stops": [
-      "Parnashri",
-      "PARNASREE",
+      "Parnasree",
       "T.DEPOT",
       "MARINE COLLEGE",
       "T.T.XING",
@@ -2001,18 +1979,11 @@
       "HOMETOWN",
       "NARKELBAGAN",
       "UNITECH",
-      "SAPURJI.",
       "Sapoorji"
     ],
     "stopDetails": [
       {
-        "name": "Parnashri",
-        "lat": 22.502,
-        "lng": 88.307,
-        "isEstimated": false
-      },
-      {
-        "name": "PARNASREE",
+        "name": "Parnasree",
         "lat": 22.502,
         "lng": 88.307,
         "isEstimated": false
@@ -2150,12 +2121,6 @@
         "isEstimated": false
       },
       {
-        "name": "SAPURJI.",
-        "lat": 22.5615,
-        "lng": 88.508,
-        "isEstimated": false
-      },
-      {
         "name": "Sapoorji",
         "lat": 22.5615,
         "lng": 88.508,
@@ -2290,13 +2255,13 @@
       "Haridevpur",
       "Karunamoyee",
       "Tollygunge Metro",
-      "Rashbehari Xing.",
+      "Rashbehari Xing",
       "Gariahat",
       "Ruby",
-      "Chingrihata",
+      "Chingrighata",
       "SDF",
       "College More",
-      "Technopolis.",
+      "Technopolis",
       "New Town"
     ],
     "stopDetails": [
@@ -2343,7 +2308,7 @@
         "isEstimated": false
       },
       {
-        "name": "Rashbehari Xing.",
+        "name": "Rashbehari Xing",
         "lat": 22.5143,
         "lng": 88.3916,
         "isEstimated": true
@@ -2361,7 +2326,7 @@
         "isEstimated": false
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -2379,7 +2344,7 @@
         "isEstimated": false
       },
       {
-        "name": "Technopolis.",
+        "name": "Technopolis",
         "lat": 22.5775,
         "lng": 88.437,
         "isEstimated": false
@@ -2474,15 +2439,15 @@
       "JADAVPUR",
       "GOLPARK",
       "GARIAHAT",
-      "R.B.AVE.",
+      "R.B.AVE",
       "HAZRA",
       "CHAKRABERIA",
       "ELGIN",
       "BIRLA TARAMONDAL",
-      "PARK ST.",
-      "ESPL.",
-      "BBD BAG",
-      "HOWRAH BRIDGE.",
+      "PARK ST",
+      "ESPL",
+      "BBD Bag",
+      "HOWRAH BRIDGE",
       "Howrah"
     ],
     "stopDetails": [
@@ -2523,7 +2488,7 @@
         "isEstimated": false
       },
       {
-        "name": "R.B.AVE.",
+        "name": "R.B.AVE",
         "lat": 22.5452,
         "lng": 88.3562,
         "isEstimated": true
@@ -2553,25 +2518,25 @@
         "isEstimated": true
       },
       {
-        "name": "PARK ST.",
+        "name": "PARK ST",
         "lat": 22.551,
         "lng": 88.3524,
         "isEstimated": false
       },
       {
-        "name": "ESPL.",
+        "name": "ESPL",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
       },
       {
-        "name": "BBD BAG",
+        "name": "BBD Bag",
         "lat": 22.571,
         "lng": 88.348,
         "isEstimated": false
       },
       {
-        "name": "HOWRAH BRIDGE.",
+        "name": "HOWRAH BRIDGE",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -2665,20 +2630,20 @@
     "rawStoppages": "HOWRAH STN.-HOWRAH BRIDGE EAST-B.B.D. BAG-ESPL.-PARK ST-ELGIN-HAZRA-RASHBEHARI AVE.-TOLLYGUNJ PHARI-T.T.DEPOT-RANI KUTHI-REGENT PARK-  NAKTALA-GARIA.",
     "stops": [
       "Garia",
-      "HOWRAH STN.",
+      "HOWRAH STN",
       "HOWRAH BRIDGE EAST",
       "B.B.D. BAG",
-      "ESPL.",
+      "ESPL",
       "PARK ST",
       "ELGIN",
       "HAZRA",
-      "RASHBEHARI AVE.",
+      "RASHBEHARI AVE",
       "TOLLYGUNJ PHARI",
       "T.T.DEPOT",
       "RANI KUTHI",
       "REGENT PARK",
       "NAKTALA",
-      "GARIA.",
+      "GARIA",
       "Howrah"
     ],
     "stopDetails": [
@@ -2689,7 +2654,7 @@
         "isEstimated": false
       },
       {
-        "name": "HOWRAH STN.",
+        "name": "HOWRAH STN",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -2707,7 +2672,7 @@
         "isEstimated": true
       },
       {
-        "name": "ESPL.",
+        "name": "ESPL",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
@@ -2731,7 +2696,7 @@
         "isEstimated": false
       },
       {
-        "name": "RASHBEHARI AVE.",
+        "name": "RASHBEHARI AVE",
         "lat": 22.554,
         "lng": 88.3532,
         "isEstimated": true
@@ -2767,7 +2732,7 @@
         "isEstimated": true
       },
       {
-        "name": "GARIA.",
+        "name": "GARIA",
         "lat": 22.5186,
         "lng": 88.3653,
         "isEstimated": false
@@ -2852,7 +2817,7 @@
   {
     "id": "wbtc-ac-9",
     "routeNo": "AC-9",
-    "origin": "Jadavpore",
+    "origin": "Jadavpur",
     "destination": "Karunamoyee",
     "isAC": true,
     "fareMin": 25,
@@ -2860,17 +2825,17 @@
     "frequencyMin": "12-18 min",
     "rawStoppages": "AJOYNAGAR-RUBY-CHINGRIHATA- BELIAGHATA CON.-CENTRAL PARK",
     "stops": [
-      "Jadavpore",
+      "Jadavpur",
       "AJOYNAGAR",
       "RUBY",
-      "CHINGRIHATA",
-      "BELIAGHATA CON.",
+      "Chingrighata",
+      "BELIAGHATA CON",
       "CENTRAL PARK",
       "Karunamoyee"
     ],
     "stopDetails": [
       {
-        "name": "Jadavpore",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -2888,13 +2853,13 @@
         "isEstimated": false
       },
       {
-        "name": "CHINGRIHATA",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
       },
       {
-        "name": "BELIAGHATA CON.",
+        "name": "BELIAGHATA CON",
         "lat": 22.5574,
         "lng": 88.4027,
         "isEstimated": true
@@ -2949,7 +2914,7 @@
   {
     "id": "wbtc-ac-9b",
     "routeNo": "AC-9B",
-    "origin": "Jadavpore",
+    "origin": "Jadavpur",
     "destination": "Eco Space",
     "isAC": true,
     "fareMin": 25,
@@ -2957,12 +2922,12 @@
     "frequencyMin": "12-18 min",
     "rawStoppages": "Sukanta Setu-Ajoynagar-E M Byepass-Sc. City-Chingrihata-SDF-College More-New Town-Narkel Bagan",
     "stops": [
-      "Jadavpore",
+      "Jadavpur",
       "Sukanta Setu",
       "Ajoynagar",
       "E M Byepass",
       "Sc. City",
-      "Chingrihata",
+      "Chingrighata",
       "SDF",
       "College More",
       "New Town",
@@ -2971,7 +2936,7 @@
     ],
     "stopDetails": [
       {
-        "name": "Jadavpore",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -3001,7 +2966,7 @@
         "isEstimated": true
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -3102,7 +3067,7 @@
       "Narkel Bagan",
       "Newtown",
       "SDF",
-      "Chingrihata",
+      "Chingrighata",
       "SC City",
       "Topsia",
       "Exide",
@@ -3136,7 +3101,7 @@
         "isEstimated": true
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -3248,7 +3213,7 @@
       "RABINDRA SADAN",
       "ESPLANADE",
       "MISSION ROW XING",
-      "BBD BAG.",
+      "BBD Bag",
       "Howrah"
     ],
     "stopDetails": [
@@ -3307,7 +3272,7 @@
         "isEstimated": true
       },
       {
-        "name": "BBD BAG.",
+        "name": "BBD Bag",
         "lat": 22.571,
         "lng": 88.348,
         "isEstimated": false
@@ -3395,7 +3360,7 @@
       "Sc. City",
       "Metropolitan",
       "KBKC More",
-      "Central Park.",
+      "Central Park",
       "Karunamoyee (Salt Lake)"
     ],
     "stopDetails": [
@@ -3490,7 +3455,7 @@
         "isEstimated": true
       },
       {
-        "name": "Central Park.",
+        "name": "Central Park",
         "lat": 22.584,
         "lng": 88.414,
         "isEstimated": false
@@ -3595,7 +3560,7 @@
       "BT Road",
       "Dunlop",
       "Sodpur",
-      "Titagarh.",
+      "Titagarh",
       "Barrackpore"
     ],
     "stopDetails": [
@@ -3648,7 +3613,7 @@
         "isEstimated": true
       },
       {
-        "name": "Titagarh.",
+        "name": "Titagarh",
         "lat": 22.5836,
         "lng": 88.345,
         "isEstimated": true
@@ -3730,7 +3695,7 @@
       "Airport Gate No. 1",
       "Belghoria Exp. Way",
       "Dakshineswar",
-      "Ballyhalt.",
+      "Ballyhalt",
       "Rajchandrapur"
     ],
     "stopDetails": [
@@ -3813,7 +3778,7 @@
         "isEstimated": true
       },
       {
-        "name": "Ballyhalt.",
+        "name": "Ballyhalt",
         "lat": 22.5846,
         "lng": 88.3478,
         "isEstimated": true
@@ -3907,8 +3872,8 @@
       "GARIAHAT",
       "HAZRA",
       "EXIDE",
-      "PARK STREET",
-      "ESPL.",
+      "Park Street",
+      "ESPL",
       "Howrah"
     ],
     "stopDetails": [
@@ -3943,13 +3908,13 @@
         "isEstimated": false
       },
       {
-        "name": "PARK STREET",
+        "name": "Park Street",
         "lat": 22.551,
         "lng": 88.3524,
         "isEstimated": false
       },
       {
-        "name": "ESPL.",
+        "name": "ESPL",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
@@ -4024,7 +3989,7 @@
       "Park Street",
       "Esplanade",
       "BBD Bag",
-      "Howrah Bridge East.",
+      "Howrah Bridge East",
       "Howrah Station"
     ],
     "stopDetails": [
@@ -4113,7 +4078,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Bridge East.",
+        "name": "Howrah Bridge East",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -4211,7 +4176,7 @@
       "Kankurgachi",
       "Manicktala",
       "Girish Park/C.R. Avn. Xing./M.G.Road Xing",
-      "Barrabazar.",
+      "Barrabazar",
       "Howrah Station"
     ],
     "stopDetails": [
@@ -4246,7 +4211,7 @@
         "isEstimated": false
       },
       {
-        "name": "Barrabazar.",
+        "name": "Barrabazar",
         "lat": 22.589,
         "lng": 88.3525,
         "isEstimated": true
@@ -4304,13 +4269,13 @@
     "rawStoppages": "Kadapara/Beliaghata Xing.-Chingrihata-SDF-College More-New Town Bus Terminus-Narkel Bagan-Unitech.",
     "stops": [
       "Ultadanga",
-      "Kadapara/Beliaghata Xing.",
-      "Chingrihata",
+      "Kadapara/Beliaghata Xing",
+      "Chingrighata",
       "SDF",
       "College More",
       "New Town Bus Terminus",
       "Narkel Bagan",
-      "Unitech.",
+      "Unitech",
       "Sapoorji"
     ],
     "stopDetails": [
@@ -4321,13 +4286,13 @@
         "isEstimated": false
       },
       {
-        "name": "Kadapara/Beliaghata Xing.",
+        "name": "Kadapara/Beliaghata Xing",
         "lat": 22.5928,
         "lng": 88.4037,
         "isEstimated": true
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -4357,7 +4322,7 @@
         "isEstimated": true
       },
       {
-        "name": "Unitech.",
+        "name": "Unitech",
         "lat": 22.582,
         "lng": 88.476,
         "isEstimated": false
@@ -4534,13 +4499,13 @@
       "Patuli",
       "Rubi Hospital",
       "Science City",
-      "Chingrihata",
+      "Chingrighata",
       "HUDCO",
       "V.I.P.Road",
       "Airport",
       "Doltala",
       "Madhyamgram Chowrasta Xing",
-      "Hridaypur.",
+      "Hridaypur",
       "Barasat"
     ],
     "stopDetails": [
@@ -4569,7 +4534,7 @@
         "isEstimated": false
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -4605,7 +4570,7 @@
         "isEstimated": false
       },
       {
-        "name": "Hridaypur.",
+        "name": "Hridaypur",
         "lat": 22.7044,
         "lng": 88.4709,
         "isEstimated": true
@@ -4702,8 +4667,8 @@
       "C.C",
       "CHINAR PARK",
       "AIRPORT GATE NO.1",
-      "AIRPORT GATE NO.",
-      "3.",
+      "AIRPORT GATE NO",
+      "3",
       "Air Port"
     ],
     "stopDetails": [
@@ -4828,13 +4793,13 @@
         "isEstimated": false
       },
       {
-        "name": "AIRPORT GATE NO.",
+        "name": "AIRPORT GATE NO",
         "lat": 22.6547,
         "lng": 88.4467,
         "isEstimated": false
       },
       {
-        "name": "3.",
+        "name": "3",
         "lat": 22.582,
         "lng": 88.3436,
         "isEstimated": true
@@ -4964,7 +4929,7 @@
       "Jatragachi",
       "New Town Central Stand",
       "College More",
-      "Wipro.",
+      "Wipro",
       "Karunamoyee"
     ],
     "stopDetails": [
@@ -5023,7 +4988,7 @@
         "isEstimated": false
       },
       {
-        "name": "Wipro.",
+        "name": "Wipro",
         "lat": 22.5903,
         "lng": 88.4183,
         "isEstimated": true
@@ -5097,22 +5062,22 @@
     "rawStoppages": "HOWRAH STN.-HOWRAH BRIDGE EAST-BBD BAG-ESPLANADE EAST-LALBAZAR-COLUTALA XING-M.G.RD.-GIRISH PARK-MANICKTALA- KANKURGACHI- ULTADANGA, LAKETOWN-BAGUIHATI-KAIKHALI-AIRPORT GATE NO.-1.",
     "stops": [
       "Howrah",
-      "HOWRAH STN.",
+      "HOWRAH STN",
       "HOWRAH BRIDGE EAST",
-      "BBD BAG",
+      "BBD Bag",
       "ESPLANADE EAST",
       "LALBAZAR",
       "COLUTALA XING",
-      "M.G.RD.",
+      "M.G.RD",
       "GIRISH PARK",
       "MANICKTALA",
       "KANKURGACHI",
       "ULTADANGA",
       "LAKETOWN",
-      "BAGUIHATI",
+      "Baguiati",
       "KAIKHALI",
-      "AIRPORT GATE NO.",
-      "1.",
+      "AIRPORT GATE NO",
+      "1",
       "Air Port"
     ],
     "stopDetails": [
@@ -5123,7 +5088,7 @@
         "isEstimated": false
       },
       {
-        "name": "HOWRAH STN.",
+        "name": "HOWRAH STN",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -5135,7 +5100,7 @@
         "isEstimated": false
       },
       {
-        "name": "BBD BAG",
+        "name": "BBD Bag",
         "lat": 22.571,
         "lng": 88.348,
         "isEstimated": false
@@ -5159,7 +5124,7 @@
         "isEstimated": true
       },
       {
-        "name": "M.G.RD.",
+        "name": "M.G.RD",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": true
@@ -5195,7 +5160,7 @@
         "isEstimated": true
       },
       {
-        "name": "BAGUIHATI",
+        "name": "Baguiati",
         "lat": 22.621,
         "lng": 88.428,
         "isEstimated": false
@@ -5207,13 +5172,13 @@
         "isEstimated": false
       },
       {
-        "name": "AIRPORT GATE NO.",
+        "name": "AIRPORT GATE NO",
         "lat": 22.6547,
         "lng": 88.4467,
         "isEstimated": false
       },
       {
-        "name": "1.",
+        "name": "1",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": true
@@ -5317,13 +5282,13 @@
       "Airport Gate No. 1",
       "Nager Bazar",
       "Jessor Road",
-      "Laketown Xing.",
+      "Laketown Xing",
       "Patipukur",
       "Shyambazar",
       "Girish Park",
       "M.G. Road",
       "Burrabazar",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah Maidan"
     ],
     "stopDetails": [
@@ -5346,7 +5311,7 @@
         "isEstimated": true
       },
       {
-        "name": "Laketown Xing.",
+        "name": "Laketown Xing",
         "lat": 22.6338,
         "lng": 88.4155,
         "isEstimated": true
@@ -5382,7 +5347,7 @@
         "isEstimated": true
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -5463,7 +5428,7 @@
       "RUBY",
       "EM BYEPASS",
       "SC CITY",
-      "CHINGRIHATA",
+      "Chingrighata",
       "NICCO PK",
       "SWASTHA BHAVAN",
       "COLLEGE MORE",
@@ -5474,7 +5439,7 @@
       "C.C.2",
       "KAIKHALI",
       "AIRPORT GATE NO.1",
-      "AIRPORT PORT GATE NO.3.",
+      "AIRPORT PORT GATE NO.3",
       "Air Port"
     ],
     "stopDetails": [
@@ -5527,7 +5492,7 @@
         "isEstimated": true
       },
       {
-        "name": "CHINGRIHATA",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -5593,7 +5558,7 @@
         "isEstimated": false
       },
       {
-        "name": "AIRPORT PORT GATE NO.3.",
+        "name": "AIRPORT PORT GATE NO.3",
         "lat": 22.6547,
         "lng": 88.4467,
         "isEstimated": false
@@ -5712,12 +5677,12 @@
       "Gariahat",
       "Ruby",
       "Science City",
-      "Chingrihata",
+      "Chingrighata",
       "Swasthya Bhawan",
       "SDF",
       "New Town",
       "Narkel Bagan",
-      "Unitech.",
+      "Unitech",
       "Sapoorji"
     ],
     "stopDetails": [
@@ -5758,7 +5723,7 @@
         "isEstimated": false
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -5788,7 +5753,7 @@
         "isEstimated": true
       },
       {
-        "name": "Unitech.",
+        "name": "Unitech",
         "lat": 22.582,
         "lng": 88.476,
         "isEstimated": false
@@ -5873,7 +5838,7 @@
       "Patuli",
       "E.M.Bye Pass",
       "Sc. City",
-      "Chingrihata",
+      "Chingrighata",
       "HUDCO",
       "VIP Road",
       "Kaikhali",
@@ -5881,7 +5846,7 @@
       "Durganagar",
       "Belghoria Exp. Way",
       "Dakshineswar",
-      "Ballyhalt.",
+      "Ballyhalt",
       "Rajchandra- pur"
     ],
     "stopDetails": [
@@ -5910,7 +5875,7 @@
         "isEstimated": true
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -5958,7 +5923,7 @@
         "isEstimated": true
       },
       {
-        "name": "Ballyhalt.",
+        "name": "Ballyhalt",
         "lat": 22.5799,
         "lng": 88.3443,
         "isEstimated": true
@@ -6051,7 +6016,7 @@
       "Taratala Xing",
       "Khidirpore",
       "Carzon Park",
-      "BBD Bag.",
+      "BBD Bag",
       "Howrah"
     ],
     "stopDetails": [
@@ -6104,7 +6069,7 @@
         "isEstimated": true
       },
       {
-        "name": "BBD Bag.",
+        "name": "BBD Bag",
         "lat": 22.571,
         "lng": 88.348,
         "isEstimated": false
@@ -8103,7 +8068,7 @@
       "Amtala",
       "Bishnupur",
       "Khariberia",
-      "Bhasha 14no.",
+      "Bhasha 14no",
       "Pailan",
       "Joka Bridge",
       "Thakurpukur",
@@ -8139,7 +8104,7 @@
         "isEstimated": true
       },
       {
-        "name": "Bhasha 14no.",
+        "name": "Bhasha 14no",
         "lat": 22.5748,
         "lng": 88.3601,
         "isEstimated": true
@@ -8331,7 +8296,7 @@
       "Kankurgachi",
       "Maniktala",
       "Rajabazar",
-      "Sealdha",
+      "Sealdah",
       "Bank of India",
       "Bowbazar",
       "Central Avenue",
@@ -8419,7 +8384,7 @@
         "isEstimated": true
       },
       {
-        "name": "Sealdha",
+        "name": "Sealdah",
         "lat": 22.567,
         "lng": 88.3713,
         "isEstimated": false
@@ -9018,7 +8983,7 @@
     "stops": [
       "Barasat/ Ecospace",
       "Madhyamgram",
-      "Airport 1 No.",
+      "Airport 1 No",
       "Chinar Park",
       "Eco Park",
       "Aliah",
@@ -9052,7 +9017,7 @@
         "isEstimated": false
       },
       {
-        "name": "Airport 1 No.",
+        "name": "Airport 1 No",
         "lat": 22.6547,
         "lng": 88.4467,
         "isEstimated": false
@@ -9618,7 +9583,7 @@
   {
     "id": "wbtc-e-1",
     "routeNo": "E-1",
-    "origin": "Jadavpore",
+    "origin": "Jadavpur",
     "destination": "Howrah",
     "isAC": false,
     "fareMin": 10,
@@ -9626,7 +9591,6 @@
     "frequencyMin": "8-12 min",
     "rawStoppages": "Jadavpur-Dhakuria-Golpark-Lake Kali Bari-, RB Avenue, Hazra-Elgin- Rabindra Sadan-Park St.-  Esplanade-B.B.D.Bag- Howrah.",
     "stops": [
-      "Jadavpore",
       "Jadavpur",
       "Dhakuria",
       "Golpark",
@@ -9635,19 +9599,12 @@
       "Hazra",
       "Elgin",
       "Rabindra Sadan",
-      "Park St.",
+      "Park St",
       "Esplanade",
-      "B.B.D.Bag",
-      "Howrah.",
+      "BBD Bag",
       "Howrah"
     ],
     "stopDetails": [
-      {
-        "name": "Jadavpore",
-        "lat": 22.4988,
-        "lng": 88.3716,
-        "isEstimated": false
-      },
       {
         "name": "Jadavpur",
         "lat": 22.4988,
@@ -9697,7 +9654,7 @@
         "isEstimated": false
       },
       {
-        "name": "Park St.",
+        "name": "Park St",
         "lat": 22.551,
         "lng": 88.3524,
         "isEstimated": false
@@ -9709,16 +9666,10 @@
         "isEstimated": false
       },
       {
-        "name": "B.B.D.Bag",
+        "name": "BBD Bag",
         "lat": 22.5717,
         "lng": 88.3471,
         "isEstimated": true
-      },
-      {
-        "name": "Howrah.",
-        "lat": 22.585,
-        "lng": 88.3426,
-        "isEstimated": false
       },
       {
         "name": "Howrah",
@@ -9804,11 +9755,11 @@
       "Taratala Xing",
       "Mominpur",
       "Khiderpur",
-      "Casurina Ave.",
+      "Casurina Ave",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -9837,7 +9788,7 @@
         "isEstimated": true
       },
       {
-        "name": "Casurina Ave.",
+        "name": "Casurina Ave",
         "lat": 22.5389,
         "lng": 88.3228,
         "isEstimated": true
@@ -9861,7 +9812,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -9936,7 +9887,7 @@
       "Lalkuthi",
       "BKP/Chiriamore",
       "Talpukur",
-      "Titagarh P.S.",
+      "Titagarh P.S",
       "Khardha",
       "Sukchar Manument",
       "Panihati",
@@ -9945,12 +9896,12 @@
       "Dunlop",
       "SinthiMore",
       "Shyambazar",
-      "Gray St.",
-      "Vivekananda Rd.",
-      "MG Rd.",
+      "Gray St",
+      "Vivekananda Rd",
+      "MG Rd",
       "Satya Narayan Park",
       "Howrah Bridge East",
-      "Howrah Stn..",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -9991,7 +9942,7 @@
         "isEstimated": true
       },
       {
-        "name": "Titagarh P.S.",
+        "name": "Titagarh P.S",
         "lat": 22.5761,
         "lng": 88.3578,
         "isEstimated": true
@@ -10045,19 +9996,19 @@
         "isEstimated": false
       },
       {
-        "name": "Gray St.",
+        "name": "Gray St",
         "lat": 22.5815,
         "lng": 88.3487,
         "isEstimated": true
       },
       {
-        "name": "Vivekananda Rd.",
+        "name": "Vivekananda Rd",
         "lat": 22.582,
         "lng": 88.3477,
         "isEstimated": true
       },
       {
-        "name": "MG Rd.",
+        "name": "MG Rd",
         "lat": 22.5826,
         "lng": 88.3467,
         "isEstimated": true
@@ -10075,7 +10026,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn..",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -10202,7 +10153,7 @@
       "Madhyamgram",
       "B.T. College",
       "Mickel Nagar",
-      "Airport 1 no.",
+      "Airport 1 no",
       "Baguiati",
       "Kestopur",
       "Laketown",
@@ -10279,7 +10230,7 @@
         "isEstimated": true
       },
       {
-        "name": "Airport 1 no.",
+        "name": "Airport 1 no",
         "lat": 22.6547,
         "lng": 88.4467,
         "isEstimated": false
@@ -12090,7 +12041,7 @@
       "Eco Park",
       "Aliah University",
       "Eco Space",
-      "Adibasi Bhavan.",
+      "Adibasi Bhavan",
       "Sapoorji"
     ],
     "stopDetails": [
@@ -12161,7 +12112,7 @@
         "isEstimated": true
       },
       {
-        "name": "Adibasi Bhavan.",
+        "name": "Adibasi Bhavan",
         "lat": 22.575,
         "lng": 88.5058,
         "isEstimated": true
@@ -12247,19 +12198,19 @@
       "Betore More",
       "Mandirtala",
       "Toll Plaza",
-      "P.T.S.",
+      "P.T.S",
       "Rabindra Sadan",
       "Beckbagan",
       "Topsia Road Xing",
       "Sc. City &ndash",
-      "Chingrihata",
+      "Chingrighata",
       "Nicco Park",
       "Swastha Bhawan",
       "College More",
       "Technopolish",
       "New Town",
       "Narkelbagan",
-      "Unitech.",
+      "Unitech",
       "Eco Space"
     ],
     "stopDetails": [
@@ -12294,7 +12245,7 @@
         "isEstimated": true
       },
       {
-        "name": "P.T.S.",
+        "name": "P.T.S",
         "lat": 22.576,
         "lng": 88.358,
         "isEstimated": true
@@ -12324,7 +12275,7 @@
         "isEstimated": true
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -12366,7 +12317,7 @@
         "isEstimated": true
       },
       {
-        "name": "Unitech.",
+        "name": "Unitech",
         "lat": 22.582,
         "lng": 88.476,
         "isEstimated": false
@@ -12474,14 +12425,14 @@
       "Shibrampur",
       "Bakultala",
       "Behala Chowrastha",
-      "Raja Rammohan Roy Rd.",
+      "Raja Rammohan Roy Rd",
       "Karunamoyee",
       "Tollygunge Metro",
       "Rashbehari Xing",
       "Exide",
       "Park Street",
       "Esplanade",
-      "Mission Row Xing/ BBD Bag.",
+      "Mission Row Xing/ BBD Bag",
       "Howrah Station"
     ],
     "stopDetails": [
@@ -12504,7 +12455,7 @@
         "isEstimated": false
       },
       {
-        "name": "Raja Rammohan Roy Rd.",
+        "name": "Raja Rammohan Roy Rd",
         "lat": 22.576,
         "lng": 88.3581,
         "isEstimated": true
@@ -12546,7 +12497,7 @@
         "isEstimated": false
       },
       {
-        "name": "Mission Row Xing/ BBD Bag.",
+        "name": "Mission Row Xing/ BBD Bag",
         "lat": 22.571,
         "lng": 88.348,
         "isEstimated": false
@@ -12631,11 +12582,11 @@
       "Taratala Xing",
       "Mominpur",
       "Kidderpore",
-      "Casurina Ave.",
+      "Casurina Ave",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -12688,7 +12639,7 @@
         "isEstimated": true
       },
       {
-        "name": "Casurina Ave.",
+        "name": "Casurina Ave",
         "lat": 22.5802,
         "lng": 88.3508,
         "isEstimated": true
@@ -12712,7 +12663,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -12816,7 +12767,6 @@
       "Rashmoni Bazar",
       "Beliaghata /CITRd. Xing",
       "Phool Bagan",
-      "Kankurgachi.",
       "Kankurgachi"
     ],
     "stopDetails": [
@@ -12935,15 +12885,9 @@
         "isEstimated": true
       },
       {
-        "name": "Kankurgachi.",
+        "name": "Kankurgachi",
         "lat": 22.5844,
         "lng": 88.3437,
-        "isEstimated": true
-      },
-      {
-        "name": "Kankurgachi",
-        "lat": 22.585,
-        "lng": 88.3426,
         "isEstimated": true
       }
     ],
@@ -13055,11 +12999,11 @@
       "Taratala Xing",
       "Mominpore",
       "Khidirpore",
-      "Casurina Ave.",
+      "Casurina Ave",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -13106,7 +13050,7 @@
         "isEstimated": false
       },
       {
-        "name": "Casurina Ave.",
+        "name": "Casurina Ave",
         "lat": 22.5798,
         "lng": 88.3515,
         "isEstimated": true
@@ -13130,7 +13074,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -13217,11 +13161,11 @@
       "Panchanantala",
       "Muchipara Xing",
       "Karunamoyee",
-      "Tollygunge Metro Stn.",
-      "Rashbehari Avn.",
+      "Tollygunge Metro Stn",
+      "Rashbehari Avn",
       "Park Street",
       "Esplanade",
-      "Moulali.",
+      "Moulali",
       "Sealdah (Rajabazar T.D. )"
     ],
     "stopDetails": [
@@ -13262,13 +13206,13 @@
         "isEstimated": false
       },
       {
-        "name": "Tollygunge Metro Stn.",
+        "name": "Tollygunge Metro Stn",
         "lat": 22.4965,
         "lng": 88.3458,
         "isEstimated": false
       },
       {
-        "name": "Rashbehari Avn.",
+        "name": "Rashbehari Avn",
         "lat": 22.5346,
         "lng": 88.3414,
         "isEstimated": true
@@ -13286,7 +13230,7 @@
         "isEstimated": false
       },
       {
-        "name": "Moulali.",
+        "name": "Moulali",
         "lat": 22.558,
         "lng": 88.365,
         "isEstimated": false
@@ -13375,7 +13319,6 @@
       "Chingrihata&mdash",
       "SDF",
       "College More",
-      "New Town.",
       "New Town"
     ],
     "stopDetails": [
@@ -13449,12 +13392,6 @@
         "name": "College More",
         "lat": 22.576,
         "lng": 88.434,
-        "isEstimated": false
-      },
-      {
-        "name": "New Town.",
-        "lat": 22.585,
-        "lng": 88.48,
         "isEstimated": false
       },
       {
@@ -13544,7 +13481,7 @@
       "Sealdah",
       "M.G. Road",
       "College Street Xing",
-      "Burrabazar.",
+      "Burrabazar",
       "Howrah Station"
     ],
     "stopDetails": [
@@ -13591,7 +13528,7 @@
         "isEstimated": true
       },
       {
-        "name": "Burrabazar.",
+        "name": "Burrabazar",
         "lat": 22.5834,
         "lng": 88.3453,
         "isEstimated": true
@@ -13657,12 +13594,12 @@
     "rawStoppages": "Howrah  Station-Bura Bazar-Chitpur Crossing-M.G. Road Xing-College Street-Sealdah.",
     "stops": [
       "Howrah Maidan",
-      "Howrah  Station",
+      "Howrah Station",
       "Bura Bazar",
       "Chitpur Crossing",
       "M.G. Road Xing",
       "College Street",
-      "Sealdah.",
+      "Sealdah",
       "Rajabazar Tram Depot"
     ],
     "stopDetails": [
@@ -13673,7 +13610,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah  Station",
+        "name": "Howrah Station",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -13703,7 +13640,7 @@
         "isEstimated": true
       },
       {
-        "name": "Sealdah.",
+        "name": "Sealdah",
         "lat": 22.567,
         "lng": 88.3713,
         "isEstimated": false
@@ -13765,16 +13702,16 @@
     "rawStoppages": "Kundghat-Chandi Ghosh Rd.-Tollygunge Tram Depot-Tollygunge Phari-Rashbehari Ave.-Hazra-Elgin-Espl.-B.B.D. Bag.-Howrah Bridge East-Howrah Bridge.",
     "stops": [
       "Kundghat",
-      "Chandi Ghosh Rd.",
+      "Chandi Ghosh Rd",
       "Tollygunge Tram Depot",
       "Tollygunge Phari",
-      "Rashbehari Ave.",
+      "Rashbehari Ave",
       "Hazra",
       "Elgin",
-      "Espl.",
-      "B.B.D. Bag.",
+      "Espl",
+      "B.B.D. Bag",
       "Howrah Bridge East",
-      "Howrah Bridge.",
+      "Howrah Bridge",
       "Howrah"
     ],
     "stopDetails": [
@@ -13785,7 +13722,7 @@
         "isEstimated": true
       },
       {
-        "name": "Chandi Ghosh Rd.",
+        "name": "Chandi Ghosh Rd",
         "lat": 22.5737,
         "lng": 88.362,
         "isEstimated": true
@@ -13803,7 +13740,7 @@
         "isEstimated": false
       },
       {
-        "name": "Rashbehari Ave.",
+        "name": "Rashbehari Ave",
         "lat": 22.5771,
         "lng": 88.3562,
         "isEstimated": true
@@ -13821,13 +13758,13 @@
         "isEstimated": false
       },
       {
-        "name": "Espl.",
+        "name": "Espl",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
       },
       {
-        "name": "B.B.D. Bag.",
+        "name": "B.B.D. Bag",
         "lat": 22.5816,
         "lng": 88.3484,
         "isEstimated": true
@@ -13839,7 +13776,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Bridge.",
+        "name": "Howrah Bridge",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -13929,8 +13866,8 @@
       "Water Gate",
       "Espl",
       "BBD Bag",
-      "B.B.Ganguly St.",
-      "Sealdh.",
+      "B.B.Ganguly St",
+      "Sealdh",
       "Sealdah"
     ],
     "stopDetails": [
@@ -14013,13 +13950,13 @@
         "isEstimated": false
       },
       {
-        "name": "B.B.Ganguly St.",
+        "name": "B.B.Ganguly St",
         "lat": 22.5527,
         "lng": 88.3622,
         "isEstimated": true
       },
       {
-        "name": "Sealdh.",
+        "name": "Sealdh",
         "lat": 22.567,
         "lng": 88.3713,
         "isEstimated": false
@@ -14115,13 +14052,12 @@
       "Behala",
       "Taratala More",
       "Mominpur",
-      "Khidirpur",
+      "Khidderpur",
       "Water Gate",
       "Esplanade",
       "BBD.BAGB.B.Ganguli St.Sealdah",
       "Rajabazar",
       "Phoolbagn",
-      "Kankurgachi.",
       "Kankurgachi"
     ],
     "stopDetails": [
@@ -14144,7 +14080,7 @@
         "isEstimated": false
       },
       {
-        "name": "Khidirpur",
+        "name": "Khidderpur",
         "lat": 22.535,
         "lng": 88.326,
         "isEstimated": false
@@ -14180,15 +14116,9 @@
         "isEstimated": true
       },
       {
-        "name": "Kankurgachi.",
+        "name": "Kankurgachi",
         "lat": 22.5763,
         "lng": 88.3398,
-        "isEstimated": true
-      },
-      {
-        "name": "Kankurgachi",
-        "lat": 22.585,
-        "lng": 88.3426,
         "isEstimated": true
       }
     ],
@@ -14277,7 +14207,7 @@
       "Home Town",
       "Narkel Bagan",
       "Ecispace",
-      "Aliah Univercity.",
+      "Aliah Univercity",
       "Eco Space"
     ],
     "stopDetails": [
@@ -14426,7 +14356,7 @@
         "isEstimated": true
       },
       {
-        "name": "Aliah Univercity.",
+        "name": "Aliah Univercity",
         "lat": 22.5793,
         "lng": 88.341,
         "isEstimated": true
@@ -14569,7 +14499,7 @@
       "Sc. City",
       "Chingri Ghata",
       "HUDCO",
-      "PNB/Quality.",
+      "PNB/Quality",
       "Karunamoyee"
     ],
     "stopDetails": [
@@ -14634,7 +14564,7 @@
         "isEstimated": false
       },
       {
-        "name": "PNB/Quality.",
+        "name": "PNB/Quality",
         "lat": 22.5854,
         "lng": 88.4134,
         "isEstimated": true
@@ -14723,7 +14653,7 @@
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn..",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -14800,7 +14730,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn..",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -14877,7 +14807,7 @@
   {
     "id": "wbtc-s-4d",
     "routeNo": "S-4D",
-    "origin": "Parnashri",
+    "origin": "Parnasree",
     "destination": "Eco Space",
     "isAC": false,
     "fareMin": 10,
@@ -14885,34 +14815,27 @@
     "frequencyMin": "8-12 min",
     "rawStoppages": "Parnasree-Taratala Xing-New Alipore-P.A.Sh Rd-Lords Beckary-,Jadavpur  PS-Sapuipara-Kalikapur-Ruby Hospital-E.M.Byepass-Sc.City-Chingrihata-Nicco Park-SDF-Technopolis-New Town Bus Stand--Home Town-Narkel Bagan.",
     "stops": [
-      "Parnashri",
       "Parnasree",
       "Taratala Xing",
       "New Alipore",
       "P.A.Sh Rd",
       "Lords Beckary",
-      "Jadavpur  PS",
+      "Jadavpur PS",
       "Sapuipara",
       "Kalikapur",
       "Ruby Hospital",
       "E.M.Byepass",
       "Sc.City",
-      "Chingrihata",
+      "Chingrighata",
       "Nicco Park",
       "SDF",
       "Technopolis",
       "New Town Bus Stand",
       "Home Town",
-      "Narkel Bagan.",
+      "Narkel Bagan",
       "Eco Space"
     ],
     "stopDetails": [
-      {
-        "name": "Parnashri",
-        "lat": 22.502,
-        "lng": 88.307,
-        "isEstimated": false
-      },
       {
         "name": "Parnasree",
         "lat": 22.502,
@@ -14944,7 +14867,7 @@
         "isEstimated": true
       },
       {
-        "name": "Jadavpur  PS",
+        "name": "Jadavpur PS",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -14980,7 +14903,7 @@
         "isEstimated": true
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -15016,7 +14939,7 @@
         "isEstimated": true
       },
       {
-        "name": "Narkel Bagan.",
+        "name": "Narkel Bagan",
         "lat": 22.5806,
         "lng": 88.3407,
         "isEstimated": true
@@ -15135,12 +15058,12 @@
       "D.Park",
       "R.B.Ave",
       "Hazra",
-      "Elgin Rd.",
+      "Elgin Rd",
       "Park Street",
       "Espl",
-      "BBD.BAG.",
+      "BBD.BAG",
       "Burra Bazar",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -15205,7 +15128,7 @@
         "isEstimated": false
       },
       {
-        "name": "Elgin Rd.",
+        "name": "Elgin Rd",
         "lat": 22.5395,
         "lng": 88.352,
         "isEstimated": false
@@ -15223,7 +15146,7 @@
         "isEstimated": false
       },
       {
-        "name": "BBD.BAG.",
+        "name": "BBD.BAG",
         "lat": 22.571,
         "lng": 88.348,
         "isEstimated": false
@@ -15235,7 +15158,7 @@
         "isEstimated": true
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -15338,14 +15261,14 @@
       "Ranikuthi",
       "Tollygunge T.Depot",
       "Tollygunge Phari",
-      "Rashbehari Ave.",
+      "Rashbehari Ave",
       "Hazra",
       "Elgin",
-      "Park St.",
+      "Park St",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -15386,7 +15309,7 @@
         "isEstimated": false
       },
       {
-        "name": "Rashbehari Ave.",
+        "name": "Rashbehari Ave",
         "lat": 22.5471,
         "lng": 88.3556,
         "isEstimated": true
@@ -15404,7 +15327,7 @@
         "isEstimated": false
       },
       {
-        "name": "Park St.",
+        "name": "Park St",
         "lat": 22.551,
         "lng": 88.3524,
         "isEstimated": false
@@ -15428,7 +15351,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -15509,7 +15432,7 @@
   {
     "id": "wbtc-s-9",
     "routeNo": "S-9",
-    "origin": "Jadavpore",
+    "origin": "Jadavpur",
     "destination": "Karunamoyee",
     "isAC": false,
     "fareMin": 10,
@@ -15517,22 +15440,21 @@
     "frequencyMin": "8-12 min",
     "rawStoppages": "Jadavpore-Sukanta Setu-Santoshpur-Ruby Hospital-VIP. Nagar-Since City-Metro politon Hou. Est.- EM ByPass Connector-KBKC More-Central Park- Karunamoyee.",
     "stops": [
-      "Jadavpore",
+      "Jadavpur",
       "Sukanta Setu",
       "Santoshpur",
       "Ruby Hospital",
       "VIP. Nagar",
       "Since City",
-      "Metro politon Hou. Est.",
+      "Metro politon Hou. Est",
       "EM ByPass Connector",
       "KBKC More",
       "Central Park",
-      "Karunamoyee.",
       "Karunamoyee"
     ],
     "stopDetails": [
       {
-        "name": "Jadavpore",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -15568,7 +15490,7 @@
         "isEstimated": true
       },
       {
-        "name": "Metro politon Hou. Est.",
+        "name": "Metro politon Hou. Est",
         "lat": 22.5467,
         "lng": 88.3971,
         "isEstimated": true
@@ -15589,12 +15511,6 @@
         "name": "Central Park",
         "lat": 22.584,
         "lng": 88.414,
-        "isEstimated": false
-      },
-      {
-        "name": "Karunamoyee.",
-        "lat": 22.5867,
-        "lng": 88.4183,
         "isEstimated": false
       },
       {
@@ -15670,23 +15586,23 @@
     "rawStoppages": "Dunlop-Tobin Rd.-Sinthi More-Chiriamore-Shyambazar-Grey St.-Vivekananda Rd.-M.G.Road-Colutala St.-C.R.Ave-BBD Bag-Espl.-Park street-Hazra-Rashbehari Ave.-Deshapriya Park-Gariahat-Ballygunge Stn.",
     "stops": [
       "Dunlop",
-      "Tobin Rd.",
+      "Tobin Rd",
       "Sinthi More",
       "Chiriamore",
       "Shyambazar",
-      "Grey St.",
-      "Vivekananda Rd.",
+      "Grey St",
+      "Vivekananda Rd",
       "M.G.Road",
-      "Colutala St.",
+      "Colutala St",
       "C.R.Ave",
       "BBD Bag",
-      "Espl.",
-      "Park street",
+      "Espl",
+      "Park Street",
       "Hazra",
-      "Rashbehari Ave.",
+      "Rashbehari Ave",
       "Deshapriya Park",
       "Gariahat",
-      "Ballygunge Stn.",
+      "Ballygunge Stn",
       "Ballygunge"
     ],
     "stopDetails": [
@@ -15697,7 +15613,7 @@
         "isEstimated": true
       },
       {
-        "name": "Tobin Rd.",
+        "name": "Tobin Rd",
         "lat": 22.5733,
         "lng": 88.3627,
         "isEstimated": true
@@ -15721,13 +15637,13 @@
         "isEstimated": false
       },
       {
-        "name": "Grey St.",
+        "name": "Grey St",
         "lat": 22.576,
         "lng": 88.358,
         "isEstimated": true
       },
       {
-        "name": "Vivekananda Rd.",
+        "name": "Vivekananda Rd",
         "lat": 22.5767,
         "lng": 88.3568,
         "isEstimated": true
@@ -15739,7 +15655,7 @@
         "isEstimated": true
       },
       {
-        "name": "Colutala St.",
+        "name": "Colutala St",
         "lat": 22.5781,
         "lng": 88.3544,
         "isEstimated": true
@@ -15757,13 +15673,13 @@
         "isEstimated": false
       },
       {
-        "name": "Espl.",
+        "name": "Espl",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
       },
       {
-        "name": "Park street",
+        "name": "Park Street",
         "lat": 22.551,
         "lng": 88.3524,
         "isEstimated": false
@@ -15775,7 +15691,7 @@
         "isEstimated": false
       },
       {
-        "name": "Rashbehari Ave.",
+        "name": "Rashbehari Ave",
         "lat": 22.5822,
         "lng": 88.3473,
         "isEstimated": true
@@ -15793,7 +15709,7 @@
         "isEstimated": false
       },
       {
-        "name": "Ballygunge Stn.",
+        "name": "Ballygunge Stn",
         "lat": 22.5843,
         "lng": 88.3438,
         "isEstimated": true
@@ -16137,15 +16053,14 @@
       "Paikpara Xing",
       "Shyam Bazar",
       "Grey Street",
-      "Vivekananda Rd.",
+      "Vivekananda Rd",
       "M.G.Road",
       "Colutala Street",
       "BB Ganguly Xing",
       "Esplanade",
-      "Mayo Rd.",
+      "Mayo Rd",
       "PTS",
       "Toll Plaza",
-      "Nabanna..",
       "Nabanna"
     ],
     "stopDetails": [
@@ -16210,7 +16125,7 @@
         "isEstimated": true
       },
       {
-        "name": "Vivekananda Rd.",
+        "name": "Vivekananda Rd",
         "lat": 22.6029,
         "lng": 88.3824,
         "isEstimated": true
@@ -16240,7 +16155,7 @@
         "isEstimated": false
       },
       {
-        "name": "Mayo Rd.",
+        "name": "Mayo Rd",
         "lat": 22.5769,
         "lng": 88.3502,
         "isEstimated": true
@@ -16256,12 +16171,6 @@
         "lat": 22.5666,
         "lng": 88.3374,
         "isEstimated": true
-      },
-      {
-        "name": "Nabanna..",
-        "lat": 22.5562,
-        "lng": 88.3245,
-        "isEstimated": false
       },
       {
         "name": "Nabanna",
@@ -16368,7 +16277,7 @@
     "rawStoppages": "Ballygunge Stn.-Gariahat-Deshapriya Park-RB Avenue- Hazra-Elgin-Parkstreet- Esplanade- BBD Bag-Howrah Bridge East-Howrah Stn.",
     "stops": [
       "Ballygunge",
-      "Ballygunge Stn.",
+      "Ballygunge Stn",
       "Gariahat",
       "Deshapriya Park",
       "RB Avenue",
@@ -16378,7 +16287,7 @@
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -16389,7 +16298,7 @@
         "isEstimated": true
       },
       {
-        "name": "Ballygunge Stn.",
+        "name": "Ballygunge Stn",
         "lat": 22.5736,
         "lng": 88.3621,
         "isEstimated": true
@@ -16449,7 +16358,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -16536,19 +16445,18 @@
       "Lalkuthi",
       "BKP Chiriamore",
       "Talpukur",
-      "Titagarh P.S.",
+      "Titagarh P.S",
       "Khardha",
       "Panihati",
       "Rathtala",
       "Dunlop",
       "SinthiMore",
       "Shyambazar",
-      "Gray St.",
-      "Vivekananda Rd.",
-      "MG Rd.",
+      "Gray St",
+      "Vivekananda Rd",
+      "MG Rd",
       "Kalutala",
-      "BB Ganguly St.",
-      "Esplanade.",
+      "BB Ganguly St",
       "Esplanade"
     ],
     "stopDetails": [
@@ -16589,7 +16497,7 @@
         "isEstimated": true
       },
       {
-        "name": "Titagarh P.S.",
+        "name": "Titagarh P.S",
         "lat": 22.57,
         "lng": 88.3601,
         "isEstimated": true
@@ -16631,19 +16539,19 @@
         "isEstimated": false
       },
       {
-        "name": "Gray St.",
+        "name": "Gray St",
         "lat": 22.5671,
         "lng": 88.3556,
         "isEstimated": true
       },
       {
-        "name": "Vivekananda Rd.",
+        "name": "Vivekananda Rd",
         "lat": 22.5666,
         "lng": 88.355,
         "isEstimated": true
       },
       {
-        "name": "MG Rd.",
+        "name": "MG Rd",
         "lat": 22.5662,
         "lng": 88.3543,
         "isEstimated": true
@@ -16655,16 +16563,10 @@
         "isEstimated": true
       },
       {
-        "name": "BB Ganguly St.",
+        "name": "BB Ganguly St",
         "lat": 22.5654,
         "lng": 88.3531,
         "isEstimated": true
-      },
-      {
-        "name": "Esplanade.",
-        "lat": 22.5645,
-        "lng": 88.3518,
-        "isEstimated": false
       },
       {
         "name": "Esplanade",
@@ -16777,13 +16679,13 @@
       "Chinrighata",
       "EMBypass",
       "Ranirashmoni Bazar",
-      "Sealdha",
+      "Sealdah",
       "Moulali",
-      "S.Mullick Sq.",
+      "S.Mullick Sq",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -16830,7 +16732,7 @@
         "isEstimated": true
       },
       {
-        "name": "Sealdha",
+        "name": "Sealdah",
         "lat": 22.567,
         "lng": 88.3713,
         "isEstimated": false
@@ -16842,7 +16744,7 @@
         "isEstimated": false
       },
       {
-        "name": "S.Mullick Sq.",
+        "name": "S.Mullick Sq",
         "lat": 22.585,
         "lng": 88.3917,
         "isEstimated": true
@@ -16866,7 +16768,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -16966,7 +16868,7 @@
       "Espl",
       ".BBd Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -17037,7 +16939,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -17127,7 +17029,7 @@
       "Cannel Bridge",
       "Rashmoni Bazar",
       "Beliaghata Xing /Paribesh Bhavan",
-      "K.B.K.C.",
+      "K.B.K.C",
       "Panchayat Bhawa",
       "Tank No. 16",
       "Techno India",
@@ -17136,7 +17038,7 @@
       "Narkelbagan",
       "Eco Space",
       "Aliah University",
-      "Malanch More.",
+      "Malanch More",
       "Hiland Willow/ Picnic Park"
     ],
     "stopDetails": [
@@ -17195,7 +17097,7 @@
         "isEstimated": true
       },
       {
-        "name": "K.B.K.C.",
+        "name": "K.B.K.C",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": true
@@ -17249,7 +17151,7 @@
         "isEstimated": true
       },
       {
-        "name": "Malanch More.",
+        "name": "Malanch More",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": true
@@ -17370,7 +17272,7 @@
       "Metropolitan",
       "Bldg. More",
       "KBKC More",
-      "Central Park.",
+      "Central Park",
       "Karunamoyee"
     ],
     "stopDetails": [
@@ -17447,7 +17349,7 @@
         "isEstimated": true
       },
       {
-        "name": "Central Park.",
+        "name": "Central Park",
         "lat": 22.584,
         "lng": 88.414,
         "isEstimated": false
@@ -17546,7 +17448,7 @@
       "Espl",
       "Subodh Mullick Square",
       "Moulali",
-      "Sealdha",
+      "Sealdah",
       "Rajabazar",
       "Manicktala",
       "Kankurgachi",
@@ -17557,7 +17459,7 @@
       "Seva Hospital",
       "Baisaki",
       "Bhavan",
-      "Karunamoyee.",
+      "Karunamoyee",
       "Salt Lake"
     ],
     "stopDetails": [
@@ -17646,7 +17548,7 @@
         "isEstimated": false
       },
       {
-        "name": "Sealdha",
+        "name": "Sealdah",
         "lat": 22.567,
         "lng": 88.3713,
         "isEstimated": false
@@ -17712,7 +17614,7 @@
         "isEstimated": false
       },
       {
-        "name": "Karunamoyee.",
+        "name": "Karunamoyee",
         "lat": 22.5867,
         "lng": 88.4183,
         "isEstimated": false
@@ -17853,25 +17755,25 @@
       "Dakshineswar",
       "Alambazar",
       "Bonhooghly",
-      "Baghajatin Rd.",
+      "Baghajatin Rd",
       "Baranagar Bazar",
       "Bibir Bazar",
       "Cossipur",
       "Bag Bazar",
       "Sovabazar",
-      "M.G.Road Jn.",
-      "Colutala St.",
-      "B.B.Ganguly St.",
-      "B.B.D.Bag",
-      "Espl.",
+      "M.G.Road Jn",
+      "Colutala St",
+      "B.B.Ganguly St",
+      "BBD Bag",
+      "Espl",
       "Parkstreet",
-      "Elgin Rd.",
-      "Hazra Rd.",
+      "Elgin Rd",
+      "Hazra Rd",
       "R.B.Ave",
       "Tollygunge Phari",
       "Tollygunge Tram Depot",
       "Chandi Ghosh",
-      "Kudghat.",
+      "Kudghat",
       "Kundghat"
     ],
     "stopDetails": [
@@ -17900,7 +17802,7 @@
         "isEstimated": true
       },
       {
-        "name": "Baghajatin Rd.",
+        "name": "Baghajatin Rd",
         "lat": 22.484,
         "lng": 88.375,
         "isEstimated": false
@@ -17936,31 +17838,31 @@
         "isEstimated": true
       },
       {
-        "name": "M.G.Road Jn.",
+        "name": "M.G.Road Jn",
         "lat": 22.578,
         "lng": 88.3546,
         "isEstimated": true
       },
       {
-        "name": "Colutala St.",
+        "name": "Colutala St",
         "lat": 22.5785,
         "lng": 88.3537,
         "isEstimated": true
       },
       {
-        "name": "B.B.Ganguly St.",
+        "name": "B.B.Ganguly St",
         "lat": 22.5791,
         "lng": 88.3528,
         "isEstimated": true
       },
       {
-        "name": "B.B.D.Bag",
+        "name": "BBD Bag",
         "lat": 22.5796,
         "lng": 88.3519,
         "isEstimated": true
       },
       {
-        "name": "Espl.",
+        "name": "Espl",
         "lat": 22.5645,
         "lng": 88.3518,
         "isEstimated": false
@@ -17972,13 +17874,13 @@
         "isEstimated": true
       },
       {
-        "name": "Elgin Rd.",
+        "name": "Elgin Rd",
         "lat": 22.5395,
         "lng": 88.352,
         "isEstimated": false
       },
       {
-        "name": "Hazra Rd.",
+        "name": "Hazra Rd",
         "lat": 22.523,
         "lng": 88.345,
         "isEstimated": false
@@ -18008,7 +17910,7 @@
         "isEstimated": true
       },
       {
-        "name": "Kudghat.",
+        "name": "Kudghat",
         "lat": 22.5845,
         "lng": 88.3435,
         "isEstimated": true
@@ -18144,7 +18046,7 @@
       "Ajoynagar",
       "Pearless Hospital",
       "Patuli P.S",
-      "Garia.",
+      "Garia",
       "Baghbazar"
     ],
     "stopDetails": [
@@ -18215,7 +18117,7 @@
         "isEstimated": true
       },
       {
-        "name": "Garia.",
+        "name": "Garia",
         "lat": 22.5186,
         "lng": 88.3653,
         "isEstimated": false
@@ -18318,7 +18220,7 @@
       "SDF",
       "College More",
       "WIPRO Xing",
-      "Karunamoyee.",
+      "Karunamoyee",
       "Sakuntala Park"
     ],
     "stopDetails": [
@@ -18455,7 +18357,7 @@
         "isEstimated": true
       },
       {
-        "name": "Karunamoyee.",
+        "name": "Karunamoyee",
         "lat": 22.5867,
         "lng": 88.4183,
         "isEstimated": false
@@ -18588,7 +18490,7 @@
       "Dunlop",
       "Durganagar",
       "Sreenagar / 3 No. Gate",
-      "Airport Gate No.",
+      "Airport Gate No",
       "Chinar Park",
       "City Center",
       "Nabadiganta",
@@ -18600,7 +18502,7 @@
       "Technopolis",
       "College More / SDF",
       "Nicco Park",
-      "SLD.",
+      "SLD",
       "Karunamoyee"
     ],
     "stopDetails": [
@@ -18653,7 +18555,7 @@
         "isEstimated": true
       },
       {
-        "name": "Airport Gate No.",
+        "name": "Airport Gate No",
         "lat": 22.6547,
         "lng": 88.4467,
         "isEstimated": false
@@ -18725,7 +18627,7 @@
         "isEstimated": false
       },
       {
-        "name": "SLD.",
+        "name": "SLD",
         "lat": 22.586,
         "lng": 88.4157,
         "isEstimated": true
@@ -18853,13 +18755,13 @@
       "EM Byepass",
       "Topsia Rd. Xing",
       "Lohapoll",
-      "Middle Rd.",
+      "Middle Rd",
       "Moulali",
-      "S.N.Banarjee Rd.",
+      "S.N.Banarjee Rd",
       "Esplanade",
       "BBD Bag",
       "Burra Bazar",
-      "Howrah Stn..",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -18930,7 +18832,7 @@
         "isEstimated": true
       },
       {
-        "name": "Middle Rd.",
+        "name": "Middle Rd",
         "lat": 22.5802,
         "lng": 88.3509,
         "isEstimated": true
@@ -18942,7 +18844,7 @@
         "isEstimated": false
       },
       {
-        "name": "S.N.Banarjee Rd.",
+        "name": "S.N.Banarjee Rd",
         "lat": 22.5816,
         "lng": 88.3485,
         "isEstimated": true
@@ -18966,7 +18868,7 @@
         "isEstimated": true
       },
       {
-        "name": "Howrah Stn..",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -19081,13 +18983,12 @@
       "EM Byepass",
       "Topsia Rd. Xing",
       "Lohapoll",
-      "Middle Rd.",
+      "Middle Rd",
       "Moulali",
-      "S.N.Banarjee Rd.",
+      "S.N.Banarjee Rd",
       "Esplanade",
       "Rabindra Sadan",
       "P.T.S",
-      "Nabanna.",
       "Nabanna"
     ],
     "stopDetails": [
@@ -19152,7 +19053,7 @@
         "isEstimated": true
       },
       {
-        "name": "Middle Rd.",
+        "name": "Middle Rd",
         "lat": 22.563,
         "lng": 88.3407,
         "isEstimated": true
@@ -19164,7 +19065,7 @@
         "isEstimated": false
       },
       {
-        "name": "S.N.Banarjee Rd.",
+        "name": "S.N.Banarjee Rd",
         "lat": 22.561,
         "lng": 88.3361,
         "isEstimated": true
@@ -19186,12 +19087,6 @@
         "lat": 22.5581,
         "lng": 88.3291,
         "isEstimated": true
-      },
-      {
-        "name": "Nabanna.",
-        "lat": 22.5562,
-        "lng": 88.3245,
-        "isEstimated": false
       },
       {
         "name": "Nabanna",
@@ -19299,7 +19194,6 @@
       "New Town bus Stand",
       "Hidco Bhavan /Narkel Bagan",
       "Tata Medical Centre",
-      "Eco Space.",
       "Eco Space"
     ],
     "stopDetails": [
@@ -19364,15 +19258,9 @@
         "isEstimated": true
       },
       {
-        "name": "Eco Space.",
+        "name": "Eco Space",
         "lat": 22.5861,
         "lng": 88.3468,
-        "isEstimated": true
-      },
-      {
-        "name": "Eco Space",
-        "lat": 22.585,
-        "lng": 88.3426,
         "isEstimated": true
       }
     ],
@@ -19464,7 +19352,7 @@
       "C.A. Island",
       "PNB",
       "HUDCO",
-      "Ultadanga 15 No. Bus Stand.",
+      "Ultadanga 15 No. Bus Stand",
       "Circuitous Service"
     ],
     "stopDetails": [
@@ -19607,7 +19495,7 @@
         "isEstimated": false
       },
       {
-        "name": "Ultadanga 15 No. Bus Stand.",
+        "name": "Ultadanga 15 No. Bus Stand",
         "lat": 22.5973,
         "lng": 88.3888,
         "isEstimated": false
@@ -19728,7 +19616,7 @@
   {
     "id": "wbtc-s-31",
     "routeNo": "S-31",
-    "origin": "Jadavpore",
+    "origin": "Jadavpur",
     "destination": "Janakalyan",
     "isAC": false,
     "fareMin": 10,
@@ -19736,21 +19624,21 @@
     "frequencyMin": "8-12 min",
     "rawStoppages": "Chowrastha-James Long Sarani-Ramkrishna Ashram-Motilal Gupta Rd.-Siriti More-Karunamoyee-D.P.Sasmal Rd.-Lake Gardens-Jadavpur.",
     "stops": [
-      "Jadavpore",
+      "Jadavpur",
       "Chowrastha",
       "James Long Sarani",
       "Ramkrishna Ashram",
-      "Motilal Gupta Rd.",
+      "Motilal Gupta Rd",
       "Siriti More",
       "Karunamoyee",
-      "D.P.Sasmal Rd.",
+      "D.P.Sasmal Rd",
       "Lake Gardens",
-      "Jadavpur.",
+      "Jadavpur",
       "Janakalyan"
     ],
     "stopDetails": [
       {
-        "name": "Jadavpore",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -19774,7 +19662,7 @@
         "isEstimated": true
       },
       {
-        "name": "Motilal Gupta Rd.",
+        "name": "Motilal Gupta Rd",
         "lat": 22.5333,
         "lng": 88.36,
         "isEstimated": true
@@ -19792,7 +19680,7 @@
         "isEstimated": false
       },
       {
-        "name": "D.P.Sasmal Rd.",
+        "name": "D.P.Sasmal Rd",
         "lat": 22.5591,
         "lng": 88.3513,
         "isEstimated": true
@@ -19804,7 +19692,7 @@
         "isEstimated": true
       },
       {
-        "name": "Jadavpur.",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -19889,15 +19777,15 @@
       "Kamarhati",
       "Rathtala",
       "Dunlop Bridge",
-      "Tobin Rd.",
+      "Tobin Rd",
       "Sinthi More",
       "Chiria More",
       "Shyambazar",
-      "Grey St.",
-      "Vivekananda Rd.",
+      "Grey St",
+      "Vivekananda Rd",
       "Ranindra Sarani",
       "Howrah Bridge",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -19974,7 +19862,7 @@
         "isEstimated": true
       },
       {
-        "name": "Tobin Rd.",
+        "name": "Tobin Rd",
         "lat": 22.5797,
         "lng": 88.3517,
         "isEstimated": true
@@ -19998,13 +19886,13 @@
         "isEstimated": false
       },
       {
-        "name": "Grey St.",
+        "name": "Grey St",
         "lat": 22.582,
         "lng": 88.3477,
         "isEstimated": true
       },
       {
-        "name": "Vivekananda Rd.",
+        "name": "Vivekananda Rd",
         "lat": 22.5826,
         "lng": 88.3467,
         "isEstimated": true
@@ -20022,7 +19910,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -20147,7 +20035,6 @@
       "Liluah",
       "Salkia Chowrastha",
       "Howrah Maidan",
-      "Howrah Station.",
       "Howrah Station"
     ],
     "stopDetails": [
@@ -20195,12 +20082,6 @@
       },
       {
         "name": "Howrah Maidan",
-        "lat": 22.585,
-        "lng": 88.3426,
-        "isEstimated": false
-      },
-      {
-        "name": "Howrah Station.",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -20275,7 +20156,7 @@
       "Mohanpur",
       "Nilgunge Bazar",
       "Kazibari More",
-      "Narayanpur More.",
+      "Narayanpur More",
       "W. B. State University (Barasat)"
     ],
     "stopDetails": [
@@ -20316,7 +20197,7 @@
         "isEstimated": true
       },
       {
-        "name": "Narayanpur More.",
+        "name": "Narayanpur More",
         "lat": 22.7015,
         "lng": 88.4647,
         "isEstimated": true
@@ -20384,7 +20265,7 @@
       "Dunlop",
       "Sinthee",
       "DumDum Chiria More",
-      "DumDum Stn.",
+      "DumDum Stn",
       "Nager Bazar"
     ],
     "stopDetails": [
@@ -20431,7 +20312,7 @@
         "isEstimated": true
       },
       {
-        "name": "DumDum Stn.",
+        "name": "DumDum Stn",
         "lat": 22.5834,
         "lng": 88.3453,
         "isEstimated": true
@@ -20501,11 +20382,11 @@
       "Ruby",
       "Sc. City",
       "HUDCO",
-      "Baguihati",
+      "Baguiati",
       "Airport Gate 1",
       "Madhyamgram",
       "Champadali More",
-      "Barasat Depot / Kazipara.",
+      "Barasat Depot / Kazipara",
       "Barasat"
     ],
     "stopDetails": [
@@ -20540,7 +20421,7 @@
         "isEstimated": false
       },
       {
-        "name": "Baguihati",
+        "name": "Baguiati",
         "lat": 22.621,
         "lng": 88.428,
         "isEstimated": false
@@ -20564,7 +20445,7 @@
         "isEstimated": true
       },
       {
-        "name": "Barasat Depot / Kazipara.",
+        "name": "Barasat Depot / Kazipara",
         "lat": 22.723,
         "lng": 88.4815,
         "isEstimated": false
@@ -20630,7 +20511,7 @@
     "id": "wbtc-s-45",
     "routeNo": "S-45",
     "origin": "Sakuntala Park",
-    "destination": "Kolkata Stn.",
+    "destination": "Kolkata Stn",
     "isAC": false,
     "fareMin": 10,
     "fareMax": 25,
@@ -20652,15 +20533,15 @@
       "Jeevan Deep",
       "Parkstreet",
       "ESPLANADE",
-      "Welington Sq.",
+      "Welington Sq",
       "MOULALI",
       "SEALDAH",
       "Rajabazar",
       "Manicktala",
       "Khanna",
       "SHYAMBAZAR",
-      "R.G.KAR Hospital / Kolkata Stn..",
-      "Kolkata Stn."
+      "R.G.KAR Hospital / Kolkata Stn",
+      "Kolkata Stn"
     ],
     "stopDetails": [
       {
@@ -20754,7 +20635,7 @@
         "isEstimated": false
       },
       {
-        "name": "Welington Sq.",
+        "name": "Welington Sq",
         "lat": 22.5807,
         "lng": 88.35,
         "isEstimated": true
@@ -20796,13 +20677,13 @@
         "isEstimated": false
       },
       {
-        "name": "R.G.KAR Hospital / Kolkata Stn..",
+        "name": "R.G.KAR Hospital / Kolkata Stn",
         "lat": 22.5845,
         "lng": 88.3435,
         "isEstimated": true
       },
       {
-        "name": "Kolkata Stn.",
+        "name": "Kolkata Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": true
@@ -20923,7 +20804,7 @@
     "stops": [
       "Karunamoyee",
       "Akra Rabindranagar",
-      "Santoshpur Stn.",
+      "Santoshpur Stn",
       "Paharpur",
       "Nature's Park",
       "Taratala Depot",
@@ -20937,7 +20818,7 @@
       "Science City",
       "Paribesh Bhaban",
       "Central Park",
-      "Karunamoyee.",
+      "Karunamoyee",
       "Akra Rabindranagar"
     ],
     "stopDetails": [
@@ -20954,7 +20835,7 @@
         "isEstimated": true
       },
       {
-        "name": "Santoshpur Stn.",
+        "name": "Santoshpur Stn",
         "lat": 22.5865,
         "lng": 88.4094,
         "isEstimated": true
@@ -21038,7 +20919,7 @@
         "isEstimated": false
       },
       {
-        "name": "Karunamoyee.",
+        "name": "Karunamoyee",
         "lat": 22.5867,
         "lng": 88.4183,
         "isEstimated": false
@@ -21152,11 +21033,11 @@
       "Taratala Xing",
       "Momonpore",
       "Khidirpore",
-      "Casurina Ave.",
+      "Casurina Ave",
       "Espl",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -21239,7 +21120,7 @@
         "isEstimated": false
       },
       {
-        "name": "Casurina Ave.",
+        "name": "Casurina Ave",
         "lat": 22.5816,
         "lng": 88.3485,
         "isEstimated": true
@@ -21263,7 +21144,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -21373,11 +21254,11 @@
       "Taratala Xing",
       "Mominpur",
       "khidirpore",
-      "Casurina Ave.",
+      "Casurina Ave",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn..",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -21412,7 +21293,7 @@
         "isEstimated": false
       },
       {
-        "name": "Casurina Ave.",
+        "name": "Casurina Ave",
         "lat": 22.5412,
         "lng": 88.3286,
         "isEstimated": true
@@ -21436,7 +21317,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn..",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -21515,12 +21396,12 @@
       "Sinthi",
       "Shyambazar",
       "C.R. Avenue",
-      "Central Metro Stn.",
+      "Central Metro Stn",
       "Lalbazar",
       "Esplanade",
       "Mayo Road",
       "PTS",
-      "Tollplaza.",
+      "Tollplaza",
       "Nabanna"
     ],
     "stopDetails": [
@@ -21561,7 +21442,7 @@
         "isEstimated": true
       },
       {
-        "name": "Central Metro Stn.",
+        "name": "Central Metro Stn",
         "lat": 22.5644,
         "lng": 88.3442,
         "isEstimated": true
@@ -21591,7 +21472,7 @@
         "isEstimated": true
       },
       {
-        "name": "Tollplaza.",
+        "name": "Tollplaza",
         "lat": 22.5576,
         "lng": 88.3278,
         "isEstimated": true
@@ -21682,7 +21563,7 @@
       "Ultadanga /HUDCO",
       "PNB",
       "Bidhannagar College",
-      "City Centre 1/Bhavans.",
+      "City Centre 1/Bhavans",
       "Karunamoyee"
     ],
     "stopDetails": [
@@ -21747,7 +21628,7 @@
         "isEstimated": true
       },
       {
-        "name": "City Centre 1/Bhavans.",
+        "name": "City Centre 1/Bhavans",
         "lat": 22.5885,
         "lng": 88.408,
         "isEstimated": false
@@ -21826,23 +21707,23 @@
     "stops": [
       "Nayabad",
       "Nayabad Stand",
-      "Garia STn.",
+      "Garia STn",
       "Panchasayar",
       "Peerless Hosp",
       "Ajoynagar",
       "Sukanta Setu",
-      "Jadavpore",
+      "Jadavpur",
       "Dhakuria",
       "Gariahat",
       "D. Park",
       "RB Avenue",
       "Hazra",
-      "Elgin Rd.",
+      "Elgin Rd",
       "Pk St",
       "Esplanade",
       "BBD Bag",
       "Howrah Bridge East",
-      "Howrah Stn.",
+      "Howrah Stn",
       "Howrah"
     ],
     "stopDetails": [
@@ -21859,7 +21740,7 @@
         "isEstimated": true
       },
       {
-        "name": "Garia STn.",
+        "name": "Garia STn",
         "lat": 22.4645,
         "lng": 88.3813,
         "isEstimated": false
@@ -21889,7 +21770,7 @@
         "isEstimated": true
       },
       {
-        "name": "Jadavpore",
+        "name": "Jadavpur",
         "lat": 22.4988,
         "lng": 88.3716,
         "isEstimated": false
@@ -21925,7 +21806,7 @@
         "isEstimated": false
       },
       {
-        "name": "Elgin Rd.",
+        "name": "Elgin Rd",
         "lat": 22.5395,
         "lng": 88.352,
         "isEstimated": false
@@ -21955,7 +21836,7 @@
         "isEstimated": false
       },
       {
-        "name": "Howrah Stn.",
+        "name": "Howrah Stn",
         "lat": 22.585,
         "lng": 88.3426,
         "isEstimated": false
@@ -22071,7 +21952,7 @@
       "Nungi/Eden City",
       "Budge Budge Hospital",
       "Charial",
-      "Pujali CESC Plant.",
+      "Pujali CESC Plant",
       "Achipur"
     ],
     "stopDetails": [
@@ -22118,7 +21999,7 @@
         "isEstimated": true
       },
       {
-        "name": "Pujali CESC Plant.",
+        "name": "Pujali CESC Plant",
         "lat": 22.5754,
         "lng": 88.3388,
         "isEstimated": true
@@ -22185,14 +22066,14 @@
     "stops": [
       "Patuli",
       "Ruby",
-      "Kasba P.S.",
+      "Kasba P.S",
       "Gariahat",
       "Rashbehari Xing",
       "Chetla",
       "Mominpur",
       "Khedderpur",
       "ITC More",
-      "Ramnagar.",
+      "Ramnagar",
       "Metiabruz"
     ],
     "stopDetails": [
@@ -22209,7 +22090,7 @@
         "isEstimated": false
       },
       {
-        "name": "Kasba P.S.",
+        "name": "Kasba P.S",
         "lat": 22.5751,
         "lng": 88.3596,
         "isEstimated": true
@@ -22251,7 +22132,7 @@
         "isEstimated": true
       },
       {
-        "name": "Ramnagar.",
+        "name": "Ramnagar",
         "lat": 22.5838,
         "lng": 88.3447,
         "isEstimated": true
@@ -22317,7 +22198,7 @@
     "id": "wbtc-s-63",
     "routeNo": "S-63",
     "origin": "Metiabruz S.S. Hospital",
-    "destination": "Behala 14 No. B.T.",
+    "destination": "Behala 14 No. B.T",
     "isAC": false,
     "fareMin": 10,
     "fareMax": 25,
@@ -22331,8 +22212,8 @@
       "Jinjira Bazar",
       "Taratala State Garage",
       "Taratala Xing &ndash",
-      "Pathakpara.",
-      "Behala 14 No. B.T."
+      "Pathakpara",
+      "Behala 14 No. B.T"
     ],
     "stopDetails": [
       {
@@ -22378,13 +22259,13 @@
         "isEstimated": false
       },
       {
-        "name": "Pathakpara.",
+        "name": "Pathakpara",
         "lat": 22.5069,
         "lng": 88.3207,
         "isEstimated": true
       },
       {
-        "name": "Behala 14 No. B.T.",
+        "name": "Behala 14 No. B.T",
         "lat": 22.4975,
         "lng": 88.3145,
         "isEstimated": false
@@ -22451,11 +22332,11 @@
       "Hela Battala",
       "Hridaypur",
       "Airport Gate No. 1",
-      "Baguihati",
+      "Baguiati",
       "Ultadanga",
       "PNB",
       "Karunamoyee",
-      "College More.",
+      "College More",
       "New Town Bus Terminus"
     ],
     "stopDetails": [
@@ -22508,7 +22389,7 @@
         "isEstimated": false
       },
       {
-        "name": "Baguihati",
+        "name": "Baguiati",
         "lat": 22.621,
         "lng": 88.428,
         "isEstimated": false
@@ -22532,7 +22413,7 @@
         "isEstimated": false
       },
       {
-        "name": "College More.",
+        "name": "College More",
         "lat": 22.576,
         "lng": 88.434,
         "isEstimated": false
@@ -22624,7 +22505,7 @@
       "Bakultala",
       "Podra",
       "Champatala",
-      "Sankrail Station.",
+      "Sankrail Station",
       "Sankrail Bharat Co-Op"
     ],
     "stopDetails": [
@@ -22671,7 +22552,7 @@
         "isEstimated": true
       },
       {
-        "name": "Sankrail Station.",
+        "name": "Sankrail Station",
         "lat": 22.5828,
         "lng": 88.3462,
         "isEstimated": true
@@ -23644,7 +23525,7 @@
       "Ruby",
       "VIP Bazar",
       "Science City",
-      "Chingrihata",
+      "Chingrighata",
       "Appolo Hospital",
       "Bengal Chemical",
       "HUDCO",
@@ -23697,7 +23578,7 @@
         "isEstimated": false
       },
       {
-        "name": "Chingrihata",
+        "name": "Chingrighata",
         "lat": 22.564,
         "lng": 88.401,
         "isEstimated": false
@@ -23824,7 +23705,7 @@
     "stops": [
       "Airport",
       "Koikhali",
-      "Baguihati",
+      "Baguiati",
       "ultadanga",
       "kankurgachi",
       "Grish park",
@@ -23845,7 +23726,7 @@
         "isEstimated": true
       },
       {
-        "name": "Baguihati",
+        "name": "Baguiati",
         "lat": 22.621,
         "lng": 88.428,
         "isEstimated": false
@@ -23974,11 +23855,11 @@
     "stops": [
       "Airport",
       "Koikhali",
-      "Baguihati",
+      "Baguiati",
       "ultadanga",
       "kankurgachi",
       "Grish park",
-      "M.G. Rd.",
+      "M.G. Rd",
       "Howrah"
     ],
     "stopDetails": [
@@ -23995,7 +23876,7 @@
         "isEstimated": true
       },
       {
-        "name": "Baguihati",
+        "name": "Baguiati",
         "lat": 22.621,
         "lng": 88.428,
         "isEstimated": false
@@ -24019,7 +23900,7 @@
         "isEstimated": true
       },
       {
-        "name": "M.G. Rd.",
+        "name": "M.G. Rd",
         "lat": 22.595,
         "lng": 88.3575,
         "isEstimated": true
