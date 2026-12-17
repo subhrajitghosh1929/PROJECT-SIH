@@ -496,7 +496,13 @@ export default function TransitMateApp() {
     const stops = route.stops || [route.origin, route.destination];
     const option = {
       key: route.id,
-      tag: route.isAC ? "AC Express" : "WBTC City Bus",
+      tag: route.isAC
+        ? "AC Express"
+        : route.operator === "Private"
+        ? "Private Bus"
+        : route.operator === "Minibus"
+        ? "Minibus"
+        : "WBTC City Bus",
       mode: `Bus · Route ${route.routeNo}`,
       time: `${Math.max(15, Math.round(stops.length * 2.5))} min`,
       fare: `₹${route.fareMin || 15}`,
@@ -849,10 +855,10 @@ export default function TransitMateApp() {
                   </button>
                   <div className="flex-1 min-w-0">
                     <h1 className="text-base font-bold" style={{ color: "var(--tm-heading)" }}>
-                      WBTC City Bus Network
+                      Kolkata Bus Network
                     </h1>
                     <p className="text-xs" style={{ color: "var(--tm-muted)" }}>
-                      Live Kolkata corridors & interactive map
+                      600+ WBTC, private & minibus routes
                     </p>
                   </div>
                   <button
@@ -1955,14 +1961,14 @@ function HomeScreen({
             <div>
               <div className="flex items-center gap-2">
                 <p className="text-sm font-semibold" style={{ color: "var(--tm-heading)" }}>
-                  WBTC City Bus Network
+                  Kolkata Bus Network
                 </p>
                 <span className="text-[10px] px-1.5 py-0.5 rounded font-mono bg-emerald-500/20 text-emerald-400 font-medium">
-                  Live 132+ Routes
+                  600+ Routes
                 </span>
               </div>
               <p className="text-xs mt-0.5" style={{ color: "var(--tm-muted)" }}>
-                Explore live Kolkata bus corridors, stops & Google Maps
+                WBTC, private & minibus routes, stops & map
               </p>
             </div>
           </div>

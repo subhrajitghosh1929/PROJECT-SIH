@@ -12,6 +12,7 @@ import habitsRoutes from '../backend/routes/habits.js';
 import communityRoutes from '../backend/routes/community.js';
 import adminRoutes from '../backend/routes/admin.js';
 import walletRoutes from '../backend/routes/wallet.js';
+import tripLogsRoutes from '../backend/routes/tripLogs.js';
 
 const app = express();
 
@@ -39,6 +40,7 @@ app.use('/api/habits', habitsRoutes);
 app.use('/api/community', communityRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/wallet', walletRoutes);
+app.use('/api/trip-logs', tripLogsRoutes);
 
 // Catch-all for unmatched /api routes
 app.all('/api/*', (req, res) => {

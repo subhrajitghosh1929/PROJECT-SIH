@@ -5,7 +5,6 @@ import {
   MapPin,
   Compass,
   ArrowRight,
-  RefreshCw,
   SlidersHorizontal,
   ChevronDown,
   ChevronUp,
@@ -24,22 +23,21 @@ export default function WbtcRouteExplorer({
   const [routes, setRoutes] = useState([]);
   const [nearbyRoutes, setNearbyRoutes] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [syncing, setSyncing] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
   const [activeTab, setActiveTab] = useState('all'); // 'all' | 'nearby' | 'ac'
   const [expandedRouteId, setExpandedRouteId] = useState(null);
 
-  // Load WBTC routes from backend
+  // Load all Kolkata bus routes (WBTC + private + minibus) from backend
   const loadRoutes = async () => {
     setLoading(true);
     try {
-      const res = await api.routes.getWbtcRoutes({ limit: 150 });
+      const res = await api.routes.getWbtcRoutes({ limit: 700 });
       if (res && res.routes) {
         setRoutes(res.routes);
       }
     } catch (err) {
       console.warn('[WBTC Explorer] Failed to load routes:', err);
-      if (onToast) onToast('Failed to load WBTC routes. Using cached state.');
+      if (onToast) onToast('Failed to load bus routes. Using cached state.');
     } finally {
       setLoading(false);
     }
@@ -66,22 +64,6 @@ export default function WbtcRouteExplorer({
   useEffect(() => {
     loadRoutes();
   }, []);
-
-  // Handle on-demand sync from official portal
-  const handleSync = async () => {
-    setSyncing(true);
-    try {
-      const res = await api.routes.syncWbtc();
-      if (res && res.success) {
-        if (onToast) onToast(`Synchronized ${res.count} live routes from WBTC!`);
-        await loadRoutes();
-      }
-    } catch (err) {
-      if (onToast) onToast('Sync failed. Please check internet connection.');
-    } finally {
-      setSyncing(false);
-    }
-  };
 
   // Filter routes
   const filteredRoutes = useMemo(() => {
@@ -114,27 +96,16 @@ export default function WbtcRouteExplorer({
 
   return (
     <div className="flex flex-col gap-4">
-      {/* Header & Sync Controls */}
+      {/* Header */}
       <div className="flex items-center justify-between">
         <div>
           <h2 className="text-base font-semibold" style={{ color: 'var(--tm-heading)' }}>
-            WBTC City Bus Network
+            Kolkata Bus Network
           </h2>
           <p className="text-xs mt-0.5" style={{ color: 'var(--tm-muted)' }}>
-            Official Kolkata city bus routes & live corridor stops
+            WBTC, private & minibus routes · open data (ODbL)
           </p>
         </div>
-
-        <button
-          onClick={handleSync}
-          disabled={syncing}
-          className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium tm-card-alt tm-hover transition-all"
-          style={{ border: '1px solid var(--tm-border)', color: 'var(--tm-heading)' }}
-          title="Fetch live updates from wbtconline.in"
-        >
-          <RefreshCw size={13} className={syncing ? 'animate-spin text-[var(--tm-accent)]' : ''} />
-          <span>{syncing ? 'Syncing...' : 'Sync Live'}</span>
-        </button>
       </div>
 
       {/* Search Input */}
@@ -207,11 +178,11 @@ export default function WbtcRouteExplorer({
       <div className="flex flex-col gap-2.5 max-h-[420px] overflow-y-auto pr-0.5">
         {loading ? (
           <div className="py-8 text-center text-xs" style={{ color: 'var(--tm-muted)' }}>
-            Loading WBTC routes...
+            Loading bus routes...
           </div>
         ) : filteredRoutes.length === 0 ? (
           <div className="py-8 text-center text-xs" style={{ color: 'var(--tm-muted)' }}>
-            No matching WBTC routes found. Try a different search term.
+            No matching routes found. Try a different search term.
           </div>
         ) : (
           filteredRoutes.map((route) => {
@@ -246,6 +217,11 @@ export default function WbtcRouteExplorer({
                             AC
                           </span>
                         )}
+                        {route.operator && route.operator !== 'WBTC' && (
+                          <span className="text-[10px] px-1.5 py-0.2 rounded bg-amber-500/15 text-amber-400 font-medium">
+                            {route.operator}
+                          </span>
+                        )}
                       </div>
                       <p className="text-xs font-medium flex items-center gap-1.5 mt-0.5" style={{ color: 'var(--tm-body)' }}>
                         <span>{route.origin}</span>
@@ -274,7 +250,7 @@ export default function WbtcRouteExplorer({
                   <span>•</span>
                   <span>Freq: {route.frequencyMin}</span>
                   <span>•</span>
-                  <span>Fare: ₹{route.fareMin} - ₹{route.fareMax}</span>
+                  <span>Fare: {route.isEstimatedFare ? '~' : ''}₹{route.fareMin} - ₹{route.fareMax}</span>
                 </div>
 
                 {/* Nearest stop callout if available */}

@@ -2,8 +2,7 @@ import express from 'express';
 import { db } from '../db.js';
 import {
   getCachedWbtcRoutes,
-  findNearbyWbtcRoutes,
-  scrapeWbtcCityBusRoutes
+  findNearbyWbtcRoutes
 } from '../services/wbtcScraper.js';
 import { readTripLogs } from './tripLogs.js';
 
@@ -191,7 +190,7 @@ router.get('/wbtc', (req, res) => {
       page: parseInt(page, 10),
       limit: parseInt(limit, 10),
       routes: paginated,
-      source: 'West Bengal Transport Corporation (https://wbtconline.in/wbtc-city-bus-routes)'
+      source: 'WBTC, Kolkata Bus-O-Pedia & OpenStreetMap via calcutta-transport (ODbL 1.0)'
     });
   } catch (err) {
     res.status(500).json({ success: false, message: 'Failed to fetch WBTC routes', error: err.message });
@@ -231,7 +230,10 @@ router.get('/wbtc/:routeNo', (req, res) => {
   try {
     const routeNo = req.params.routeNo.trim().toUpperCase();
     const routes = getCachedWbtcRoutes();
-    const found = routes.find((r) => r.routeNo.toUpperCase() === routeNo || r.id === req.params.routeNo.toLowerCase());
+    // Match the unique id first: a few route numbers are shared by two different operators
+    const found =
+      routes.find((r) => r.id === req.params.routeNo.toLowerCase()) ||
+      routes.find((r) => r.routeNo.toUpperCase() === routeNo);
 
     if (!found) {
       return res.status(404).json({ success: false, message: `Route ${req.params.routeNo} not found` });
@@ -243,19 +245,13 @@ router.get('/wbtc/:routeNo', (req, res) => {
   }
 });
 
-// POST /api/routes/wbtc/sync - Trigger on-demand sync from official WBTC portal
-router.post('/wbtc/sync', async (req, res) => {
-  try {
-    const refreshed = await scrapeWbtcCityBusRoutes();
-    res.json({
-      success: true,
-      message: `Successfully synchronized ${refreshed.length} routes from WBTC portal`,
-      count: refreshed.length,
-      syncedAt: new Date().toISOString()
-    });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Sync failed', error: err.message });
-  }
+// POST /api/routes/wbtc/sync - Disabled. The WBTC scraper returns only WBTC routes with rough
+// coordinates, and saving it would overwrite the merged WBTC + private + minibus dataset.
+router.post('/wbtc/sync', (req, res) => {
+  res.status(410).json({
+    success: false,
+    message: 'Live WBTC sync is disabled. Route data comes from the bundled open dataset (see ROUTES_DATA_ATTRIBUTION.md).'
+  });
 });
 
 // GET /api/routes/:tripKey
