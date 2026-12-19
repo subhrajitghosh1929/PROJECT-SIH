@@ -1,64 +1,82 @@
-# TransitMate — Prototype
+# 🚌 TransitMate
 
-This is the full TransitMate prototype as a real, standalone web project —
-no longer tied to a chat window. It's still a **front-end demo with mock
-data**: there's no real backend, no real accounts, no real GPS or bus data
-yet. That's expected at this stage — this is for showing people the idea
-and getting feedback, not a production app.
+**Your smart daily commute companion for Kolkata.**
 
-## Fastest way to share it — zero coding required
+Built for Smart India Hackathon 2026 by a six-member team from IEM Kolkata.
 
-1. Go to **https://app.netlify.com/drop**
-2. Drag the whole `dist` folder (the one sitting next to this README) onto
-   that page.
-3. Netlify gives you a live link in about 10 seconds — something like
-   `random-name-123.netlify.app`. That link works on any phone or laptop
-   browser. Share it with anyone.
-4. Optional: make a free Netlify account first so the link doesn't expire
-   and you can update it later by dragging a new `dist` folder in.
+---
 
-That's it — no terminal, no installing anything.
+## The Problem
 
-## If you want to keep developing it (needs a developer)
+Lakhs of people in Kolkata ride buses and the metro every day, and very little about it is predictable. Commuters don't know when the next bus will arrive or how crowded it will be. They also don't hear about delays until they're already stuck in one. Bus route information is scattered, and private buses have almost no digital presence.
 
-This folder is a normal [Vite](https://vitejs.dev) + React project.
+## Our Solution
+
+TransitMate brings the whole commute into one app. You enter a destination, and TransitMate compares routes, tracks your ride and shows how crowded it is. It also warns you about disruptions and learns your habits over time.
+
+---
+
+## Features
+
+- **Smart Route Recommender:** compares routes by fastest, cheapest or least crowded
+- **Live Tracking:** shows the vehicle's position, stops away and ETA on a map
+- **Seat & Crowd Intelligence:** crowd levels for each coach and a bus seat layout
+- **Delay & Disruption Alerts:** live and predictive alerts
+- **Commute Habit Analyzer:** time, money spent and savings compared with taking a cab
+- **Commuter Community:** riders report incidents and confirm them for each other
+- **Kolkata Bus Explorer:** search WBTC, private and minibus routes, and find routes near you
+- **Wallet & Ticketing:** mock top-up, seat booking and a digital ticket
+- **Admin Console:** inject delays, set crowd levels and broadcast alerts for demos
+
+## Tech Stack
+
+React, Vite, Tailwind CSS, Node.js, Express, Socket.IO, JWT
+
+---
+
+## How to Run
+
+You need [Node.js](https://nodejs.org) installed.
+
+1. Download this repo (**Code → Download ZIP**), extract it and open the folder in VS Code.
+2. Open the terminal in VS Code (`` Ctrl + ` ``) and run:
 
 ```bash
-npm install       # install dependencies
-npm run dev       # run it locally at http://localhost:5173
-npm run build     # produces a fresh dist/ folder to re-deploy
+npm install
+cd backend && npm install && cd ..
+npm run dev:all
 ```
 
-To put it on GitHub: create a new repository, then from inside this folder:
+3. Open **http://localhost:5173** in your browser.
 
-```bash
-git init
-git add .
-git commit -m "Initial TransitMate prototype"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
+---
 
-Once it's on GitHub, you can also connect it to Vercel or Netlify for
-automatic deploys every time the code changes — a developer can set this up
-in a few minutes.
+## Current Status
 
-## What's in here
+| Part | Status |
+| :--- | :--- |
+| UI, backend and login | ✅ Done |
+| Kolkata bus routes and stops | ✅ Real open data |
+| Fares and frequencies | ⚠️ Estimated |
+| Live bus positions and crowd levels | 🧪 Simulated |
+| Payments | 🧪 Mock |
 
-- `src/App.jsx` — the entire app: Login, Home, Route Recommender, Live
-  Tracking (with the mock map), Seat & Crowd Intelligence, Alerts, Habit
-  Analyzer, Community, and Settings (including light/dark mode).
-- All data throughout is **mock/sample data** — routes, crowd levels,
-  community posts, everything. Nothing is connected to a real transit
-  system yet.
+## Roadmap
 
-## What's genuinely next (not part of this prototype)
+- [ ] Collect real stop timings by surveying bus routes in the field
+- [ ] ML model for ETA prediction
+- [ ] ML model for crowd prediction
+- [ ] Replace the JSON store with a real database
+- [ ] Real GPS data through a driver app or a transit authority partnership
+- [ ] Driver mode, auto-rickshaw routes and in-app auto booking
+- [ ] Android app
 
-- A real backend, database, and user accounts
-- Real GPS tracking (user location + live bus/metro position)
-- A real map (Google Maps, Mapbox, or Mappls)
-- Real transit data from a transit authority or crowdsourced from riders
+---
 
-These were discussed in detail during prototyping — ask your AI assistant
-to pick the conversation back up when you're ready for that stage.
+## Data Credit
+
+Bus route data comes from the calcutta-transport project and OpenStreetMap contributors, and is licensed under ODbL 1.0. Fares and frequencies are estimates.
+
+## Team
+
+Sukanya Basu (Team Lead) · Subhrajit Ghosh · _add teammates_
