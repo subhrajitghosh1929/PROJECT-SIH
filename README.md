@@ -77,6 +77,3 @@ npm run dev:all
 
 Bus route data comes from the calcutta-transport project and OpenStreetMap contributors, and is licensed under ODbL 1.0. Fares and frequencies are estimates.
 
-## Team
-
-Sukanya Basu (Team Lead) · Subhrajit Ghosh · _add teammates_
