@@ -20,41 +20,39 @@ import {
 import { calculateRouteDistanceKm, calculateFare } from '../utils/geoUtils.js';
 import { api } from '../services/api.js';
 
+const ZONES = [
+  { id: 'Front', subLabel: 'Near the driver', total: 10 },
+  { id: 'Middle', subLabel: 'Center of the bus', total: 12 },
+  { id: 'Back', subLabel: 'Rear door', total: 10 },
+];
+
+const CROWD_STYLE = {
+  Low: { color: 'var(--tm-teal)', bg: 'var(--tm-teal-soft)' },
+  Medium: { color: 'var(--tm-amber)', bg: 'var(--tm-amber-soft)' },
+  High: { color: 'var(--tm-danger)', bg: 'var(--tm-danger-soft)' },
+};
+
+function crowdLevel(free, total) {
+  const ratio = free / total;
+  if (ratio >= 0.5) return 'Low';
+  if (ratio >= 0.2) return 'Medium';
+  return 'High';
+}
+
 /**
- * Generate a deterministic bus seat map for any route
- * 32 seats: 8 rows of 4 (A [Window], B [Aisle] | Aisle | C [Aisle], D [Window])
+ * Simple Front / Middle / Back seat availability for any route (mock, deterministic per route)
  */
-function generateSeatLayout(routeKey = 'default') {
-  // Use routeKey characters to seed pseudo-random occupied seats
+function generateZones(routeKey = 'default') {
   let seed = 0;
   for (let i = 0; i < routeKey.length; i++) {
     seed = (seed * 31 + routeKey.charCodeAt(i)) % 10007;
   }
-
-  const rows = 8;
-  const cols = ['A', 'B', 'C', 'D'];
-  const seats = [];
-
-  for (let r = 1; r <= rows; r++) {
-    for (const c of cols) {
-      const seatNo = `${r}${c}`;
-      const isWindow = c === 'A' || c === 'D';
-      const isPriority = r === 1 && (c === 'A' || c === 'B');
-      // deterministic occupancy: ~45% occupied
-      seed = (seed * 16807) % 2147483647;
-      const isOccupied = (seed % 100) < 42;
-
-      seats.push({
-        id: seatNo,
-        row: r,
-        col: c,
-        isWindow,
-        isPriority,
-        isOccupied,
-      });
-    }
-  }
-  return seats;
+  return ZONES.map((z) => {
+    seed = (seed * 16807 + 7) % 2147483647;
+    const occupied = Math.min(z.total, Math.floor(z.total * (0.3 + (seed % 65) / 100)));
+    const free = z.total - occupied;
+    return { ...z, free, level: crowdLevel(free, z.total) };
+  });
 }
 
 export default function BusSeatLayoutModal({
@@ -66,8 +64,8 @@ export default function BusSeatLayoutModal({
   onTicketBooked,
   onToast,
 }) {
-  const [seats, setSeats] = useState(() => generateSeatLayout(route?.key || route?.mode || 'wbtc'));
-  const [selectedSeatId, setSelectedSeatId] = useState(null);
+  const [zones, setZones] = useState(() => generateZones(route?.key || route?.mode || 'wbtc'));
+  const [selectedZoneId, setSelectedZoneId] = useState(null);
   const [isBooking, setIsBooking] = useState(false);
   const [confirmedTicket, setConfirmedTicket] = useState(null);
 
@@ -90,27 +88,27 @@ export default function BusSeatLayoutModal({
     return calculateFare(distanceKm, 'bus', isAC);
   }, [distanceKm, isAC]);
 
-  const selectedSeat = seats.find((s) => s.id === selectedSeatId);
-  const seatSurcharge = selectedSeat?.isWindow ? (isAC ? 10 : 5) : 0;
-  const totalFare = baseFare + seatSurcharge;
+  const selectedZone = zones.find((z) => z.id === selectedZoneId);
+  const totalFare = baseFare;
 
-  const availableCount = seats.filter((s) => !s.isOccupied).length;
+  const availableCount = zones.reduce((sum, z) => sum + z.free, 0);
 
-  const handleSeatClick = (seat) => {
-    if (seat.isOccupied) {
-      if (onToast) onToast(`Seat ${seat.id} is already occupied.`);
+  const priority = { Low: 0, Medium: 1, High: 2 };
+  const recommended = zones
+    .filter((z) => z.free > 0)
+    .reduce((best, z) => (!best || priority[z.level] < priority[best.level] || (z.level === best.level && z.free > best.free) ? z : best), null);
+
+  const handleZoneClick = (zone) => {
+    if (zone.free === 0) {
+      if (onToast) onToast(`${zone.id} section is full.`);
       return;
     }
-    if (selectedSeatId === seat.id) {
-      setSelectedSeatId(null);
-    } else {
-      setSelectedSeatId(seat.id);
-    }
+    setSelectedZoneId(selectedZoneId === zone.id ? null : zone.id);
   };
 
   const handleBookTicket = async () => {
-    if (!selectedSeat) {
-      if (onToast) onToast('Please select a seat first');
+    if (!selectedZone) {
+      if (onToast) onToast('Please pick a section first');
       return;
     }
 
@@ -122,17 +120,19 @@ export default function BusSeatLayoutModal({
 
     setIsBooking(true);
     try {
-      const res = await api.wallet.payTicket(
-        totalFare,
-        route?.mode || `WBTC Route ${route?.routeNo || 'City Bus'}`,
-        selectedSeat.id,
-        distanceKm
-      );
+      const res = await api.wallet.payTicket({
+        amount: totalFare,
+        routeLabel: route?.mode || `WBTC Route ${route?.routeNo || 'City Bus'}`,
+        seatNumber: selectedZone.id,
+        distanceKm,
+      });
 
       if (res && res.success) {
-        // Mark seat as occupied
-        setSeats((prev) =>
-          prev.map((s) => (s.id === selectedSeat.id ? { ...s, isOccupied: true, isBookedByMe: true } : s))
+        // One seat fewer in that section
+        setZones((prev) =>
+          prev.map((z) =>
+            z.id === selectedZone.id ? { ...z, free: z.free - 1, level: crowdLevel(z.free - 1, z.total) } : z
+          )
         );
 
         const ticketData = {
@@ -140,17 +140,17 @@ export default function BusSeatLayoutModal({
           routeLabel: route?.mode || `WBTC Bus ${route?.routeNo || 'Line'}`,
           origin: route?.stops?.[0] || route?.origin || 'Boarding Point',
           destination: route?.stops?.[route?.stops?.length - 1] || route?.destination || 'Destination',
-          seatNumber: selectedSeat.id,
-          seatType: selectedSeat.isWindow ? 'Window' : 'Aisle',
+          seatNumber: selectedZone.id,
+          seatType: `${selectedZone.id} section`,
           farePaid: totalFare,
           distanceKm,
           bookingTime: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
-          qrData: `TICKET:${res.ticket?.ticketId || 'WBTC'}|SEAT:${selectedSeat.id}|FARE:${totalFare}|DATE:${new Date().toISOString()}`,
+          qrData: `TICKET:${res.ticket?.ticketId || 'WBTC'}|SECTION:${selectedZone.id}|FARE:${totalFare}|DATE:${new Date().toISOString()}`,
         };
 
         setConfirmedTicket(ticketData);
         if (onTicketBooked) onTicketBooked(res.balance, ticketData);
-        if (onToast) onToast(`Seat ${selectedSeat.id} successfully reserved!`);
+        if (onToast) onToast(`Seat booked in the ${selectedZone.id} section!`);
       }
     } catch (err) {
       if (onToast) onToast(err.message || 'Ticket booking failed');
@@ -218,7 +218,7 @@ export default function BusSeatLayoutModal({
               <CheckCircle2 size={24} style={{ color: 'var(--tm-teal)' }} />
             </div>
             <h3 className="text-base font-bold" style={{ color: 'var(--tm-heading)' }}>
-              Seat Confirmed & Paid!
+              Ticket Confirmed & Paid!
             </h3>
             <p className="text-xs mt-1" style={{ color: 'var(--tm-muted)' }}>
               Show this digital boarding QR pass to the bus conductor
@@ -237,7 +237,7 @@ export default function BusSeatLayoutModal({
                   <p className="text-sm font-bold text-white mt-0.5">{confirmedTicket.routeLabel}</p>
                 </div>
                 <div className="text-right">
-                  <span className="text-[10px] text-gray-400">SEAT</span>
+                  <span className="text-[10px] text-gray-400">SECTION</span>
                   <p className="text-lg font-mono font-bold text-emerald-400">{confirmedTicket.seatNumber}</p>
                 </div>
               </div>
@@ -248,8 +248,8 @@ export default function BusSeatLayoutModal({
                   <p className="font-medium text-gray-200 truncate">{userName || 'Commuter'}</p>
                 </div>
                 <div>
-                  <span className="text-[10px] text-gray-400">SEAT TYPE</span>
-                  <p className="font-medium text-gray-200">{confirmedTicket.seatType} Seat</p>
+                  <span className="text-[10px] text-gray-400">SEAT IN</span>
+                  <p className="font-medium text-gray-200">{confirmedTicket.seatType}</p>
                 </div>
                 <div>
                   <span className="text-[10px] text-gray-400">TRIP DISTANCE</span>
@@ -281,105 +281,55 @@ export default function BusSeatLayoutModal({
         ) : (
           /* Interactive Seat Layout View */
           <div className="flex-1 p-5 overflow-y-auto flex flex-col gap-4">
-            {/* Legend */}
-            <div className="flex items-center justify-between px-2 py-1.5 rounded-xl tm-card-alt text-[10px]">
-              <div className="flex items-center gap-1.5">
-                <div className="w-3.5 h-3.5 rounded border border-gray-500 bg-slate-800/80" />
-                <span style={{ color: 'var(--tm-body)' }}>Available</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <div className="w-3.5 h-3.5 rounded bg-amber-500 shadow-sm shadow-amber-500/50" />
-                <span className="text-amber-300 font-medium">Selected</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <div className="w-3.5 h-3.5 rounded bg-slate-700/60 opacity-50" />
-                <span style={{ color: 'var(--tm-muted)' }}>Occupied</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <div className="w-3.5 h-3.5 rounded border border-purple-400/60 bg-purple-950/40" />
-                <span className="text-purple-300">Priority</span>
-              </div>
-            </div>
-
-            {/* Bus Blueprint Layout */}
-            <div
-              className="rounded-2xl p-4 border relative mx-auto w-full max-w-[340px]"
-              style={{
-                background: 'linear-gradient(180deg, rgba(30, 41, 59, 0.4) 0%, rgba(15, 23, 42, 0.6) 100%)',
-                borderColor: 'var(--tm-border)',
-              }}
-            >
-              {/* Bus Front Cabin */}
-              <div className="pb-3 mb-3 border-b flex items-center justify-between text-[11px]" style={{ borderColor: 'var(--tm-border)' }}>
-                <div className="flex items-center gap-2 text-emerald-400/90 font-mono text-[10px]">
-                  <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  FRONT ENTRY
-                </div>
-                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-800/80 border border-slate-700 text-gray-300 text-[10px] font-medium">
-                  <Navigation size={12} className="text-sky-400 rotate-45" />
-                  Driver Cabin
-                </div>
-              </div>
-
-              {/* 2x2 Seating Matrix */}
-              <div className="flex flex-col gap-2">
-                {[1, 2, 3, 4, 5, 6, 7, 8].map((rowNum) => {
-                  const seatA = seats.find((s) => s.row === rowNum && s.col === 'A');
-                  const seatB = seats.find((s) => s.row === rowNum && s.col === 'B');
-                  const seatC = seats.find((s) => s.row === rowNum && s.col === 'C');
-                  const seatD = seats.find((s) => s.row === rowNum && s.col === 'D');
-
-                  return (
-                    <div key={rowNum} className="flex items-center justify-between gap-1">
-                      {/* Left Pair: A (Window) & B (Aisle) */}
-                      <div className="flex items-center gap-1.5">
-                        <SeatButton
-                          seat={seatA}
-                          isSelected={selectedSeatId === seatA?.id}
-                          baseFare={baseFare}
-                          isAC={isAC}
-                          onClick={() => handleSeatClick(seatA)}
-                        />
-                        <SeatButton
-                          seat={seatB}
-                          isSelected={selectedSeatId === seatB?.id}
-                          baseFare={baseFare}
-                          isAC={isAC}
-                          onClick={() => handleSeatClick(seatB)}
-                        />
-                      </div>
-
-                      {/* Central Aisle */}
-                      <div className="w-6 text-center text-[9px] font-mono text-gray-500 select-none">
-                        R{rowNum}
-                      </div>
-
-                      {/* Right Pair: C (Aisle) & D (Window) */}
-                      <div className="flex items-center gap-1.5">
-                        <SeatButton
-                          seat={seatC}
-                          isSelected={selectedSeatId === seatC?.id}
-                          baseFare={baseFare}
-                          isAC={isAC}
-                          onClick={() => handleSeatClick(seatC)}
-                        />
-                        <SeatButton
-                          seat={seatD}
-                          isSelected={selectedSeatId === seatD?.id}
-                          baseFare={baseFare}
-                          isAC={isAC}
-                          onClick={() => handleSeatClick(seatD)}
-                        />
-                      </div>
+            {/* Front / Middle / Back sections */}
+            <div className="flex flex-col gap-2.5">
+              <p className="text-[10px] font-mono uppercase tracking-wider text-center" style={{ color: 'var(--tm-muted)' }}>
+                ▲ Front of bus
+              </p>
+              {zones.map((z) => {
+                const tone = CROWD_STYLE[z.level] || CROWD_STYLE.Medium;
+                const isFull = z.free === 0;
+                const isSelected = selectedZoneId === z.id;
+                const isBest = recommended?.id === z.id;
+                return (
+                  <button
+                    key={z.id}
+                    onClick={() => handleZoneClick(z)}
+                    disabled={isFull}
+                    className={`relative rounded-xl p-3.5 flex items-center gap-3 text-left transition ${isFull ? 'opacity-45 cursor-not-allowed' : ''}`}
+                    style={{
+                      background: tone.bg,
+                      border: isSelected
+                        ? '2px solid var(--tm-accent)'
+                        : `1px solid ${isBest ? 'var(--tm-teal-border)' : 'var(--tm-border)'}`,
+                    }}
+                  >
+                    {isBest && !isSelected && (
+                      <span
+                        className="absolute -top-2 right-3 text-[9px] px-1.5 py-0.5 rounded-full font-medium"
+                        style={{ background: 'var(--tm-teal)', color: 'var(--tm-on-accent)' }}
+                      >
+                        Best pick
+                      </span>
+                    )}
+                    <Armchair size={20} style={{ color: tone.color }} className="shrink-0" />
+                    <div className="flex-1">
+                      <p className="text-sm font-semibold" style={{ color: 'var(--tm-heading)' }}>{z.id}</p>
+                      <p className="text-[10px]" style={{ color: 'var(--tm-muted)' }}>{z.subLabel}</p>
                     </div>
-                  );
-                })}
-              </div>
-
-              {/* Bus Rear Indicator */}
-              <div className="mt-3 pt-2 border-t text-center text-[9px] font-mono text-gray-500 uppercase tracking-widest" style={{ borderColor: 'var(--tm-border)' }}>
-                Bus Rear · Emergency Exit
-              </div>
+                    <div className="text-right">
+                      <p className="text-xs font-semibold" style={{ color: tone.color }}>
+                        {isFull ? 'Full' : `${z.free} seats left`}
+                      </p>
+                      <p className="text-[10px]" style={{ color: 'var(--tm-muted)' }}>{z.level} crowd</p>
+                    </div>
+                    {isSelected && <CheckCircle2 size={16} style={{ color: 'var(--tm-accent)' }} className="shrink-0" />}
+                  </button>
+                );
+              })}
+              <p className="text-[10px] font-mono uppercase tracking-wider text-center" style={{ color: 'var(--tm-muted)' }}>
+                ▼ Back of bus
+              </p>
             </div>
 
             {/* Selection & Fare Breakdown */}
@@ -387,49 +337,24 @@ export default function BusSeatLayoutModal({
               className="rounded-2xl p-4 border flex flex-col gap-3"
               style={{ background: 'var(--tm-card-alt)', borderColor: 'var(--tm-border)' }}
             >
-              {selectedSeat ? (
-                <>
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <div className="flex items-center gap-1.5">
-                        <span className="text-sm font-bold text-white">Seat {selectedSeat.id}</span>
-                        <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 font-medium">
-                          {selectedSeat.isWindow ? 'Window View' : 'Aisle'}
-                        </span>
-                        {selectedSeat.isPriority && (
-                          <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300">
-                            Priority
-                          </span>
-                        )}
-                      </div>
-                      <p className="text-[11px] text-gray-400 mt-0.5">
-                        {distanceKm} km trip • {route?.stops?.[0] || 'Origin'} → {route?.stops?.[route?.stops?.length - 1] || 'Destination'}
-                      </p>
-                    </div>
-
-                    <div className="text-right">
-                      <span className="text-[10px] text-gray-400">Total Price</span>
-                      <p className="text-lg font-bold font-mono text-amber-400">₹{totalFare}</p>
-                    </div>
+              {selectedZone ? (
+                <div className="flex items-center justify-between">
+                  <div>
+                    <span className="text-sm font-bold text-white">{selectedZone.id} section</span>
+                    <p className="text-[11px] text-gray-400 mt-0.5">
+                      {distanceKm} km trip • {route?.stops?.[0] || 'Origin'} → {route?.stops?.[route?.stops?.length - 1] || 'Destination'}
+                    </p>
                   </div>
-
-                  {/* Fare breakdown details */}
-                  <div className="text-[11px] pt-2 border-t flex items-center justify-between text-gray-400" style={{ borderColor: 'var(--tm-border)' }}>
-                    <span>Base distance fare ({distanceKm} km):</span>
-                    <span className="text-gray-200 font-mono">₹{baseFare}</span>
+                  <div className="text-right">
+                    <span className="text-[10px] text-gray-400">Fare</span>
+                    <p className="text-lg font-bold font-mono text-amber-400">₹{totalFare}</p>
                   </div>
-                  {seatSurcharge > 0 && (
-                    <div className="text-[11px] flex items-center justify-between text-gray-400">
-                      <span>Window seat premium:</span>
-                      <span className="text-emerald-400 font-mono">+₹{seatSurcharge}</span>
-                    </div>
-                  )}
-                </>
+                </div>
               ) : (
                 <div className="text-center py-2">
-                  <p className="text-xs text-gray-300 font-medium">Tap any available seat above to view its price</p>
+                  <p className="text-xs text-gray-300 font-medium">Pick Front, Middle or Back</p>
                   <p className="text-[11px] text-gray-500 mt-0.5">
-                    Calculated for {distanceKm} km route distance (Base fare ₹{baseFare})
+                    Fare for {distanceKm} km: ₹{baseFare}
                   </p>
                 </div>
               )}
@@ -438,8 +363,8 @@ export default function BusSeatLayoutModal({
               <div
                 className="p-3 rounded-xl flex items-center justify-between border"
                 style={{
-                  background: walletBalance < totalFare && selectedSeat ? 'rgba(239, 68, 68, 0.1)' : 'rgba(30, 41, 59, 0.6)',
-                  borderColor: walletBalance < totalFare && selectedSeat ? 'rgba(239, 68, 68, 0.3)' : 'var(--tm-border)',
+                  background: walletBalance < totalFare && selectedZone ? 'rgba(239, 68, 68, 0.1)' : 'rgba(30, 41, 59, 0.6)',
+                  borderColor: walletBalance < totalFare && selectedZone ? 'rgba(239, 68, 68, 0.3)' : 'var(--tm-border)',
                 }}
               >
                 <div className="flex items-center gap-2">
@@ -453,7 +378,7 @@ export default function BusSeatLayoutModal({
                   </div>
                 </div>
 
-                {walletBalance < totalFare && selectedSeat ? (
+                {walletBalance < totalFare && selectedZone ? (
                   <button
                     onClick={() => {
                       if (onOpenWalletTopUp) onOpenWalletTopUp(totalFare);
@@ -471,7 +396,7 @@ export default function BusSeatLayoutModal({
               </div>
 
               {/* Action Button */}
-              {selectedSeat ? (
+              {selectedZone ? (
                 walletBalance >= totalFare ? (
                   <button
                     onClick={handleBookTicket}
@@ -480,11 +405,11 @@ export default function BusSeatLayoutModal({
                     style={{ background: 'var(--tm-accent)', color: 'var(--tm-on-accent)' }}
                   >
                     {isBooking ? (
-                      'Reserving Seat & Generating Ticket...'
+                      'Booking & Generating Ticket...'
                     ) : (
                       <>
                         <Ticket size={15} />
-                        Pay ₹{totalFare} & Reserve Seat {selectedSeat.id}
+                        Pay ₹{totalFare} & Book ({selectedZone.id})
                       </>
                     )}
                   </button>
@@ -504,7 +429,7 @@ export default function BusSeatLayoutModal({
                   disabled
                   className="w-full py-3 rounded-xl text-sm font-medium opacity-50 cursor-not-allowed tm-card-alt text-gray-400"
                 >
-                  Select a Seat to Book
+                  Pick a Section to Book
                 </button>
               )}
             </div>
@@ -512,52 +437,5 @@ export default function BusSeatLayoutModal({
         )}
       </div>
     </div>
-  );
-}
-
-function SeatButton({ seat, isSelected, baseFare, isAC, onClick }) {
-  if (!seat) return null;
-
-  const seatPrice = baseFare + (seat.isWindow ? (isAC ? 10 : 5) : 0);
-
-  if (seat.isOccupied) {
-    return (
-      <div
-        title={`Seat ${seat.id} (Occupied)`}
-        className="w-12 h-11 rounded-lg bg-slate-800/40 border border-slate-700/40 flex flex-col items-center justify-center cursor-not-allowed opacity-45 select-none"
-      >
-        <span className="text-[9px] font-mono text-gray-500">{seat.id}</span>
-        <X size={10} className="text-gray-500 mt-0.5" />
-      </div>
-    );
-  }
-
-  if (isSelected) {
-    return (
-      <button
-        onClick={onClick}
-        title={`Seat ${seat.id} (Selected) - ₹${seatPrice}`}
-        className="w-12 h-11 rounded-lg flex flex-col items-center justify-center font-semibold transition ring-2 ring-amber-400 shadow-md shadow-amber-500/40"
-        style={{ background: 'var(--tm-accent)', color: 'var(--tm-on-accent)' }}
-      >
-        <span className="text-[10px] font-mono font-bold leading-none">{seat.id}</span>
-        <span className="text-[9px] font-mono mt-0.5 leading-none">₹{seatPrice}</span>
-      </button>
-    );
-  }
-
-  return (
-    <button
-      onClick={onClick}
-      title={`Seat ${seat.id} (${seat.isWindow ? 'Window' : 'Aisle'}) - ₹${seatPrice}`}
-      className={`w-12 h-11 rounded-lg flex flex-col items-center justify-center transition hover:border-amber-400/80 hover:bg-slate-700/60 select-none ${
-        seat.isPriority
-          ? 'bg-purple-950/40 border border-purple-500/40 text-purple-200'
-          : 'bg-slate-800/80 border border-slate-600/70 text-gray-200'
-      }`}
-    >
-      <span className="text-[10px] font-mono font-medium leading-none">{seat.id}</span>
-      <span className="text-[9px] font-mono text-amber-300/90 mt-0.5 leading-none">₹{seatPrice}</span>
-    </button>
   );
 }
